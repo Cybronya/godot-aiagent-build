@@ -1,0 +1,24 @@
+{
+  "full_name": "ywmaa/Advanced-Movement-System-Godot",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 629,
+  "branch": "master",
+  "commit_sha": "bc16f8f621d8",
+  "commit_sha_full": "bc16f8f621d8c5465bda81bef48235fc08bde35e",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 35,
+  "slug": "ywmaa__Advanced-Movement-System-Godot",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

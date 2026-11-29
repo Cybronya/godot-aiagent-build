@@ -1,0 +1,4639 @@
+{
+ "generated_at": "2026-11-29",
+ "library": ".",
+ "scanned": 7735,
+ "skipped": {
+  "duplicate": 680,
+  "vendored_copy": 35
+ },
+ "weights": {
+  "parse_ok": 25,
+  "parse_unchecked": 8,
+  "size_ideal": 15,
+  "api": 10,
+  "docs": 5,
+  "signal_export": 8,
+  "stars": 8,
+  "class_name_penalty": -5,
+  "coupling_cap": 20
+ },
+ "coverage": {
+  "editor_tooling": 87,
+  "debug": 245,
+  "save_load": 242,
+  "input": 298,
+  "ui": 933,
+  "data_resource": 231,
+  "animation": 221,
+  "procedural": 330,
+  "audio": 133,
+  "inventory_items": 295,
+  "camera": 138,
+  "movement": 340,
+  "state_machine": 380,
+  "combat_health": 124,
+  "ai_pathfinding": 126,
+  "modding": 49,
+  "network": 236
+ },
+ "coverage_strong": {
+  "editor_tooling": 5,
+  "debug": 30,
+  "save_load": 33,
+  "input": 80,
+  "ui": 147,
+  "data_resource": 49,
+  "animation": 59,
+  "procedural": 32,
+  "audio": 24,
+  "inventory_items": 34,
+  "camera": 55,
+  "movement": 67,
+  "state_machine": 52,
+  "combat_health": 12,
+  "ai_pathfinding": 25,
+  "modding": 4,
+  "network": 29
+ },
+ "top": [
+  {
+   "id": "godotengine__godot-demo-projects__xr__openxr_character_centric_movement__start_vr.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "xr/openxr_character_centric_movement/start_vr.gd",
+   "domain": "movement",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_character_centric_movement/start_vr.gd",
+   "score": 71.0,
+   "lines": 127,
+   "funcs": 7,
+   "signals": 4,
+   "exports": 1,
+   "docs": 3,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "7 个函数",
+    "有文档注释",
+    "signal @export"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__3d__squash_the_creeps__Player.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "3d/squash_the_creeps/Player.gd",
+   "domain": "movement",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/squash_the_creeps/Player.gd",
+   "score": 70.6,
+   "lines": 78,
+   "funcs": 3,
+   "signals": 1,
+   "exports": 4,
+   "docs": 4,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     1
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "3 个函数",
+    "有文档注释",
+    "signal @export",
+    "耦合 $NodePath 引用x1"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__viewport__dynamic_split_screen__camera_controller.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "viewport/dynamic_split_screen/camera_controller.gd",
+   "domain": "movement",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/viewport/dynamic_split_screen/camera_controller.gd",
+   "score": 69.9,
+   "lines": 112,
+   "funcs": 8,
+   "signals": 0,
+   "exports": 4,
+   "docs": 3,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     3
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "8 个函数",
+    "有文档注释",
+    "@export",
+    "耦合 $NodePath 引用x3"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__networking__multiplayer_bomber__gamestate.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "networking/multiplayer_bomber/gamestate.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/multiplayer_bomber/gamestate.gd",
+   "score": 69.7,
+   "lines": 156,
+   "funcs": 15,
+   "signals": 5,
+   "exports": 0,
+   "docs": 3,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     1
+    ],
+    [
+     "get_node 字面路径",
+     1
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "15 个函数",
+    "有文档注释",
+    "signal ",
+    "耦合 硬编码 res:// 路径x1/get_node 字面路径x1"
+   ]
+  },
+  {
+   "id": "Maaack__Godot-Game-Template__addons__maaacks_game_template__base__nodes__utilities__capture_focus.gd",
+   "repo": "Maaack/Godot-Game-Template",
+   "repo_slug": "Maaack__Godot-Game-Template",
+   "repo_path": "addons/maaacks_game_template/base/nodes/utilities/capture_focus.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 1709,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/maaacks_game_template/base/nodes/utilities/capture_focus.gd",
+   "score": 69.5,
+   "lines": 76,
+   "funcs": 7,
+   "signals": 0,
+   "exports": 7,
+   "docs": 14,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "7 个函数",
+    "有文档注释",
+    "@export"
+   ]
+  },
+  {
+   "id": "nezvers__Godot-GameTemplate__addons__great_games_library__nodes__DebugPausing__DebugPausing.gd",
+   "repo": "nezvers/Godot-GameTemplate",
+   "repo_slug": "nezvers__Godot-GameTemplate",
+   "repo_path": "addons/great_games_library/nodes/DebugPausing/DebugPausing.gd",
+   "domain": "input",
+   "license": "MIT",
+   "stars": 1670,
+   "parse_status": "OK",
+   "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/nodes/DebugPausing/DebugPausing.gd",
+   "score": 69.4,
+   "lines": 82,
+   "funcs": 5,
+   "signals": 0,
+   "exports": 3,
+   "docs": 10,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "5 个函数",
+    "有文档注释",
+    "@export"
+   ]
+  },
+  {
+   "id": "nezvers__Godot-GameTemplate__addons__kanban_tasks__edit_label__edit_label.gd",
+   "repo": "nezvers/Godot-GameTemplate",
+   "repo_slug": "nezvers__Godot-GameTemplate",
+   "repo_path": "addons/kanban_tasks/edit_label/edit_label.gd",
+   "domain": "ai",
+   "license": "MIT",
+   "stars": 1670,
+   "parse_status": "OK",
+   "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/kanban_tasks/edit_label/edit_label.gd",
+   "score": 69.4,
+   "lines": 196,
+   "funcs": 11,
+   "signals": 1,
+   "exports": 3,
+   "docs": 33,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "11 个函数",
+    "有文档注释",
+    "signal @export"
+   ]
+  },
+  {
+   "id": "derkork__godot-statecharts__godot_state_charts_examples__cooldown__skill_button__skill_button.gd",
+   "repo": "derkork/godot-statecharts",
+   "repo_slug": "derkork__godot-statecharts",
+   "repo_path": "godot_state_charts_examples/cooldown/skill_button/skill_button.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 1623,
+   "parse_status": "OK",
+   "source_url": "https://github.com/derkork/godot-statecharts/blob/76d226a3efac66a72aea825382b320c94808f409/godot_state_charts_examples/cooldown/skill_button/skill_button.gd",
+   "score": 69.4,
+   "lines": 55,
+   "funcs": 5,
+   "signals": 1,
+   "exports": 1,
+   "docs": 10,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "5 个函数",
+    "有文档注释",
+    "signal @export"
+   ]
+  },
+  {
+   "id": "Maaack__Godot-Game-Template__addons__maaacks_game_template__base__nodes__labels__credits_label.gd",
+   "repo": "Maaack/Godot-Game-Template",
+   "repo_slug": "Maaack__Godot-Game-Template",
+   "repo_path": "addons/maaacks_game_template/base/nodes/labels/credits_label.gd",
+   "domain": "general",
+   "license": "MIT",
+   "stars": 1709,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/maaacks_game_template/base/nodes/labels/credits_label.gd",
+   "score": 68.8,
+   "lines": 118,
+   "funcs": 8,
+   "signals": 0,
+   "exports": 17,
+   "docs": 15,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     1
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "8 个函数",
+    "有文档注释",
+    "@export",
+    "耦合 硬编码 res:// 路径x1"
+   ]
+  },
+  {
+   "id": "Maaack__Godot-Game-Template__addons__plugin_updater__utilities__api_client.gd",
+   "repo": "Maaack/Godot-Game-Template",
+   "repo_slug": "Maaack__Godot-Game-Template",
+   "repo_path": "addons/plugin_updater/utilities/api_client.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 1709,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/plugin_updater/utilities/api_client.gd",
+   "score": 68.8,
+   "lines": 153,
+   "funcs": 11,
+   "signals": 2,
+   "exports": 6,
+   "docs": 7,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     2
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "11 个函数",
+    "有文档注释",
+    "signal @export",
+    "耦合 $NodePath 引用x2"
+   ]
+  },
+  {
+   "id": "Miziziziz__MizGodotTools__characters_utility__two_joint_ik__TwoJointIK.gd",
+   "repo": "Miziziziz/MizGodotTools",
+   "repo_slug": "Miziziziz__MizGodotTools",
+   "repo_path": "characters_utility/two_joint_ik/TwoJointIK.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 987,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/characters_utility/two_joint_ik/TwoJointIK.gd",
+   "score": 68.3,
+   "lines": 103,
+   "funcs": 7,
+   "signals": 0,
+   "exports": 5,
+   "docs": 4,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     2
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "7 个函数",
+    "有文档注释",
+    "@export",
+    "耦合 $NodePath 引用x2"
+   ]
+  },
+  {
+   "id": "Maaack__Godot-Game-Template__addons__plugin_updater__utilities__download_and_extract.gd",
+   "repo": "Maaack/Godot-Game-Template",
+   "repo_slug": "Maaack__Godot-Game-Template",
+   "repo_path": "addons/plugin_updater/utilities/download_and_extract.gd",
+   "domain": "save",
+   "license": "MIT",
+   "stars": 1709,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/plugin_updater/utilities/download_and_extract.gd",
+   "score": 68.1,
+   "lines": 284,
+   "funcs": 21,
+   "signals": 4,
+   "exports": 12,
+   "docs": 19,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     1
+    ],
+    [
+     "$NodePath 引用",
+     2
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "21 个函数",
+    "有文档注释",
+    "signal @export",
+    "耦合 硬编码 res:// 路径x1/$NodePath 引用x2"
+   ]
+  },
+  {
+   "id": "hi-godot__godot-ai__migration_bridge__migration_bridge.gd",
+   "repo": "hi-godot/godot-ai",
+   "repo_slug": "hi-godot__godot-ai",
+   "repo_path": "migration_bridge/migration_bridge.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 3268,
+   "parse_status": "OK",
+   "source_url": "https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/migration_bridge/migration_bridge.gd",
+   "score": 67.9,
+   "lines": 216,
+   "funcs": 5,
+   "signals": 2,
+   "exports": 0,
+   "docs": 13,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     3
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "5 个函数",
+    "有文档注释",
+    "signal ",
+    "耦合 硬编码 res:// 路径x3"
+   ]
+  },
+  {
+   "id": "Miziziziz__MizGodotTools__globals__achievements_manager__achievements_manager.gd",
+   "repo": "Miziziziz/MizGodotTools",
+   "repo_slug": "Miziziziz__MizGodotTools",
+   "repo_path": "globals/achievements_manager/achievements_manager.gd",
+   "domain": "save",
+   "license": "MIT",
+   "stars": 987,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/globals/achievements_manager/achievements_manager.gd",
+   "score": 67.6,
+   "lines": 121,
+   "funcs": 12,
+   "signals": 2,
+   "exports": 0,
+   "docs": 5,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     2
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "12 个函数",
+    "有文档注释",
+    "signal ",
+    "耦合 硬编码 res:// 路径x2"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__3d__waypoints__waypoint.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "3d/waypoints/waypoint.gd",
+   "domain": "general",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/waypoints/waypoint.gd",
+   "score": 67.3,
+   "lines": 115,
+   "funcs": 2,
+   "signals": 0,
+   "exports": 2,
+   "docs": 3,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     2
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "有文档注释",
+    "@export",
+    "耦合 $NodePath 引用x2"
+   ]
+  },
+  {
+   "id": "GodotVR__godot-xr-tools__addons__godot-xr-tools__staging__loading_screen.gd",
+   "repo": "GodotVR/godot-xr-tools",
+   "repo_slug": "GodotVR__godot-xr-tools",
+   "repo_path": "addons/godot-xr-tools/staging/loading_screen.gd",
+   "domain": "animation",
+   "license": "MIT",
+   "stars": 740,
+   "parse_status": "OK",
+   "source_url": "https://github.com/GodotVR/godot-xr-tools/blob/6c6189bdfcdf855052ef1aeb9f3e0ec4c7a7eb60/addons/godot-xr-tools/staging/loading_screen.gd",
+   "score": 67.3,
+   "lines": 154,
+   "funcs": 12,
+   "signals": 1,
+   "exports": 5,
+   "docs": 24,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     4
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "12 个函数",
+    "有文档注释",
+    "signal @export",
+    "耦合 $NodePath 引用x4"
+   ]
+  },
+  {
+   "id": "hi-godot__godot-ai__migration_bridge__migration_coordinator.gd",
+   "repo": "hi-godot/godot-ai",
+   "repo_slug": "hi-godot__godot-ai",
+   "repo_path": "migration_bridge/migration_coordinator.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 3268,
+   "parse_status": "OK",
+   "source_url": "https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/migration_bridge/migration_coordinator.gd",
+   "score": 67.2,
+   "lines": 217,
+   "funcs": 6,
+   "signals": 1,
+   "exports": 0,
+   "docs": 18,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     4
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "6 个函数",
+    "有文档注释",
+    "signal ",
+    "耦合 硬编码 res:// 路径x4"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__3d__physical_light_camera_units__options.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "3d/physical_light_camera_units/options.gd",
+   "domain": "general",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/physical_light_camera_units/options.gd",
+   "score": 66.8,
+   "lines": 121,
+   "funcs": 14,
+   "signals": 0,
+   "exports": 4,
+   "docs": 7,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "$NodePath 引用",
+     12
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "14 个函数",
+    "有文档注释",
+    "@export",
+    "耦合 $NodePath 引用x12"
+   ]
+  },
+  {
+   "id": "dialogic-godot__dialogic__addons__dialogic__Editor__Common__update_manager.gd",
+   "repo": "dialogic-godot/dialogic",
+   "repo_slug": "dialogic-godot__dialogic",
+   "repo_path": "addons/dialogic/Editor/Common/update_manager.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 6121,
+   "parse_status": "OK",
+   "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Editor/Common/update_manager.gd",
+   "score": 66.2,
+   "lines": 194,
+   "funcs": 10,
+   "signals": 2,
+   "exports": 0,
+   "docs": 3,
+   "has_class_name": false,
+   "coupling": [
+    [
+     "硬编码 res:// 路径",
+     4
+    ],
+    [
+     "get_node 字面路径",
+     1
+    ],
+    [
+     "$NodePath 引用",
+     3
+    ]
+   ],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "10 个函数",
+    "有文档注释",
+    "signal ",
+    "耦合 硬编码 res:// 路径x4/get_node 字面路径x1/$NodePath 引用x3"
+   ]
+  },
+  {
+   "id": "Orama-Interactive__Pixelorama__addons__applinks__applinks.gd",
+   "repo": "Orama-Interactive/Pixelorama",
+   "repo_slug": "Orama-Interactive__Pixelorama",
+   "repo_path": "addons/applinks/applinks.gd",
+   "domain": "general",
+   "license": "MIT",
+   "stars": 10855,
+   "parse_status": "OK",
+   "source_url": "https://github.com/Orama-Interactive/Pixelorama/blob/fae9327992f1506f340b920e0fa6515a88298079/addons/applinks/applinks.gd",
+   "score": 66.0,
+   "lines": 71,
+   "funcs": 4,
+   "signals": 1,
+   "exports": 0,
+   "docs": 0,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "4 个函数",
+    "signal "
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__2d__finite_state_machine__state_machine__state_machine.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "2d/finite_state_machine/state_machine/state_machine.gd",
+   "domain": "state_machine",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/finite_state_machine/state_machine/state_machine.gd",
+   "score": 66.0,
+   "lines": 88,
+   "funcs": 7,
+   "signals": 1,
+   "exports": 1,
+   "docs": 0,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "7 个函数",
+    "signal @export"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__2d__physics_tests__tests__functional__solver__body_spawner.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "2d/physics_tests/tests/functional/solver/body_spawner.gd",
+   "domain": "general",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/physics_tests/tests/functional/solver/body_spawner.gd",
+   "score": 66.0,
+   "lines": 50,
+   "funcs": 5,
+   "signals": 0,
+   "exports": 3,
+   "docs": 0,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "5 个函数",
+    "@export"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__2d__physics_tests__tests__functional__solver__rain_spawner.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "2d/physics_tests/tests/functional/solver/rain_spawner.gd",
+   "domain": "general",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/physics_tests/tests/functional/solver/rain_spawner.gd",
+   "score": 66.0,
+   "lines": 51,
+   "funcs": 4,
+   "signals": 0,
+   "exports": 1,
+   "docs": 0,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "4 个函数",
+    "@export"
+   ]
+  },
+  {
+   "id": "godotengine__godot-demo-projects__2d__role_playing_game__dialogue__dialogue_player__dialogue_player.gd",
+   "repo": "godotengine/godot-demo-projects",
+   "repo_slug": "godotengine__godot-demo-projects",
+   "repo_path": "2d/role_playing_game/dialogue/dialogue_player/dialogue_player.gd",
+   "domain": "ui",
+   "license": "MIT",
+   "stars": 9711,
+   "parse_status": "OK",
+   "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/role_playing_game/dialogue/dialogue_player/dialogue_player.gd",
+   "score": 66.0,
+   "lines": 48,
+   "funcs": 4,
+   "signals": 2,
+   "exports": 1,
+   "docs": 0,
+   "has_class_name": false,
+   "coupling": [],
+   "reasons": [
+    "parse OK",
+    "体量适中",
+    "4 个函数",
+    "signal @export"
+   ]
+  }
+ ],
+ "capabilities": {
+  "ai_pathfinding": [
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__great_games_library__nodes__Navigation__TileCollisionGenerator.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/great_games_library/nodes/Navigation/TileCollisionGenerator.gd",
+    "domain": "ai",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/nodes/Navigation/TileCollisionGenerator.gd",
+    "score": 64.4,
+    "lines": 121,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 5,
+    "docs": 7,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__AvoidCollisions__Spawner.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/AvoidCollisions/Spawner.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/AvoidCollisions/Spawner.gd",
+    "score": 64.4,
+    "lines": 70,
+    "funcs": 6,
+    "signals": 0,
+    "exports": 4,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__GroupBehaviors__Spawner.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/GroupBehaviors/Spawner.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/GroupBehaviors/Spawner.gd",
+    "score": 64.4,
+    "lines": 96,
+    "funcs": 9,
+    "signals": 0,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__PopulateItemList.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/PopulateItemList.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/PopulateItemList.gd",
+    "score": 64.4,
+    "lines": 72,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__AvoidCollisions__AvoidCollisionsDemo.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/AvoidCollisions/AvoidCollisionsDemo.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/AvoidCollisions/AvoidCollisionsDemo.gd",
+    "score": 64.1,
+    "lines": 48,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 4,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "@export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__GroupBehaviors__GroupBehaviorsDemo.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/GroupBehaviors/GroupBehaviorsDemo.gd",
+    "domain": "ai",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/GroupBehaviors/GroupBehaviorsDemo.gd",
+    "score": 64.1,
+    "lines": 86,
+    "funcs": 8,
+    "signals": 0,
+    "exports": 7,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "@export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__Arrive__ArriveDemo.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/Arrive/ArriveDemo.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/Arrive/ArriveDemo.gd",
+    "score": 63.7,
+    "lines": 58,
+    "funcs": 6,
+    "signals": 0,
+    "exports": 4,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "@export",
+     "耦合 $NodePath 引用x2"
+    ]
+   },
+   {
+    "id": "GDQuest__godot-steering-ai-framework__godot__Demos__Face__FaceDemo.gd",
+    "repo": "GDQuest/godot-steering-ai-framework",
+    "repo_slug": "GDQuest__godot-steering-ai-framework",
+    "repo_path": "godot/Demos/Face/FaceDemo.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1588,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GDQuest/godot-steering-ai-framework/blob/9d7cf0deff805d8f2a5316c33f3c85cffa3376a7/godot/Demos/Face/FaceDemo.gd",
+    "score": 63.7,
+    "lines": 68,
+    "funcs": 6,
+    "signals": 0,
+    "exports": 5,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "@export",
+     "耦合 $NodePath 引用x2"
+    ]
+   }
+  ],
+  "animation": [
+   {
+    "id": "dialogic-godot__dialogic__addons__dialogic__Example Assets__bbcode_transitions__bbcode_transition_effect.gd",
+    "repo": "dialogic-godot/dialogic",
+    "repo_slug": "dialogic-godot__dialogic",
+    "repo_path": "addons/dialogic/Example Assets/bbcode_transitions/bbcode_transition_effect.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Example%20Assets/bbcode_transitions/bbcode_transition_effect.gd",
+    "score": 65.1,
+    "lines": 111,
+    "funcs": 3,
+    "signals": 0,
+    "exports": 15,
+    "docs": 20,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "gdquest-demos__godot-open-rpg__src__common__screen_transitions__screen_transition.gd",
+    "repo": "gdquest-demos/godot-open-rpg",
+    "repo_slug": "gdquest-demos__godot-open-rpg",
+    "repo_path": "src/common/screen_transitions/screen_transition.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3028,
+    "parse_status": "OK",
+    "source_url": "https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/src/common/screen_transitions/screen_transition.gd",
+    "score": 64.6,
+    "lines": 91,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 0,
+    "docs": 19,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "有文档注释",
+     "signal ",
+     "耦合 $NodePath 引用x1",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "Maaack__Godot-Game-Template__addons__maaacks_music_controller__base__scripts__music_controller.gd",
+    "repo": "Maaack/Godot-Game-Template",
+    "repo_slug": "Maaack__Godot-Game-Template",
+    "repo_path": "addons/maaacks_music_controller/base/scripts/music_controller.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 1709,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/maaacks_music_controller/base/scripts/music_controller.gd",
+    "score": 64.5,
+    "lines": 189,
+    "funcs": 22,
+    "signals": 0,
+    "exports": 5,
+    "docs": 8,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "22 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "Ark2000__PankuConsole__addons__panku_console__modules__screen_notifier__log_item.gd",
+    "repo": "Ark2000/PankuConsole",
+    "repo_slug": "Ark2000__PankuConsole",
+    "repo_path": "addons/panku_console/modules/screen_notifier/log_item.gd",
+    "domain": "animation",
+    "license": "MIT",
+    "stars": 1436,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Ark2000/PankuConsole/blob/863324dfb752cc19a0520d759ee2007259b8417f/addons/panku_console/modules/screen_notifier/log_item.gd",
+    "score": 64.3,
+    "lines": 58,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 5,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "godot-escoria__escoria-demo-game__addons__escoria-core__game__core-scripts__esc_animation_player.gd",
+    "repo": "godot-escoria/escoria-demo-game",
+    "repo_slug": "godot-escoria__escoria-demo-game",
+    "repo_path": "addons/escoria-core/game/core-scripts/esc_animation_player.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 855,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/addons/escoria-core/game/core-scripts/esc_animation_player.gd",
+    "score": 63.9,
+    "lines": 292,
+    "funcs": 15,
+    "signals": 1,
+    "exports": 0,
+    "docs": 165,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "15 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godot-escoria__escoria-demo-game__addons__escoria-core__patterns__state_machine__state.gd",
+    "repo": "godot-escoria/escoria-demo-game",
+    "repo_slug": "godot-escoria__escoria-demo-game",
+    "repo_path": "addons/escoria-core/patterns/state_machine/state.gd",
+    "domain": "state_machine",
+    "license": "MIT",
+    "stars": 855,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/addons/escoria-core/patterns/state_machine/state.gd",
+    "score": 63.9,
+    "lines": 85,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 0,
+    "docs": 53,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "nathanhoad__godot_sound_manager__addons__sound_manager__abstract_audio_player_pool.gd",
+    "repo": "nathanhoad/godot_sound_manager",
+    "repo_slug": "nathanhoad__godot_sound_manager",
+    "repo_path": "addons/sound_manager/abstract_audio_player_pool.gd",
+    "domain": "audio",
+    "license": "MIT",
+    "stars": 830,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nathanhoad/godot_sound_manager/blob/1c041582db80/addons/sound_manager/abstract_audio_player_pool.gd",
+    "score": 63.8,
+    "lines": 163,
+    "funcs": 13,
+    "signals": 0,
+    "exports": 2,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "13 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "MrEliptik__godot_ui_components__scenes__balatro__scripts__drawn_cards.gd",
+    "repo": "MrEliptik/godot_ui_components",
+    "repo_slug": "MrEliptik__godot_ui_components",
+    "repo_path": "scenes/balatro/scripts/drawn_cards.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 777,
+    "parse_status": "OK",
+    "source_url": "https://github.com/MrEliptik/godot_ui_components/blob/22d235569061/scenes/balatro/scripts/drawn_cards.gd",
+    "score": 63.8,
+    "lines": 99,
+    "funcs": 6,
+    "signals": 0,
+    "exports": 6,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "@export"
+    ]
+   }
+  ],
+  "audio": [
+   {
+    "id": "dialogic-godot__dialogic__addons__dialogic__Modules__Choice__node_choice_button.gd",
+    "repo": "dialogic-godot/dialogic",
+    "repo_slug": "dialogic-godot__dialogic",
+    "repo_path": "addons/dialogic/Modules/Choice/node_choice_button.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Modules/Choice/node_choice_button.gd",
+    "score": 65.6,
+    "lines": 124,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 5,
+    "docs": 47,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "Maaack__Godot-Game-Template__addons__maaacks_music_controller__base__scripts__music_controller.gd",
+    "repo": "Maaack/Godot-Game-Template",
+    "repo_slug": "Maaack__Godot-Game-Template",
+    "repo_path": "addons/maaacks_music_controller/base/scripts/music_controller.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 1709,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/maaacks_music_controller/base/scripts/music_controller.gd",
+    "score": 64.5,
+    "lines": 189,
+    "funcs": 22,
+    "signals": 0,
+    "exports": 5,
+    "docs": 8,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "22 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "Maaack__Godot-Game-Template__addons__maaacks_ui_sound_controller__base__scripts__ui_sound_controller.gd",
+    "repo": "Maaack/Godot-Game-Template",
+    "repo_slug": "Maaack__Godot-Game-Template",
+    "repo_path": "addons/maaacks_ui_sound_controller/base/scripts/ui_sound_controller.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 1709,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/maaacks_ui_sound_controller/base/scripts/ui_sound_controller.gd",
+    "score": 64.5,
+    "lines": 213,
+    "funcs": 20,
+    "signals": 0,
+    "exports": 29,
+    "docs": 8,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "20 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "crystal-bit__godot-game-template__addons__ggt-core__autoload__game_settings_config.gd",
+    "repo": "crystal-bit/godot-game-template",
+    "repo_slug": "crystal-bit__godot-game-template",
+    "repo_path": "addons/ggt-core/autoload/game_settings_config.gd",
+    "domain": "save",
+    "license": "MIT",
+    "stars": 993,
+    "parse_status": "OK",
+    "source_url": "https://github.com/crystal-bit/godot-game-template/blob/e9dc8926d156/addons/ggt-core/autoload/game_settings_config.gd",
+    "score": 64.0,
+    "lines": 152,
+    "funcs": 16,
+    "signals": 1,
+    "exports": 0,
+    "docs": 1,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "16 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "bitbrain__godot-gamejam__godot__settings__user_settings.gd",
+    "repo": "bitbrain/godot-gamejam",
+    "repo_slug": "bitbrain__godot-gamejam",
+    "repo_path": "godot/settings/user_settings.gd",
+    "domain": "save",
+    "license": "MIT",
+    "stars": 815,
+    "parse_status": "OK",
+    "source_url": "https://github.com/bitbrain/godot-gamejam/blob/159f2c47196a/godot/settings/user_settings.gd",
+    "score": 63.8,
+    "lines": 89,
+    "funcs": 9,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__audio__generator__generator_demo.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "audio/generator/generator_demo.gd",
+    "domain": "audio",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/audio/generator/generator_demo.gd",
+    "score": 57.6,
+    "lines": 47,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "GodotVR__godot-xr-tools__addons__godot-xr-tools__audio__surface_audio_type.gd",
+    "repo": "GodotVR/godot-xr-tools",
+    "repo_slug": "GodotVR__godot-xr-tools",
+    "repo_path": "addons/godot-xr-tools/audio/surface_audio_type.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 740,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotVR/godot-xr-tools/blob/6c6189bdfcdf855052ef1aeb9f3e0ec4c7a7eb60/addons/godot-xr-tools/audio/surface_audio_type.gd",
+    "score": 57.5,
+    "lines": 44,
+    "funcs": 1,
+    "signals": 0,
+    "exports": 6,
+    "docs": 10,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__audio__device_changer__Changer.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "audio/device_changer/Changer.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/audio/device_changer/Changer.gd",
+    "score": 56.6,
+    "lines": 47,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      4
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "耦合 $NodePath 引用x4"
+    ]
+   }
+  ],
+  "camera": [
+   {
+    "id": "godotengine__godot-demo-projects__3d__waypoints__waypoint.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/waypoints/waypoint.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/waypoints/waypoint.gd",
+    "score": 67.3,
+    "lines": 115,
+    "funcs": 2,
+    "signals": 0,
+    "exports": 2,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "有文档注释",
+     "@export",
+     "耦合 $NodePath 引用x2"
+    ]
+   },
+   {
+    "id": "GodotVR__godot-xr-tools__addons__godot-xr-tools__staging__loading_screen.gd",
+    "repo": "GodotVR/godot-xr-tools",
+    "repo_slug": "GodotVR__godot-xr-tools",
+    "repo_path": "addons/godot-xr-tools/staging/loading_screen.gd",
+    "domain": "animation",
+    "license": "MIT",
+    "stars": 740,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotVR/godot-xr-tools/blob/6c6189bdfcdf855052ef1aeb9f3e0ec4c7a7eb60/addons/godot-xr-tools/staging/loading_screen.gd",
+    "score": 67.3,
+    "lines": 154,
+    "funcs": 12,
+    "signals": 1,
+    "exports": 5,
+    "docs": 24,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      4
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "12 个函数",
+     "有文档注释",
+     "signal @export",
+     "耦合 $NodePath 引用x4"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__3d__physical_light_camera_units__options.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/physical_light_camera_units/options.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/physical_light_camera_units/options.gd",
+    "score": 66.8,
+    "lines": 121,
+    "funcs": 14,
+    "signals": 0,
+    "exports": 4,
+    "docs": 7,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      12
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "14 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 $NodePath 引用x12"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__3d__truck_town__vehicles__follow_camera.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/truck_town/vehicles/follow_camera.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/truck_town/vehicles/follow_camera.gd",
+    "score": 66.0,
+    "lines": 99,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 4,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__misc__large_world_coordinates__controls.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "misc/large_world_coordinates/controls.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/misc/large_world_coordinates/controls.gd",
+    "score": 66.0,
+    "lines": 65,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 5,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_spectator_view__cameras__stabilized_camera.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_spectator_view/cameras/stabilized_camera.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_spectator_view/cameras/stabilized_camera.gd",
+    "score": 65.5,
+    "lines": 54,
+    "funcs": 1,
+    "signals": 0,
+    "exports": 3,
+    "docs": 7,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "有文档注释",
+     "@export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__compute__texture__water_plane__water_plane.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "compute/texture/water_plane/water_plane.gd",
+    "domain": "animation",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/compute/texture/water_plane/water_plane.gd",
+    "score": 64.9,
+    "lines": 261,
+    "funcs": 9,
+    "signals": 0,
+    "exports": 4,
+    "docs": 2,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ],
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "@export",
+     "耦合 硬编码 res:// 路径x1/$NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__scripts__resources__phantom_camera_noise_3d.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd",
+    "score": 64.4,
+    "lines": 305,
+    "funcs": 30,
+    "signals": 0,
+    "exports": 14,
+    "docs": 55,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "30 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "combat_health": [
+   {
+    "id": "godotengine__godot-demo-projects__2d__finite_state_machine__player__weapon__sword.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/finite_state_machine/player/weapon/sword.gd",
+    "domain": "state_machine",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/finite_state_machine/player/weapon/sword.gd",
+    "score": 65.6,
+    "lines": 127,
+    "funcs": 10,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "10 个函数",
+     "signal ",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "gdquest-demos__godot-make-pro-2d-games__actors__health__Status.gd",
+    "repo": "gdquest-demos/godot-make-pro-2d-games",
+    "repo_slug": "gdquest-demos__godot-make-pro-2d-games",
+    "repo_path": "actors/health/Status.gd",
+    "domain": "combat",
+    "license": "MIT",
+    "stars": 1276,
+    "parse_status": "OK",
+    "source_url": "https://github.com/gdquest-demos/godot-make-pro-2d-games/blob/7290681309ffcd700c2c08a8e59a57bfbec14d5e/actors/health/Status.gd",
+    "score": 64.2,
+    "lines": 45,
+    "funcs": 3,
+    "signals": 2,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "ramaureirac__godot-tactical-rpg__data__models__view__control__tactics__t_ctrl_res.gd",
+    "repo": "ramaureirac/godot-tactical-rpg",
+    "repo_slug": "ramaureirac__godot-tactical-rpg",
+    "repo_path": "data/models/view/control/tactics/t_ctrl_res.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 978,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/models/view/control/tactics/t_ctrl_res.gd",
+    "score": 64.0,
+    "lines": 71,
+    "funcs": 7,
+    "signals": 7,
+    "exports": 2,
+    "docs": 18,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "ramaureirac__godot-tactical-rpg__data__models__world__combat__participant__pawn__pawn_res.gd",
+    "repo": "ramaureirac/godot-tactical-rpg",
+    "repo_slug": "ramaureirac__godot-tactical-rpg",
+    "repo_path": "data/models/world/combat/participant/pawn/pawn_res.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 978,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/models/world/combat/participant/pawn/pawn_res.gd",
+    "score": 64.0,
+    "lines": 76,
+    "funcs": 4,
+    "signals": 3,
+    "exports": 0,
+    "docs": 26,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "ramaureirac__godot-tactical-rpg__data__modules__tactics__level__pawn__pawn.gd",
+    "repo": "ramaureirac/godot-tactical-rpg",
+    "repo_slug": "ramaureirac__godot-tactical-rpg",
+    "repo_path": "data/modules/tactics/level/pawn/pawn.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 978,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/modules/tactics/level/pawn/pawn.gd",
+    "score": 61.9,
+    "lines": 113,
+    "funcs": 13,
+    "signals": 0,
+    "exports": 1,
+    "docs": 42,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ],
+     [
+      "$NodePath 引用",
+      4
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "13 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1/$NodePath 引用x4",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__2d__role_playing_game__combat__combatants__combatant.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/role_playing_game/combat/combatants/combatant.gd",
+    "domain": "state_machine",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/role_playing_game/combat/combatants/combatant.gd",
+    "score": 60.3,
+    "lines": 44,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 2,
+    "docs": 0,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "signal @export",
+     "耦合 $NodePath 引用x2",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__2d__role_playing_game__combat__combatants__health.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/role_playing_game/combat/combatants/health.gd",
+    "domain": "combat",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/role_playing_game/combat/combatants/health.gd",
+    "score": 58.5,
+    "lines": 35,
+    "funcs": 4,
+    "signals": 2,
+    "exports": 3,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "4 个函数",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "ramaureirac__godot-tactical-rpg__data__models__world__stats__stats_res.gd",
+    "repo": "ramaureirac/godot-tactical-rpg",
+    "repo_slug": "ramaureirac__godot-tactical-rpg",
+    "repo_path": "data/models/world/stats/stats_res.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 978,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/models/world/stats/stats_res.gd",
+    "score": 57.8,
+    "lines": 46,
+    "funcs": 1,
+    "signals": 0,
+    "exports": 13,
+    "docs": 12,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "data_resource": [
+   {
+    "id": "dialogic-godot__dialogic__addons__dialogic__Editor__dialogic_editor.gd",
+    "repo": "dialogic-godot/dialogic",
+    "repo_slug": "dialogic-godot__dialogic",
+    "repo_path": "addons/dialogic/Editor/dialogic_editor.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Editor/dialogic_editor.gd",
+    "score": 65.6,
+    "lines": 71,
+    "funcs": 8,
+    "signals": 3,
+    "exports": 0,
+    "docs": 11,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "GodotNuts__GodotFirebase__addons__godot-firebase__firebase__firebase.gd",
+    "repo": "GodotNuts/GodotFirebase",
+    "repo_slug": "GodotNuts__GodotFirebase",
+    "repo_path": "addons/godot-firebase/firebase/firebase.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 689,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotNuts/GodotFirebase/blob/68be88690f8afd1be505f17e16af685bf33572b9/addons/godot-firebase/firebase/firebase.gd",
+    "score": 64.8,
+    "lines": 168,
+    "funcs": 8,
+    "signals": 0,
+    "exports": 1,
+    "docs": 25,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      2
+     ],
+     [
+      "$NodePath 引用",
+      7
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x2/$NodePath 引用x7"
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__scripts__resources__phantom_camera_noise_2d.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd",
+    "score": 64.4,
+    "lines": 232,
+    "funcs": 24,
+    "signals": 0,
+    "exports": 11,
+    "docs": 38,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "24 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__great_games_library__resources__ReferenceNodeResource__ReferenceNodeResource.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/great_games_library/resources/ReferenceNodeResource/ReferenceNodeResource.gd",
+    "domain": "animation",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/resources/ReferenceNodeResource/ReferenceNodeResource.gd",
+    "score": 64.4,
+    "lines": 53,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 0,
+    "docs": 10,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__great_games_library__resources__SaveableResource__SaveableResource.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/great_games_library/resources/SaveableResource/SaveableResource.gd",
+    "domain": "save",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/resources/SaveableResource/SaveableResource.gd",
+    "score": 64.4,
+    "lines": 134,
+    "funcs": 12,
+    "signals": 2,
+    "exports": 3,
+    "docs": 14,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "12 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__resource_manager__scripts__ResourcePropertyEditor.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/resource_manager/scripts/ResourcePropertyEditor.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/resource_manager/scripts/ResourcePropertyEditor.gd",
+    "score": 64.4,
+    "lines": 45,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "dreadpon__godot_spatial_gardener__addons__dreadpon.spatial_gardener__arborist__placement_transform.gd",
+    "repo": "dreadpon/godot_spatial_gardener",
+    "repo_slug": "dreadpon__godot_spatial_gardener",
+    "repo_path": "addons/dreadpon.spatial_gardener/arborist/placement_transform.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1319,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dreadpon/godot_spatial_gardener/blob/77b822f50ded7211f91c0f0588d7b7c8bedac5f6/addons/dreadpon.spatial_gardener/arborist/placement_transform.gd",
+    "score": 64.2,
+    "lines": 53,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 4,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "don-tnowe__godot-resources-as-sheets-plugin__addons__resources_spreadsheet_view__editor_resource_array_picker.gd",
+    "repo": "don-tnowe/godot-resources-as-sheets-plugin",
+    "repo_slug": "don-tnowe__godot-resources-as-sheets-plugin",
+    "repo_path": "addons/resources_spreadsheet_view/editor_resource_array_picker.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1031,
+    "parse_status": "OK",
+    "source_url": "https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/addons/resources_spreadsheet_view/editor_resource_array_picker.gd",
+    "score": 64.0,
+    "lines": 73,
+    "funcs": 6,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "signal "
+    ]
+   }
+  ],
+  "debug": [
+   {
+    "id": "Ark2000__PankuConsole__addons__panku_console__modules__native_logger__godot_log_monitor.gd",
+    "repo": "Ark2000/PankuConsole",
+    "repo_slug": "Ark2000__PankuConsole",
+    "repo_path": "addons/panku_console/modules/native_logger/godot_log_monitor.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1436,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Ark2000/PankuConsole/blob/863324dfb752cc19a0520d759ee2007259b8417f/addons/panku_console/modules/native_logger/godot_log_monitor.gd",
+    "score": 64.3,
+    "lines": 63,
+    "funcs": 4,
+    "signals": 3,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "csprance__gecs__addons__gecs__debug__gecs_editor_graph_panel.gd",
+    "repo": "csprance/gecs",
+    "repo_slug": "csprance__gecs",
+    "repo_path": "addons/gecs/debug/gecs_editor_graph_panel.gd",
+    "domain": "ui",
+    "license": "CC0-1.0",
+    "stars": 630,
+    "parse_status": "OK",
+    "source_url": "https://github.com/csprance/gecs/blob/8d2d2b2ddc21b2825712e17419192cedca3d4dd3/addons/gecs/debug/gecs_editor_graph_panel.gd",
+    "score": 63.6,
+    "lines": 394,
+    "funcs": 16,
+    "signals": 1,
+    "exports": 0,
+    "docs": 25,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "16 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "heroiclabs__nakama-godot__test_suite__base_test.gd",
+    "repo": "heroiclabs/nakama-godot",
+    "repo_slug": "heroiclabs__nakama-godot",
+    "repo_path": "test_suite/base_test.gd",
+    "domain": "ui",
+    "license": "Apache-2.0",
+    "stars": 783,
+    "parse_status": "OK",
+    "source_url": "https://github.com/heroiclabs/nakama-godot/blob/6dc7b3951d98/test_suite/base_test.gd",
+    "score": 60.8,
+    "lines": 137,
+    "funcs": 17,
+    "signals": 0,
+    "exports": 0,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "17 个函数",
+     "有文档注释"
+    ]
+   },
+   {
+    "id": "crystal-bit__godot-game-template__addons__debug_menu__debug_menu.gd",
+    "repo": "crystal-bit/godot-game-template",
+    "repo_slug": "crystal-bit__godot-game-template",
+    "repo_path": "addons/debug_menu/debug_menu.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 993,
+    "parse_status": "OK",
+    "source_url": "https://github.com/crystal-bit/godot-game-template/blob/e9dc8926d156/addons/debug_menu/debug_menu.gd",
+    "score": 59.7,
+    "lines": 626,
+    "funcs": 14,
+    "signals": 0,
+    "exports": 22,
+    "docs": 15,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      5
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "14 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 $NodePath 引用x5"
+    ]
+   },
+   {
+    "id": "godot-extended-libraries__godot-debug-menu__addons__debug_menu__debug_menu.gd",
+    "repo": "godot-extended-libraries/godot-debug-menu",
+    "repo_slug": "godot-extended-libraries__godot-debug-menu",
+    "repo_path": "addons/debug_menu/debug_menu.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 674,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/addons/debug_menu/debug_menu.gd",
+    "score": 59.4,
+    "lines": 484,
+    "funcs": 12,
+    "signals": 0,
+    "exports": 21,
+    "docs": 10,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      5
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "12 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 $NodePath 引用x5"
+    ]
+   },
+   {
+    "id": "bitbrain__beehave__addons__beehave__debug__global_debugger.gd",
+    "repo": "bitbrain/beehave",
+    "repo_slug": "bitbrain__beehave",
+    "repo_path": "addons/beehave/debug/global_debugger.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 3312,
+    "parse_status": "OK",
+    "source_url": "https://github.com/bitbrain/beehave/blob/fe589153fa780a3f88989578ceb5f539afffb7c2/addons/beehave/debug/global_debugger.gd",
+    "score": 57.0,
+    "lines": 74,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数"
+    ]
+   },
+   {
+    "id": "bitbrain__beehave__addons__beehave__debug__new_node_blackboard.gd",
+    "repo": "bitbrain/beehave",
+    "repo_slug": "bitbrain__beehave",
+    "repo_path": "addons/beehave/debug/new_node_blackboard.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 3312,
+    "parse_status": "OK",
+    "source_url": "https://github.com/bitbrain/beehave/blob/fe589153fa780a3f88989578ceb5f539afffb7c2/addons/beehave/debug/new_node_blackboard.gd",
+    "score": 57.0,
+    "lines": 85,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数"
+    ]
+   },
+   {
+    "id": "hi-godot__godot-ai__plugin__addons__godot_ai__utils__log_buffer.gd",
+    "repo": "hi-godot/godot-ai",
+    "repo_slug": "hi-godot__godot-ai",
+    "repo_path": "plugin/addons/godot_ai/utils/log_buffer.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3268,
+    "parse_status": "OK",
+    "source_url": "https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/plugin/addons/godot_ai/utils/log_buffer.gd",
+    "score": 57.0,
+    "lines": 71,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 0,
+    "docs": 22,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "editor_tooling": [
+   {
+    "id": "HungryProton__scatter__addons__proton_scatter__src__stack__inspector_plugin__ui__modifier__components__base_parameter.gd",
+    "repo": "HungryProton/scatter",
+    "repo_slug": "HungryProton__scatter",
+    "repo_path": "addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/base_parameter.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3017,
+    "parse_status": "OK",
+    "source_url": "https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/base_parameter.gd",
+    "score": 65.0,
+    "lines": 63,
+    "funcs": 8,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "don-tnowe__godot-resources-as-sheets-plugin__addons__resources_spreadsheet_view__plugin.gd",
+    "repo": "don-tnowe/godot-resources-as-sheets-plugin",
+    "repo_slug": "don-tnowe__godot-resources-as-sheets-plugin",
+    "repo_path": "addons/resources_spreadsheet_view/plugin.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1031,
+    "parse_status": "OK",
+    "source_url": "https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/addons/resources_spreadsheet_view/plugin.gd",
+    "score": 56.0,
+    "lines": 47,
+    "funcs": 6,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数"
+    ]
+   },
+   {
+    "id": "don-tnowe__godot-resources-as-sheets-plugin__addons__resources_spreadsheet_view__editor_view.gd",
+    "repo": "don-tnowe/godot-resources-as-sheets-plugin",
+    "repo_slug": "don-tnowe__godot-resources-as-sheets-plugin",
+    "repo_path": "addons/resources_spreadsheet_view/editor_view.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1031,
+    "parse_status": "OK",
+    "source_url": "https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/addons/resources_spreadsheet_view/editor_view.gd",
+    "score": 55.8,
+    "lines": 541,
+    "funcs": 34,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "34 个函数",
+     "signal ",
+     "耦合 硬编码 res:// 路径x1"
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__inspector__phantom_camera_inspector_plugin.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/inspector/phantom_camera_inspector_plugin.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/inspector/phantom_camera_inspector_plugin.gd",
+    "score": 53.9,
+    "lines": 50,
+    "funcs": 3,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "耦合 硬编码 res:// 路径x1"
+    ]
+   },
+   {
+    "id": "mhgolkar__Arrow__nodes__entry__inspector.gd",
+    "repo": "mhgolkar/Arrow",
+    "repo_slug": "mhgolkar__Arrow",
+    "repo_path": "nodes/entry/inspector.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1363,
+    "parse_status": "OK",
+    "source_url": "https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/nodes/entry/inspector.gd",
+    "score": 52.7,
+    "lines": 88,
+    "funcs": 3,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      3
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "耦合 $NodePath 引用x3"
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__scripts__panel__editor.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/scripts/panel/editor.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/panel/editor.gd",
+    "score": 42.1,
+    "lines": 27,
+    "funcs": 1,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK"
+    ]
+   },
+   {
+    "id": "mhgolkar__Arrow__scripts__editor__panels__inspector.gd",
+    "repo": "mhgolkar/Arrow",
+    "repo_slug": "mhgolkar__Arrow",
+    "repo_path": "scripts/editor/panels/inspector.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1363,
+    "parse_status": "FAIL",
+    "source_url": "https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/inspector.gd",
+    "score": 39.3,
+    "lines": 138,
+    "funcs": 11,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse FAIL(依赖原工程)",
+     "体量适中",
+     "11 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "mhgolkar__Arrow__scripts__editor__panels__inspector_project.gd",
+    "repo": "mhgolkar/Arrow",
+    "repo_slug": "mhgolkar__Arrow",
+    "repo_path": "scripts/editor/panels/inspector_project.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1363,
+    "parse_status": "FAIL",
+    "source_url": "https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/inspector_project.gd",
+    "score": 39.3,
+    "lines": 180,
+    "funcs": 22,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse FAIL(依赖原工程)",
+     "体量适中",
+     "22 个函数",
+     "signal "
+    ]
+   }
+  ],
+  "input": [
+   {
+    "id": "godotengine__godot-demo-projects__3d__squash_the_creeps__Player.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/squash_the_creeps/Player.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/squash_the_creeps/Player.gd",
+    "score": 70.6,
+    "lines": 78,
+    "funcs": 3,
+    "signals": 1,
+    "exports": 4,
+    "docs": 4,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "有文档注释",
+     "signal @export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "Maaack__Godot-Game-Template__addons__maaacks_game_template__base__nodes__utilities__capture_focus.gd",
+    "repo": "Maaack/Godot-Game-Template",
+    "repo_slug": "Maaack__Godot-Game-Template",
+    "repo_path": "addons/maaacks_game_template/base/nodes/utilities/capture_focus.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1709,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Maaack/Godot-Game-Template/blob/5cc611f7dfcd1850f0f5877c8315dd59a0388938/addons/maaacks_game_template/base/nodes/utilities/capture_focus.gd",
+    "score": 69.5,
+    "lines": 76,
+    "funcs": 7,
+    "signals": 0,
+    "exports": 7,
+    "docs": 14,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释",
+     "@export"
+    ]
+   },
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__great_games_library__nodes__DebugPausing__DebugPausing.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/great_games_library/nodes/DebugPausing/DebugPausing.gd",
+    "domain": "input",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/nodes/DebugPausing/DebugPausing.gd",
+    "score": 69.4,
+    "lines": 82,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 3,
+    "docs": 10,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "@export"
+    ]
+   },
+   {
+    "id": "RodZill4__material-maker__material_maker__html5.gd",
+    "repo": "RodZill4/material-maker",
+    "repo_slug": "RodZill4__material-maker",
+    "repo_path": "material_maker/html5.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6030,
+    "parse_status": "OK",
+    "source_url": "https://github.com/RodZill4/material-maker/blob/7d6daae3c74c09720afe4138ce09699ab3591ce1/material_maker/html5.gd",
+    "score": 65.6,
+    "lines": 86,
+    "funcs": 3,
+    "signals": 2,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_composition_layers__handle_pointers.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_composition_layers/handle_pointers.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_composition_layers/handle_pointers.gd",
+    "score": 65.5,
+    "lines": 84,
+    "funcs": 3,
+    "signals": 0,
+    "exports": 2,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_hand_tracking_demo__hand_mesh.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_hand_tracking_demo/hand_mesh.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_hand_tracking_demo/hand_mesh.gd",
+    "score": 65.5,
+    "lines": 45,
+    "funcs": 1,
+    "signals": 0,
+    "exports": 1,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "有文档注释",
+     "@export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__3d__platformer__touch_screen_ui__virtual_joystick__virtual_joystick.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/platformer/touch_screen_ui/virtual_joystick/virtual_joystick.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/platformer/touch_screen_ui/virtual_joystick/virtual_joystick.gd",
+    "score": 65.3,
+    "lines": 179,
+    "funcs": 9,
+    "signals": 0,
+    "exports": 10,
+    "docs": 9,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 $NodePath 引用x2",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__2d__dodge_the_creeps__player.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/dodge_the_creeps/player.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/dodge_the_creeps/player.gd",
+    "score": 64.9,
+    "lines": 58,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      3
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "signal @export",
+     "耦合 $NodePath 引用x3"
+    ]
+   }
+  ],
+  "inventory_items": [
+   {
+    "id": "nathanhoad__godot_dialogue_manager__addons__dialogue_manager__nodes__responses_menu__dialogue_responses_menu.gd",
+    "repo": "nathanhoad/godot_dialogue_manager",
+    "repo_slug": "nathanhoad__godot_dialogue_manager",
+    "repo_path": "addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd",
+    "domain": "ai",
+    "license": "MIT",
+    "stars": 3946,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nathanhoad/godot_dialogue_manager/blob/ebfc3f0cb6e146f8b27c76be288157fcde0f0ffc/addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd",
+    "score": 65.2,
+    "lines": 201,
+    "funcs": 9,
+    "signals": 2,
+    "exports": 5,
+    "docs": 11,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "RodZill4__material-maker__material_maker__panels__library__library_tree.gd",
+    "repo": "RodZill4/material-maker",
+    "repo_slug": "RodZill4__material-maker",
+    "repo_path": "material_maker/panels/library/library_tree.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 6030,
+    "parse_status": "OK",
+    "source_url": "https://github.com/RodZill4/material-maker/blob/7d6daae3c74c09720afe4138ce09699ab3591ce1/material_maker/panels/library/library_tree.gd",
+    "score": 65.1,
+    "lines": 64,
+    "funcs": 3,
+    "signals": 0,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "dialogic-godot__dialogic__addons__dialogic__Modules__StyleEditor__Components__style_layer_tree.gd",
+    "repo": "dialogic-godot/dialogic",
+    "repo_slug": "dialogic-godot__dialogic",
+    "repo_path": "addons/dialogic/Modules/StyleEditor/Components/style_layer_tree.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Modules/StyleEditor/Components/style_layer_tree.gd",
+    "score": 64.6,
+    "lines": 57,
+    "funcs": 3,
+    "signals": 1,
+    "exports": 0,
+    "docs": 2,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "mhgolkar__Arrow__scripts__editor__quick_preferences.gd",
+    "repo": "mhgolkar/Arrow",
+    "repo_slug": "mhgolkar__Arrow",
+    "repo_path": "scripts/editor/quick_preferences.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1363,
+    "parse_status": "OK",
+    "source_url": "https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/quick_preferences.gd",
+    "score": 64.3,
+    "lines": 59,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "dreadpon__godot_spatial_gardener__addons__dreadpon.spatial_gardener__scene_converter__convert_dialog.gd",
+    "repo": "dreadpon/godot_spatial_gardener",
+    "repo_slug": "dreadpon__godot_spatial_gardener",
+    "repo_path": "addons/dreadpon.spatial_gardener/scene_converter/convert_dialog.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1319,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dreadpon/godot_spatial_gardener/blob/77b822f50ded7211f91c0f0588d7b7c8bedac5f6/addons/dreadpon.spatial_gardener/scene_converter/convert_dialog.gd",
+    "score": 64.2,
+    "lines": 69,
+    "funcs": 10,
+    "signals": 3,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "10 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "viniciusgerevini__godot-aseprite-wizard__addons__AsepriteWizard__interface__shared__tree__resource_tree.gd",
+    "repo": "viniciusgerevini/godot-aseprite-wizard",
+    "repo_slug": "viniciusgerevini__godot-aseprite-wizard",
+    "repo_path": "addons/AsepriteWizard/interface/shared/tree/resource_tree.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 1396,
+    "parse_status": "OK",
+    "source_url": "https://github.com/viniciusgerevini/godot-aseprite-wizard/blob/18ebea9868ea567782ae9e53b27ad260dbc8e062/addons/AsepriteWizard/interface/shared/tree/resource_tree.gd",
+    "score": 63.9,
+    "lines": 59,
+    "funcs": 8,
+    "signals": 2,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal ",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "mhgolkar__Arrow__scripts__editor__panels__preferences_ald_menu.gd",
+    "repo": "mhgolkar/Arrow",
+    "repo_slug": "mhgolkar__Arrow",
+    "repo_path": "scripts/editor/panels/preferences_ald_menu.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1363,
+    "parse_status": "OK",
+    "source_url": "https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/preferences_ald_menu.gd",
+    "score": 63.3,
+    "lines": 46,
+    "funcs": 3,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "RodZill4__material-maker__addons__gut__gui__ResultsTree.gd",
+    "repo": "RodZill4/material-maker",
+    "repo_slug": "RodZill4__material-maker",
+    "repo_path": "addons/gut/gui/ResultsTree.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6030,
+    "parse_status": "OK",
+    "source_url": "https://github.com/RodZill4/material-maker/blob/7d6daae3c74c09720afe4138ce09699ab3591ce1/addons/gut/gui/ResultsTree.gd",
+    "score": 63.1,
+    "lines": 372,
+    "funcs": 21,
+    "signals": 1,
+    "exports": 3,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      3
+     ],
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "21 个函数",
+     "signal @export",
+     "耦合 硬编码 res:// 路径x3/$NodePath 引用x1"
+    ]
+   }
+  ],
+  "modding": [
+   {
+    "id": "hi-godot__godot-ai__migration_bridge__migration_coordinator.gd",
+    "repo": "hi-godot/godot-ai",
+    "repo_slug": "hi-godot__godot-ai",
+    "repo_path": "migration_bridge/migration_coordinator.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3268,
+    "parse_status": "OK",
+    "source_url": "https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/migration_bridge/migration_coordinator.gd",
+    "score": 67.2,
+    "lines": 217,
+    "funcs": 6,
+    "signals": 1,
+    "exports": 0,
+    "docs": 18,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      4
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "有文档注释",
+     "signal ",
+     "耦合 硬编码 res:// 路径x4"
+    ]
+   },
+   {
+    "id": "hi-godot__godot-ai__plugin__addons__godot_ai__utils__update_activation_runner.gd",
+    "repo": "hi-godot/godot-ai",
+    "repo_slug": "hi-godot__godot-ai",
+    "repo_path": "plugin/addons/godot_ai/utils/update_activation_runner.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3268,
+    "parse_status": "OK",
+    "source_url": "https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/plugin/addons/godot_ai/utils/update_activation_runner.gd",
+    "score": 58.5,
+    "lines": 395,
+    "funcs": 18,
+    "signals": 0,
+    "exports": 0,
+    "docs": 5,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      5
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "18 个函数",
+     "有文档注释",
+     "耦合 硬编码 res:// 路径x5"
+    ]
+   },
+   {
+    "id": "GodotModding__godot-mod-loader__addons__mod_loader__restart_notification.gd",
+    "repo": "GodotModding/godot-mod-loader",
+    "repo_slug": "GodotModding__godot-mod-loader",
+    "repo_path": "addons/mod_loader/restart_notification.gd",
+    "domain": "ui",
+    "license": "CC0-1.0",
+    "stars": 704,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/restart_notification.gd",
+    "score": 56.2,
+    "lines": 38,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "4 个函数",
+     "@export"
+    ]
+   },
+   {
+    "id": "barcoderdev__unitypackage_godot__unitypackage_godot__lib__unitypackage__lib__quaterion_builder.gd",
+    "repo": "barcoderdev/unitypackage_godot",
+    "repo_slug": "barcoderdev__unitypackage_godot",
+    "repo_path": "unitypackage_godot/lib/unitypackage/lib/quaterion_builder.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 698,
+    "parse_status": "OK",
+    "source_url": "https://github.com/barcoderdev/unitypackage_godot/blob/63ca781aff8ff3ab94c32f7f114fea6249e07f2b/unitypackage_godot/lib/unitypackage/lib/quaterion_builder.gd",
+    "score": 45.7,
+    "lines": 49,
+    "funcs": 2,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "GodotModding__godot-mod-loader__addons__JSON_Schema_Validator__json_schema_validator.gd",
+    "repo": "GodotModding/godot-mod-loader",
+    "repo_slug": "GodotModding__godot-mod-loader",
+    "repo_path": "addons/JSON_Schema_Validator/json_schema_validator.gd",
+    "domain": "ui",
+    "license": "CC0-1.0",
+    "stars": 704,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/JSON_Schema_Validator/json_schema_validator.gd",
+    "score": 42.8,
+    "lines": 520,
+    "funcs": 11,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "11 个函数",
+     "耦合 $NodePath 引用x1",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "GodotModding__godot-mod-loader__addons__mod_loader__mod_loader.gd",
+    "repo": "GodotModding/godot-mod-loader",
+    "repo_slug": "GodotModding__godot-mod-loader",
+    "repo_path": "addons/mod_loader/mod_loader.gd",
+    "domain": "ui",
+    "license": "CC0-1.0",
+    "stars": 704,
+    "parse_status": "FAIL",
+    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/mod_loader.gd",
+    "score": 42.3,
+    "lines": 260,
+    "funcs": 4,
+    "signals": 3,
+    "exports": 0,
+    "docs": 5,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse FAIL(依赖原工程)",
+     "体量适中",
+     "4 个函数",
+     "有文档注释",
+     "signal ",
+     "耦合 硬编码 res:// 路径x2"
+    ]
+   },
+   {
+    "id": "GodotModding__godot-mod-loader__addons__mod_loader__internal__cli.gd",
+    "repo": "GodotModding/godot-mod-loader",
+    "repo_slug": "GodotModding__godot-mod-loader",
+    "repo_path": "addons/mod_loader/internal/cli.gd",
+    "domain": "ui",
+    "license": "CC0-1.0",
+    "stars": 704,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/internal/cli.gd",
+    "score": 40.7,
+    "lines": 89,
+    "funcs": 0,
+    "signals": 0,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "GodotModding__godot-mod-loader__addons__mod_loader__resources__mod_user_profile.gd",
+    "repo": "GodotModding/godot-mod-loader",
+    "repo_slug": "GodotModding__godot-mod-loader",
+    "repo_path": "addons/mod_loader/resources/mod_user_profile.gd",
+    "domain": "save",
+    "license": "CC0-1.0",
+    "stars": 704,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/resources/mod_user_profile.gd",
+    "score": 40.7,
+    "lines": 26,
+    "funcs": 1,
+    "signals": 0,
+    "exports": 0,
+    "docs": 11,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "有文档注释",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "movement": [
+   {
+    "id": "godotengine__godot-demo-projects__3d__squash_the_creeps__Player.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/squash_the_creeps/Player.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/squash_the_creeps/Player.gd",
+    "score": 70.6,
+    "lines": 78,
+    "funcs": 3,
+    "signals": 1,
+    "exports": 4,
+    "docs": 4,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "有文档注释",
+     "signal @export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__3d__squash_the_creeps__Mob.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/squash_the_creeps/Mob.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/squash_the_creeps/Mob.gd",
+    "score": 65.6,
+    "lines": 45,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 2,
+    "docs": 2,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "signal @export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__3d__platformer__touch_screen_ui__virtual_joystick__virtual_joystick.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "3d/platformer/touch_screen_ui/virtual_joystick/virtual_joystick.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/platformer/touch_screen_ui/virtual_joystick/virtual_joystick.gd",
+    "score": 65.3,
+    "lines": 179,
+    "funcs": 9,
+    "signals": 0,
+    "exports": 10,
+    "docs": 9,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 $NodePath 引用x2",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__2d__dodge_the_creeps__player.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/dodge_the_creeps/player.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/dodge_the_creeps/player.gd",
+    "score": 64.9,
+    "lines": 58,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      3
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "signal @export",
+     "耦合 $NodePath 引用x3"
+    ]
+   },
+   {
+    "id": "ramaureirac__godot-tactical-rpg__data__models__view__camera__tactics__t_cam_res.gd",
+    "repo": "ramaureirac/godot-tactical-rpg",
+    "repo_slug": "ramaureirac__godot-tactical-rpg",
+    "repo_path": "data/models/view/camera/tactics/t_cam_res.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 978,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/models/view/camera/tactics/t_cam_res.gd",
+    "score": 64.0,
+    "lines": 136,
+    "funcs": 3,
+    "signals": 3,
+    "exports": 20,
+    "docs": 41,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_character_centric_movement__player.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_character_centric_movement/player.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_character_centric_movement/player.gd",
+    "score": 63.9,
+    "lines": 155,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 3,
+    "docs": 1,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      6
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "@export",
+     "耦合 $NodePath 引用x6"
+    ]
+   },
+   {
+    "id": "OctoD__godot-gameplay-systems__addons__godot_gameplay_systems__extended_character_nodes__nodes__2d__point_and_click_2d.gd",
+    "repo": "OctoD/godot-gameplay-systems",
+    "repo_slug": "OctoD__godot-gameplay-systems",
+    "repo_path": "addons/godot_gameplay_systems/extended_character_nodes/nodes/2d/point_and_click_2d.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 746,
+    "parse_status": "OK",
+    "source_url": "https://github.com/OctoD/godot-gameplay-systems/blob/9349931cc7a5/addons/godot_gameplay_systems/extended_character_nodes/nodes/2d/point_and_click_2d.gd",
+    "score": 63.7,
+    "lines": 93,
+    "funcs": 8,
+    "signals": 1,
+    "exports": 6,
+    "docs": 15,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "OctoD__godot-gameplay-systems__addons__godot_gameplay_systems__extended_character_nodes__nodes__3d__point_and_click_3d.gd",
+    "repo": "OctoD/godot-gameplay-systems",
+    "repo_slug": "OctoD__godot-gameplay-systems",
+    "repo_path": "addons/godot_gameplay_systems/extended_character_nodes/nodes/3d/point_and_click_3d.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 746,
+    "parse_status": "OK",
+    "source_url": "https://github.com/OctoD/godot-gameplay-systems/blob/9349931cc7a5/addons/godot_gameplay_systems/extended_character_nodes/nodes/3d/point_and_click_3d.gd",
+    "score": 63.7,
+    "lines": 115,
+    "funcs": 7,
+    "signals": 1,
+    "exports": 7,
+    "docs": 14,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "network": [
+   {
+    "id": "godotengine__godot-demo-projects__networking__multiplayer_bomber__gamestate.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "networking/multiplayer_bomber/gamestate.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/multiplayer_bomber/gamestate.gd",
+    "score": 69.7,
+    "lines": 156,
+    "funcs": 15,
+    "signals": 5,
+    "exports": 0,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ],
+     [
+      "get_node 字面路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "15 个函数",
+     "有文档注释",
+     "signal ",
+     "耦合 硬编码 res:// 路径x1/get_node 字面路径x1"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__networking__multiplayer_pong__logic__paddle.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "networking/multiplayer_pong/logic/paddle.gd",
+    "domain": "input",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/multiplayer_pong/logic/paddle.gd",
+    "score": 65.6,
+    "lines": 54,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "@export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "GodotNuts__GodotFirebase__addons__godot-firebase__firebase__firebase.gd",
+    "repo": "GodotNuts/GodotFirebase",
+    "repo_slug": "GodotNuts__GodotFirebase",
+    "repo_path": "addons/godot-firebase/firebase/firebase.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 689,
+    "parse_status": "OK",
+    "source_url": "https://github.com/GodotNuts/GodotFirebase/blob/68be88690f8afd1be505f17e16af685bf33572b9/addons/godot-firebase/firebase/firebase.gd",
+    "score": 64.8,
+    "lines": 168,
+    "funcs": 8,
+    "signals": 0,
+    "exports": 1,
+    "docs": 25,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      2
+     ],
+     [
+      "$NodePath 引用",
+      7
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x2/$NodePath 引用x7"
+    ]
+   },
+   {
+    "id": "foxssake__netfox__examples__multiplayer-fps__scripts__node-pool.gd",
+    "repo": "foxssake/netfox",
+    "repo_slug": "foxssake__netfox",
+    "repo_path": "examples/multiplayer-fps/scripts/node-pool.gd",
+    "domain": "network",
+    "license": "MIT",
+    "stars": 1121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/foxssake/netfox/blob/cf5189d18e98766022c8c1c5e637a6a30c4c3703/examples/multiplayer-fps/scripts/node-pool.gd",
+    "score": 64.1,
+    "lines": 42,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 4,
+    "docs": 4,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "yurineko73__Godot-MCP-Native__addons__godot_mcp__native_mcp__mcp_transport_base.gd",
+    "repo": "yurineko73/Godot-MCP-Native",
+    "repo_slug": "yurineko73__Godot-MCP-Native",
+    "repo_path": "addons/godot_mcp/native_mcp/mcp_transport_base.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 862,
+    "parse_status": "OK",
+    "source_url": "https://github.com/yurineko73/Godot-MCP-Native/blob/eef4807190e7/addons/godot_mcp/native_mcp/mcp_transport_base.gd",
+    "score": 63.9,
+    "lines": 75,
+    "funcs": 7,
+    "signals": 4,
+    "exports": 0,
+    "docs": 21,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "Ark2000__PankuConsole__addons__panku_console__modules__check_latest_release__network.gd",
+    "repo": "Ark2000/PankuConsole",
+    "repo_slug": "Ark2000__PankuConsole",
+    "repo_path": "addons/panku_console/modules/check_latest_release/network.gd",
+    "domain": "network",
+    "license": "MIT",
+    "stars": 1436,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Ark2000/PankuConsole/blob/863324dfb752cc19a0520d759ee2007259b8417f/addons/panku_console/modules/check_latest_release/network.gd",
+    "score": 63.3,
+    "lines": 63,
+    "funcs": 3,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__networking__multiplayer_pong__logic__pong.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "networking/multiplayer_pong/logic/pong.gd",
+    "domain": "network",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/multiplayer_pong/logic/pong.gd",
+    "score": 62.5,
+    "lines": 57,
+    "funcs": 3,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      7
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "signal ",
+     "耦合 $NodePath 引用x7"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__networking__websocket_chat__websocket__WebSocketClient.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "networking/websocket_chat/websocket/WebSocketClient.gd",
+    "domain": "network",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/websocket_chat/websocket/WebSocketClient.gd",
+    "score": 61.0,
+    "lines": 77,
+    "funcs": 8,
+    "signals": 3,
+    "exports": 2,
+    "docs": 0,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "procedural": [
+   {
+    "id": "HungryProton__scatter__addons__proton_scatter__src__common__physics_helper.gd",
+    "repo": "HungryProton/scatter",
+    "repo_slug": "HungryProton__scatter",
+    "repo_path": "addons/proton_scatter/src/common/physics_helper.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3017,
+    "parse_status": "OK",
+    "source_url": "https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/common/physics_helper.gd",
+    "score": 65.0,
+    "lines": 107,
+    "funcs": 6,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__scripts__resources__phantom_camera_noise_2d.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd",
+    "score": 64.4,
+    "lines": 232,
+    "funcs": 24,
+    "signals": 0,
+    "exports": 11,
+    "docs": 38,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "24 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__scripts__resources__phantom_camera_noise_3d.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd",
+    "score": 64.4,
+    "lines": 305,
+    "funcs": 30,
+    "signals": 0,
+    "exports": 14,
+    "docs": 55,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "30 个函数",
+     "有文档注释",
+     "@export",
+     "耦合 硬编码 res:// 路径x1",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "RodZill4__material-maker__material_maker__windows__sdf_builder__gizmo_arrow.gd",
+    "repo": "RodZill4/material-maker",
+    "repo_slug": "RodZill4__material-maker",
+    "repo_path": "material_maker/windows/sdf_builder/gizmo_arrow.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6030,
+    "parse_status": "OK",
+    "source_url": "https://github.com/RodZill4/material-maker/blob/7d6daae3c74c09720afe4138ce09699ab3591ce1/material_maker/windows/sdf_builder/gizmo_arrow.gd",
+    "score": 63.8,
+    "lines": 75,
+    "funcs": 4,
+    "signals": 2,
+    "exports": 2,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      5
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "signal @export",
+     "耦合 $NodePath 引用x5"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__compute__heightmap__main.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "compute/heightmap/main.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/compute/heightmap/main.gd",
+    "score": 63.5,
+    "lines": 264,
+    "funcs": 14,
+    "signals": 0,
+    "exports": 2,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      7
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "14 个函数",
+     "@export",
+     "耦合 $NodePath 引用x7"
+    ]
+   },
+   {
+    "id": "ToumaKamijou__Yugens-Terrain-Authoring-Toolkit__scripts__camera_controller.gd",
+    "repo": "ToumaKamijou/Yugens-Terrain-Authoring-Toolkit",
+    "repo_slug": "ToumaKamijou__Yugens-Terrain-Authoring-Toolkit",
+    "repo_path": "scripts/camera_controller.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 663,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ToumaKamijou/Yugens-Terrain-Authoring-Toolkit/blob/5a46446e757d8a57ea42621a6fa77adcfd568e41/scripts/camera_controller.gd",
+    "score": 63.3,
+    "lines": 80,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "@export",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "ToumaKamijou__Yugens-Terrain-Authoring-Toolkit__addons__MarchingSquaresTerrain__resources__mst_chunk_data.gd",
+    "repo": "ToumaKamijou/Yugens-Terrain-Authoring-Toolkit",
+    "repo_slug": "ToumaKamijou__Yugens-Terrain-Authoring-Toolkit",
+    "repo_path": "addons/MarchingSquaresTerrain/resources/mst_chunk_data.gd",
+    "domain": "save",
+    "license": "MIT",
+    "stars": 663,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ToumaKamijou/Yugens-Terrain-Authoring-Toolkit/blob/5a46446e757d8a57ea42621a6fa77adcfd568e41/addons/MarchingSquaresTerrain/resources/mst_chunk_data.gd",
+    "score": 63.1,
+    "lines": 68,
+    "funcs": 3,
+    "signals": 0,
+    "exports": 21,
+    "docs": 11,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "3 个函数",
+     "有文档注释",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__networking__webrtc_signaling__server__ws_webrtc_server.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "networking/webrtc_signaling/server/ws_webrtc_server.gd",
+    "domain": "network",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/webrtc_signaling/server/ws_webrtc_server.gd",
+    "score": 63.0,
+    "lines": 253,
+    "funcs": 6,
+    "signals": 0,
+    "exports": 0,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "有文档注释"
+    ]
+   }
+  ],
+  "save_load": [
+   {
+    "id": "mbrlabs__Lorien__lorien__Misc__Settings.gd",
+    "repo": "mbrlabs/Lorien",
+    "repo_slug": "mbrlabs__Lorien",
+    "repo_path": "lorien/Misc/Settings.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6865,
+    "parse_status": "OK",
+    "source_url": "https://github.com/mbrlabs/Lorien/blob/17e32227dfce5477292d9f0a55d6cb07d37a2bb1/lorien/Misc/Settings.gd",
+    "score": 65.7,
+    "lines": 93,
+    "funcs": 8,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__great_games_library__resources__SaveableResource__SaveableResource.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/great_games_library/resources/SaveableResource/SaveableResource.gd",
+    "domain": "save",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/resources/SaveableResource/SaveableResource.gd",
+    "score": 64.4,
+    "lines": 134,
+    "funcs": 12,
+    "signals": 2,
+    "exports": 3,
+    "docs": 14,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "12 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "crystal-bit__godot-game-template__addons__ggt-core__autoload__game_settings_config.gd",
+    "repo": "crystal-bit/godot-game-template",
+    "repo_slug": "crystal-bit__godot-game-template",
+    "repo_path": "addons/ggt-core/autoload/game_settings_config.gd",
+    "domain": "save",
+    "license": "MIT",
+    "stars": 993,
+    "parse_status": "OK",
+    "source_url": "https://github.com/crystal-bit/godot-game-template/blob/e9dc8926d156/addons/ggt-core/autoload/game_settings_config.gd",
+    "score": 64.0,
+    "lines": 152,
+    "funcs": 16,
+    "signals": 1,
+    "exports": 0,
+    "docs": 1,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "16 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "yurineko73__Godot-MCP-Native__addons__godot_mcp__native_mcp__mcp_resource_manager.gd",
+    "repo": "yurineko73/Godot-MCP-Native",
+    "repo_slug": "yurineko73__Godot-MCP-Native",
+    "repo_path": "addons/godot_mcp/native_mcp/mcp_resource_manager.gd",
+    "domain": "general",
+    "license": "MIT",
+    "stars": 862,
+    "parse_status": "OK",
+    "source_url": "https://github.com/yurineko73/Godot-MCP-Native/blob/eef4807190e7/addons/godot_mcp/native_mcp/mcp_resource_manager.gd",
+    "score": 63.9,
+    "lines": 135,
+    "funcs": 7,
+    "signals": 2,
+    "exports": 0,
+    "docs": 9,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释",
+     "signal ",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "RodZill4__material-maker__addons__gut__gui__ResultsTree.gd",
+    "repo": "RodZill4/material-maker",
+    "repo_slug": "RodZill4__material-maker",
+    "repo_path": "addons/gut/gui/ResultsTree.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6030,
+    "parse_status": "OK",
+    "source_url": "https://github.com/RodZill4/material-maker/blob/7d6daae3c74c09720afe4138ce09699ab3591ce1/addons/gut/gui/ResultsTree.gd",
+    "score": 63.1,
+    "lines": 372,
+    "funcs": 21,
+    "signals": 1,
+    "exports": 3,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      3
+     ],
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "21 个函数",
+     "signal @export",
+     "耦合 硬编码 res:// 路径x3/$NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "ramokz__phantom-camera__addons__phantom_camera__scripts__panel__updater__download_update_panel.gd",
+    "repo": "ramokz/phantom-camera",
+    "repo_slug": "ramokz__phantom-camera",
+    "repo_path": "addons/phantom_camera/scripts/panel/updater/download_update_panel.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3640,
+    "parse_status": "OK",
+    "source_url": "https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/panel/updater/download_update_panel.gd",
+    "score": 62.3,
+    "lines": 166,
+    "funcs": 8,
+    "signals": 2,
+    "exports": 0,
+    "docs": 2,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      4
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal ",
+     "耦合 硬编码 res:// 路径x4"
+    ]
+   },
+   {
+    "id": "nezvers__Godot-GameTemplate__addons__great_games_library__nodes__LoadManager__LoadManager.gd",
+    "repo": "nezvers/Godot-GameTemplate",
+    "repo_slug": "nezvers__Godot-GameTemplate",
+    "repo_path": "addons/great_games_library/nodes/LoadManager/LoadManager.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1670,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/great_games_library/nodes/LoadManager/LoadManager.gd",
+    "score": 61.4,
+    "lines": 66,
+    "funcs": 7,
+    "signals": 0,
+    "exports": 0,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释"
+    ]
+   },
+   {
+    "id": "Orama-Interactive__Pixelorama__addons__keychain__ShortcutProfile.gd",
+    "repo": "Orama-Interactive/Pixelorama",
+    "repo_slug": "Orama-Interactive__Pixelorama",
+    "repo_path": "addons/keychain/ShortcutProfile.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 10855,
+    "parse_status": "OK",
+    "source_url": "https://github.com/Orama-Interactive/Pixelorama/blob/fae9327992f1506f340b920e0fa6515a88298079/addons/keychain/ShortcutProfile.gd",
+    "score": 61.0,
+    "lines": 51,
+    "funcs": 5,
+    "signals": 0,
+    "exports": 4,
+    "docs": 0,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "@export",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "state_machine": [
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_character_centric_movement__start_vr.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_character_centric_movement/start_vr.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_character_centric_movement/start_vr.gd",
+    "score": 71.0,
+    "lines": 127,
+    "funcs": 7,
+    "signals": 4,
+    "exports": 1,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "有文档注释",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "dialogic-godot__dialogic__addons__dialogic__Editor__Common__update_manager.gd",
+    "repo": "dialogic-godot/dialogic",
+    "repo_slug": "dialogic-godot__dialogic",
+    "repo_path": "addons/dialogic/Editor/Common/update_manager.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Editor/Common/update_manager.gd",
+    "score": 66.2,
+    "lines": 194,
+    "funcs": 10,
+    "signals": 2,
+    "exports": 0,
+    "docs": 3,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      4
+     ],
+     [
+      "get_node 字面路径",
+      1
+     ],
+     [
+      "$NodePath 引用",
+      3
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "10 个函数",
+     "有文档注释",
+     "signal ",
+     "耦合 硬编码 res:// 路径x4/get_node 字面路径x1/$NodePath 引用x3"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__2d__finite_state_machine__state_machine__state_machine.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/finite_state_machine/state_machine/state_machine.gd",
+    "domain": "state_machine",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/finite_state_machine/state_machine/state_machine.gd",
+    "score": 66.0,
+    "lines": 88,
+    "funcs": 7,
+    "signals": 1,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__networking__webrtc_signaling__client__ws_webrtc_client.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "networking/webrtc_signaling/client/ws_webrtc_client.gd",
+    "domain": "network",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/networking/webrtc_signaling/client/ws_webrtc_client.gd",
+    "score": 66.0,
+    "lines": 132,
+    "funcs": 10,
+    "signals": 9,
+    "exports": 3,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "10 个函数",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_binding_modifier_demo__start_vr.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_binding_modifier_demo/start_vr.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_binding_modifier_demo/start_vr.gd",
+    "score": 66.0,
+    "lines": 116,
+    "funcs": 6,
+    "signals": 3,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_spectator_view__start_vr.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_spectator_view/start_vr.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_spectator_view/start_vr.gd",
+    "score": 66.0,
+    "lines": 126,
+    "funcs": 7,
+    "signals": 4,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "7 个函数",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__2d__finite_state_machine__player__weapon__sword.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "2d/finite_state_machine/player/weapon/sword.gd",
+    "domain": "state_machine",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/2d/finite_state_machine/player/weapon/sword.gd",
+    "score": 65.6,
+    "lines": 127,
+    "funcs": 10,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "10 个函数",
+     "signal ",
+     "耦合 $NodePath 引用x1"
+    ]
+   },
+   {
+    "id": "gdquest-demos__godot-open-rpg__src__common__screen_transitions__screen_transition.gd",
+    "repo": "gdquest-demos/godot-open-rpg",
+    "repo_slug": "gdquest-demos__godot-open-rpg",
+    "repo_path": "src/common/screen_transitions/screen_transition.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3028,
+    "parse_status": "OK",
+    "source_url": "https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/src/common/screen_transitions/screen_transition.gd",
+    "score": 64.6,
+    "lines": 91,
+    "funcs": 4,
+    "signals": 1,
+    "exports": 0,
+    "docs": 19,
+    "has_class_name": true,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      1
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "有文档注释",
+     "signal ",
+     "耦合 $NodePath 引用x1",
+     "含 class_name(需改名)"
+    ]
+   }
+  ],
+  "ui": [
+   {
+    "id": "derkork__godot-statecharts__godot_state_charts_examples__cooldown__skill_button__skill_button.gd",
+    "repo": "derkork/godot-statecharts",
+    "repo_slug": "derkork__godot-statecharts",
+    "repo_path": "godot_state_charts_examples/cooldown/skill_button/skill_button.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 1623,
+    "parse_status": "OK",
+    "source_url": "https://github.com/derkork/godot-statecharts/blob/76d226a3efac66a72aea825382b320c94808f409/godot_state_charts_examples/cooldown/skill_button/skill_button.gd",
+    "score": 69.4,
+    "lines": 55,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 1,
+    "docs": 10,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "dialogic-godot__dialogic__addons__dialogic__Modules__Choice__node_choice_button.gd",
+    "repo": "dialogic-godot/dialogic",
+    "repo_slug": "dialogic-godot__dialogic",
+    "repo_path": "addons/dialogic/Modules/Choice/node_choice_button.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6121,
+    "parse_status": "OK",
+    "source_url": "https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Modules/Choice/node_choice_button.gd",
+    "score": 65.6,
+    "lines": 124,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 5,
+    "docs": 47,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "5 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "RodZill4__material-maker__addons__gut__gut_menu.gd",
+    "repo": "RodZill4/material-maker",
+    "repo_slug": "RodZill4__material-maker",
+    "repo_path": "addons/gut/gut_menu.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 6030,
+    "parse_status": "OK",
+    "source_url": "https://github.com/RodZill4/material-maker/blob/7d6daae3c74c09720afe4138ce09699ab3591ce1/addons/gut/gut_menu.gd",
+    "score": 65.6,
+    "lines": 107,
+    "funcs": 8,
+    "signals": 9,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "godotengine__godot-demo-projects__xr__openxr_spectator_view__main.gd",
+    "repo": "godotengine/godot-demo-projects",
+    "repo_slug": "godotengine__godot-demo-projects",
+    "repo_path": "xr/openxr_spectator_view/main.gd",
+    "domain": "movement",
+    "license": "MIT",
+    "stars": 9711,
+    "parse_status": "OK",
+    "source_url": "https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_spectator_view/main.gd",
+    "score": 65.3,
+    "lines": 44,
+    "funcs": 4,
+    "signals": 0,
+    "exports": 1,
+    "docs": 1,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      2
+     ]
+    ],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "4 个函数",
+     "@export",
+     "耦合 $NodePath 引用x2"
+    ]
+   },
+   {
+    "id": "nathanhoad__godot_dialogue_manager__addons__dialogue_manager__nodes__responses_menu__dialogue_responses_menu.gd",
+    "repo": "nathanhoad/godot_dialogue_manager",
+    "repo_slug": "nathanhoad__godot_dialogue_manager",
+    "repo_path": "addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd",
+    "domain": "ai",
+    "license": "MIT",
+    "stars": 3946,
+    "parse_status": "OK",
+    "source_url": "https://github.com/nathanhoad/godot_dialogue_manager/blob/ebfc3f0cb6e146f8b27c76be288157fcde0f0ffc/addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd",
+    "score": 65.2,
+    "lines": 201,
+    "funcs": 9,
+    "signals": 2,
+    "exports": 5,
+    "docs": 11,
+    "has_class_name": true,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "9 个函数",
+     "有文档注释",
+     "signal @export",
+     "含 class_name(需改名)"
+    ]
+   },
+   {
+    "id": "HungryProton__scatter__addons__proton_scatter__src__stack__inspector_plugin__ui__modifier__components__base_parameter.gd",
+    "repo": "HungryProton/scatter",
+    "repo_slug": "HungryProton__scatter",
+    "repo_path": "addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/base_parameter.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3017,
+    "parse_status": "OK",
+    "source_url": "https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/base_parameter.gd",
+    "score": 65.0,
+    "lines": 63,
+    "funcs": 8,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "8 个函数",
+     "signal "
+    ]
+   },
+   {
+    "id": "HungryProton__scatter__addons__proton_scatter__src__stack__inspector_plugin__ui__modifier__components__curve_panel.gd",
+    "repo": "HungryProton/scatter",
+    "repo_slug": "HungryProton__scatter",
+    "repo_path": "addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/curve_panel.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3017,
+    "parse_status": "OK",
+    "source_url": "https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/curve_panel.gd",
+    "score": 65.0,
+    "lines": 351,
+    "funcs": 16,
+    "signals": 1,
+    "exports": 10,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "16 个函数",
+     "signal @export"
+    ]
+   },
+   {
+    "id": "HungryProton__scatter__addons__proton_scatter__src__stack__inspector_plugin__ui__modifier__drag_container.gd",
+    "repo": "HungryProton/scatter",
+    "repo_slug": "HungryProton__scatter",
+    "repo_path": "addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/drag_container.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 3017,
+    "parse_status": "OK",
+    "source_url": "https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/drag_container.gd",
+    "score": 65.0,
+    "lines": 100,
+    "funcs": 6,
+    "signals": 1,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "6 个函数",
+     "signal "
+    ]
+   }
+  ]
+ }
+}

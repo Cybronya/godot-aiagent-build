@@ -1,0 +1,22 @@
+{
+  "full_name": "godot-extended-libraries/godot-debug-menu",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 674,
+  "branch": "master",
+  "commit_sha": "ff124615a7da",
+  "commit_sha_full": "ff124615a7da981722b3927343b9965a6a156718",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 2,
+  "slug": "godot-extended-libraries__godot-debug-menu",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

@@ -1,0 +1,22 @@
+{
+  "full_name": "poingstudios/godot-admob-plugin",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 656,
+  "branch": "master",
+  "commit_sha": "4dc91441c4ba",
+  "commit_sha_full": "4dc91441c4baa185a237a6b9156fb8ffff9a7524",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 0,
+  "slug": "poingstudios__godot-admob-plugin",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

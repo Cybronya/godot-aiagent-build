@@ -1,0 +1,24 @@
+{
+  "full_name": "kyzfrintin/Godot-Mixing-Desk",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 672,
+  "branch": "master",
+  "commit_sha": "762161a4ce84",
+  "commit_sha_full": "762161a4ce840bf4cd52eda70c7f114ecd9f5188",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 30,
+  "slug": "kyzfrintin__Godot-Mixing-Desk",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

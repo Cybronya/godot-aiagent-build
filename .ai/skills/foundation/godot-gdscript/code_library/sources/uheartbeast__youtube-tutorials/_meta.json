@@ -1,0 +1,24 @@
+{
+  "full_name": "uheartbeast/youtube-tutorials",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 627,
+  "branch": "master",
+  "commit_sha": "87eba5bf8f77",
+  "commit_sha_full": "87eba5bf8f7796029c39033b107b064e2969bbad",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 16,
+  "slug": "uheartbeast__youtube-tutorials",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

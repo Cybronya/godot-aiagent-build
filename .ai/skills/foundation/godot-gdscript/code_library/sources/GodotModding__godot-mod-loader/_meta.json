@@ -1,0 +1,22 @@
+{
+  "full_name": "GodotModding/godot-mod-loader",
+  "default_branch": "4.x-dev",
+  "license": "CC0-1.0",
+  "license_source": "github_api_spdx",
+  "stars": 704,
+  "branch": "4.x-dev",
+  "commit_sha": "2fbf7b0671ae",
+  "commit_sha_full": "2fbf7b0671aec9e1999617055e40c275214d3ae9",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 33,
+  "slug": "GodotModding__godot-mod-loader",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "CC0-1.0",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

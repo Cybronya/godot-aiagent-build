@@ -1,0 +1,24 @@
+{
+  "full_name": "loudsmilestudios/TetraForce",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 673,
+  "branch": "master",
+  "commit_sha": "e48e2f3a02db",
+  "commit_sha_full": "e48e2f3a02dbea022df0f5326f82fe5b760fac81",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 110,
+  "slug": "loudsmilestudios__TetraForce",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

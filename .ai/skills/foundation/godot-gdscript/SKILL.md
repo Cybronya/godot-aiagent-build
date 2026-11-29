@@ -132,12 +132,39 @@ search   # GitHub API 按 star 自动发现 (language:gdscript, 许可证白名�
 fetch    # codeload tarball 下载, 抽取 .gd/.gdshader + LICENSE + README
 catalog  # 蒸馏到 references/, sha256 去重, 生成 catalog.yaml + INDEX.md
 check    # scratch 工程 + godot --headless 批量 parse 检查, 回填 parse_status
+distill  # 打分 + 能力域聚类 → code_library/DIGEST.md / distill.json
 reindex  # 从 catalog.yaml 重写 INDEX.md
 ```
 
 - `GITHUB_TOKEN` 环境变量可选，用于提高搜索 API 速率（10 -> 30 次/分）。
 - 只收宽松许可证（MIT/BSD/CC0/Apache 等）；GPL/AGPL/未知许可证的仓库默认跳过。
 - 重新收集：`catalog` 会重建 references 与索引；`check` 回填 parse 状态。
+
+## 蒸馏与知识固化（2026-11-29 增补）
+
+`catalog` 只是「去重 + 索引」，不等于可复用。真正的蒸馏是三步：
+
+```text
+check    # 真 parse 校验（Script.reload()），回填 parse_status
+distill  # 打分 + 17 个能力域聚类 → code_library/DIGEST.md + distill.json
+promote  # 选中片段 → Features/<name> 脚手架（实现仍需 Agent 重写）
+```
+
+- 检索顺序：`DIGEST.md`（先按能力域看 Top）→ `catalog.yaml` 全文 → `references/`。
+- `DIGEST.md` / `distill.json` 由 `tools/godot_distill.py` 生成，**不要手改**。
+- 蒸馏后的自研资产放 `examples/<domain>/`：带出处头 + headless 自测
+  （`godot --headless --path . -s res://.../test_xxx.gd`）。
+
+### 校验口径（重要）
+
+旧 harness 用 `load(path) != null` 判 parse 成功，但 Godot 对语法错误、
+未知标识符的文件**同样返回非空 GDScript**，因此历史 `parse_status: OK` 是假阳性。
+正确写法是 `(res as GDScript).reload()` 取 `Error`。
+
+- 全库 7770 个去重片段实测：**OK 1770 / FAIL 5788 / shader 212**（4.7.2.stable）。
+- FAIL 主因是片段依赖原工程：autoload、`class_name`、预加载资源、信号连接。
+- 只校验部分仓库：`check --repos a/b,c/d`，其余条目状态保持不变。
+- 全量一次跑会超出单次 headless 时限，按 1000–1600 片段分块跑（每块约 2 分钟）。
 
 ## Agent 使用规则
 

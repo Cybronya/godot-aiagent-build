@@ -746,8 +746,12 @@ func _init() -> void:
         var line := list_file.get_line().strip_edges()
         if line.is_empty():
             continue
-        var script := load(line)
-        results.store_line(("OK " if script != null else "FAIL ") + line)
+        # load() 对语法错误/缺失类也返回非空 GDScript，必须 reload() 取 Error。
+        var res := load(line)
+        var err := ERR_PARSE_ERROR
+        if res is GDScript:
+            err = (res as GDScript).reload()
+        results.store_line(("OK " if err == OK else "FAIL ") + line)
     results.close()
     quit()
 """
@@ -770,7 +774,15 @@ def cmd_check(args: argparse.Namespace) -> None:
         encoding="utf-8")
     (CHECK_DIR / "check.gd").write_text(CHECK_HARNESS_GD, encoding="utf-8")
     file_list: list[tuple[str, str]] = []  # (res_path, catalog_id)
+    allowed: set[str] | None = None
+    if getattr(args, "repos", None):
+        wanted = {s.strip() for s in args.repos.split(",") if s.strip()}
+        allowed = {e["id"] for e in _read_catalog_entries()
+                   if e.get("repo_slug") in wanted or e.get("repo") in wanted}
+        print(f"[check] 子集模式: {', '.join(sorted(wanted))} -> {len(allowed)} 片段")
     for f in sorted(REFERENCES_DIR.rglob("*.gd")):
+        if allowed is not None and f.name not in allowed:
+            continue
         domain = f.parent.name
         dst = src / f"{domain}__{f.name}"
         shutil.copy2(f, dst)
@@ -783,7 +795,8 @@ def cmd_check(args: argparse.Namespace) -> None:
     proc = subprocess.run(
         [GODOT_BIN, "--headless", "--path", str(CHECK_DIR),
          "-s", "res://check.gd", "--", "list.txt", "results.txt"],
-        capture_output=True, text=True, timeout=600, cwd=str(CHECK_DIR))
+        capture_output=True, text=True, cwd=str(CHECK_DIR),
+        timeout=getattr(args, "timeout", 600) or 600)
     status_raw = {}
     if out_path.exists():
         for line in out_path.read_text(encoding="utf-8").splitlines():
@@ -803,6 +816,10 @@ def cmd_check(args: argparse.Namespace) -> None:
             continue
         if e.get("parse_status") == "skipped_shader":
             continue
+        if allowed is not None and e["id"] not in allowed:
+            continue  # 子集模式下不覆盖未校验条目的既有状态
+        if allowed is not None and e["id"] not in allowed:
+            continue  # 子集模式下不覆盖未校验条目的既有状态
         st = by_id.get(e["id"], "unchecked")
         e["parse_status"] = st
         if st == "OK":
@@ -1150,6 +1167,10 @@ def main() -> None:
     c.set_defaults(fn=cmd_catalog)
 
     k = sub.add_parser("check")
+    k.add_argument("--repos", default="",
+                   help="只校验这些 repo_slug（逗号分隔），其余条目状态不变")
+    k.add_argument("--timeout", type=int, default=600,
+                   help="单次 headless 运行的秒级超时（片段多时调大）")
     k.set_defaults(fn=cmd_check)
 
     r = sub.add_parser("reindex", help="从 catalog.yaml 重读并重写 INDEX.md")

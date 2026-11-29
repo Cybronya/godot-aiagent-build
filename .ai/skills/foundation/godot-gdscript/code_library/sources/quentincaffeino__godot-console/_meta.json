@@ -1,0 +1,22 @@
+{
+  "full_name": "quentincaffeino/godot-console",
+  "default_branch": "develop",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 678,
+  "branch": "develop",
+  "commit_sha": "ac7212124420",
+  "commit_sha_full": "ac72121244200a77b27335810a7a79024cc73d5f",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 58,
+  "slug": "quentincaffeino__godot-console",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

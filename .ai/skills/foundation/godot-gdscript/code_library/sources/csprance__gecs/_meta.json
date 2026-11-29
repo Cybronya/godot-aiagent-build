@@ -1,0 +1,24 @@
+{
+  "full_name": "csprance/gecs",
+  "default_branch": "main",
+  "license": "CC0-1.0",
+  "license_source": "github_api_spdx",
+  "stars": 630,
+  "branch": "main",
+  "commit_sha": "8d2d2b2ddc21",
+  "commit_sha_full": "8d2d2b2ddc21b2825712e17419192cedca3d4dd3",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 631,
+  "slug": "csprance__gecs",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "CC0-1.0",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

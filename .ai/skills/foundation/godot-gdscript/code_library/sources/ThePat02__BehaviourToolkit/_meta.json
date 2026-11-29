@@ -1,0 +1,24 @@
+{
+  "full_name": "ThePat02/BehaviourToolkit",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 684,
+  "branch": "main",
+  "commit_sha": "8c8164c19c63",
+  "commit_sha_full": "8c8164c19c63377d8decb1c369dc0c47c418e756",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 74,
+  "slug": "ThePat02__BehaviourToolkit",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

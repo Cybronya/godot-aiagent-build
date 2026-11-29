@@ -1,0 +1,22 @@
+{
+  "full_name": "Bonkahe/SunshineClouds2",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 643,
+  "branch": "main",
+  "commit_sha": "a73a80b08fb3",
+  "commit_sha_full": "a73a80b08fb37b255f8f10d49debd71e5541bd70",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 7,
+  "slug": "Bonkahe__SunshineClouds2",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

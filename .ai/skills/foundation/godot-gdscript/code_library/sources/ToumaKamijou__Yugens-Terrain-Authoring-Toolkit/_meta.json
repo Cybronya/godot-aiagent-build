@@ -1,0 +1,24 @@
+{
+  "full_name": "ToumaKamijou/Yugens-Terrain-Authoring-Toolkit",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 663,
+  "branch": "main",
+  "commit_sha": "5a46446e757d",
+  "commit_sha_full": "5a46446e757d8a57ea42621a6fa77adcfd568e41",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 77,
+  "slug": "ToumaKamijou__Yugens-Terrain-Authoring-Toolkit",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

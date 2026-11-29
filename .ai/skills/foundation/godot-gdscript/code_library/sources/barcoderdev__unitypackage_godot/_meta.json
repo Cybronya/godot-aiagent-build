@@ -1,0 +1,24 @@
+{
+  "full_name": "barcoderdev/unitypackage_godot",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 698,
+  "branch": "main",
+  "commit_sha": "63ca781aff8f",
+  "commit_sha_full": "63ca781aff8ff3ab94c32f7f114fea6249e07f2b",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 15,
+  "slug": "barcoderdev__unitypackage_godot",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

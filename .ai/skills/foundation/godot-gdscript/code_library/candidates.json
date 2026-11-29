@@ -1,12 +1,12 @@
 [
   {
     "full_name": "Orama-Interactive/Pixelorama",
-    "stars": 10882,
+    "stars": 11241,
     "license": "MIT",
     "license_ok": true,
     "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
     "default_branch": "master",
-    "pushed_at": "2026-10-27T21:14:05Z",
+    "pushed_at": "2026-11-28T03:17:31Z",
     "topics": [
       "animation",
       "art",
@@ -33,18 +33,18 @@
   },
   {
     "full_name": "godotengine/godot-demo-projects",
-    "stars": 9727,
+    "stars": 9853,
     "license": "MIT",
     "license_ok": true,
     "description": "Demonstration and Template Projects",
     "default_branch": "master",
-    "pushed_at": "2026-10-08T09:33:27Z",
+    "pushed_at": "2026-11-25T00:26:25Z",
     "topics": [],
     "html_url": "https://github.com/godotengine/godot-demo-projects"
   },
   {
     "full_name": "mbrlabs/Lorien",
-    "stars": 6865,
+    "stars": 6899,
     "license": "MIT",
     "license_ok": true,
     "description": "Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot.",
@@ -62,13 +62,33 @@
     "html_url": "https://github.com/mbrlabs/Lorien"
   },
   {
+    "full_name": "RodZill4/material-maker",
+    "stars": 6354,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
+    "default_branch": "master",
+    "pushed_at": "2026-11-28T07:16:54Z",
+    "topics": [
+      "glsl",
+      "godot-engine",
+      "godotengine",
+      "material-maker",
+      "painting",
+      "procedural-generation",
+      "texture-synthesis",
+      "textures"
+    ],
+    "html_url": "https://github.com/RodZill4/material-maker"
+  },
+  {
     "full_name": "dialogic-godot/dialogic",
-    "stars": 6128,
+    "stars": 6196,
     "license": "MIT",
     "license_ok": true,
     "description": "💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game!",
     "default_branch": "main",
-    "pushed_at": "2026-08-30T13:29:27Z",
+    "pushed_at": "2026-11-19T13:48:33Z",
     "topics": [
       "addon",
       "dialogic",
@@ -83,33 +103,13 @@
     "html_url": "https://github.com/dialogic-godot/dialogic"
   },
   {
-    "full_name": "RodZill4/material-maker",
-    "stars": 6059,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
-    "default_branch": "master",
-    "pushed_at": "2026-10-25T09:18:13Z",
-    "topics": [
-      "glsl",
-      "godot-engine",
-      "godotengine",
-      "material-maker",
-      "painting",
-      "procedural-generation",
-      "texture-synthesis",
-      "textures"
-    ],
-    "html_url": "https://github.com/RodZill4/material-maker"
-  },
-  {
     "full_name": "nathanhoad/godot_dialogue_manager",
-    "stars": 3950,
+    "stars": 4012,
     "license": "MIT",
     "license_ok": true,
     "description": "A powerful nonlinear dialogue system for Godot",
     "default_branch": "main",
-    "pushed_at": "2026-10-29T13:28:22Z",
+    "pushed_at": "2026-11-29T09:43:15Z",
     "topics": [
       "addon",
       "csharp",
@@ -124,13 +124,30 @@
     "html_url": "https://github.com/nathanhoad/godot_dialogue_manager"
   },
   {
+    "full_name": "hi-godot/godot-ai",
+    "stars": 3742,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
+    "default_branch": "main",
+    "pushed_at": "2026-11-28T15:35:23Z",
+    "topics": [
+      "ai",
+      "game-development",
+      "godot",
+      "godot-plugin",
+      "mcp"
+    ],
+    "html_url": "https://github.com/hi-godot/godot-ai"
+  },
+  {
     "full_name": "ramokz/phantom-camera",
-    "stars": 3643,
+    "stars": 3684,
     "license": "MIT",
     "license_ok": true,
     "description": "A Camera addon for Godot 4. Inspired by Cinemachine.",
     "default_branch": "main",
-    "pushed_at": "2026-10-27T21:08:58Z",
+    "pushed_at": "2026-11-22T18:36:38Z",
     "topics": [
       "addon",
       "camera",
@@ -143,8 +160,19 @@
     "html_url": "https://github.com/ramokz/phantom-camera"
   },
   {
+    "full_name": "JHDev2006/Super-Mario-Bros.-Remastered-Public",
+    "stars": 3357,
+    "license": "GPL-3.0",
+    "license_ok": false,
+    "description": "A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom level system!",
+    "default_branch": "main",
+    "pushed_at": "2026-11-14T14:45:10Z",
+    "topics": [],
+    "html_url": "https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public"
+  },
+  {
     "full_name": "bitbrain/beehave",
-    "stars": 3314,
+    "stars": 3336,
     "license": "MIT",
     "license_ok": true,
     "description": "🐝 behavior tree AI for Godot Engine",
@@ -164,47 +192,19 @@
     "html_url": "https://github.com/bitbrain/beehave"
   },
   {
-    "full_name": "JHDev2006/Super-Mario-Bros.-Remastered-Public",
-    "stars": 3283,
-    "license": "GPL-3.0",
-    "license_ok": false,
-    "description": "A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom level system!",
-    "default_branch": "main",
-    "pushed_at": "2026-10-17T14:33:08Z",
-    "topics": [],
-    "html_url": "https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public"
-  },
-  {
-    "full_name": "hi-godot/godot-ai",
-    "stars": 3276,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
-    "default_branch": "main",
-    "pushed_at": "2026-10-29T13:06:38Z",
-    "topics": [
-      "ai",
-      "game-development",
-      "godot",
-      "godot-plugin",
-      "mcp"
-    ],
-    "html_url": "https://github.com/hi-godot/godot-ai"
-  },
-  {
     "full_name": "j-p-higgins/SoundThread",
-    "stars": 3260,
+    "stars": 3287,
     "license": "MIT",
     "license_ok": true,
     "description": "Node based GUI for The Composers Desktop Project",
     "default_branch": "main",
-    "pushed_at": "2026-10-09T17:08:24Z",
+    "pushed_at": "2026-11-29T07:30:37Z",
     "topics": [],
     "html_url": "https://github.com/j-p-higgins/SoundThread"
   },
   {
     "full_name": "gdquest-demos/godot-open-rpg",
-    "stars": 3037,
+    "stars": 3096,
     "license": "MIT",
     "license_ok": true,
     "description": "Learn to create turn-based combat with this Open Source RPG demo ⚔",
@@ -226,7 +226,7 @@
   },
   {
     "full_name": "HungryProton/scatter",
-    "stars": 3020,
+    "stars": 3048,
     "license": "MIT",
     "license_ok": true,
     "description": "Godot engine addon to randomly fill an area with props or other scenes. Mirror of https://codeberg.org/hungryproton/proton_scatter",
@@ -237,7 +237,7 @@
   },
   {
     "full_name": "git-learning-game/oh-my-git",
-    "stars": 2902,
+    "stars": 2916,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "An interactive Git learning game!",
@@ -255,12 +255,12 @@
   },
   {
     "full_name": "GDQuest/learn-gdscript",
-    "stars": 2814,
+    "stars": 2831,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Learn Godot's GDScript programming language from zero, right in your browser, for free.",
     "default_branch": "main",
-    "pushed_at": "2026-10-29T12:53:09Z",
+    "pushed_at": "2026-11-24T06:54:06Z",
     "topics": [
       "education",
       "game-development",
@@ -271,12 +271,12 @@
   },
   {
     "full_name": "MewPurPur/GodSVG",
-    "stars": 2787,
+    "stars": 2819,
     "license": "MIT",
     "license_ok": true,
     "description": "A vector graphics application for structured SVG editing, available on all major desktop platforms and on web. Currently in late alpha.",
     "default_branch": "main",
-    "pushed_at": "2026-10-24T08:01:07Z",
+    "pushed_at": "2026-11-26T15:57:41Z",
     "topics": [
       "blue-fox",
       "gdscript",
@@ -295,7 +295,7 @@
   },
   {
     "full_name": "bitwes/Gut",
-    "stars": 2772,
+    "stars": 2799,
     "license": "unknown",
     "license_ok": false,
     "description": "Godot Unit Test.  Unit testing tool for Godot Game Engine.",
@@ -311,7 +311,7 @@
   },
   {
     "full_name": "KsanaDock/Microverse",
-    "stars": 2505,
+    "stars": 2524,
     "license": "MIT",
     "license_ok": true,
     "description": "A god-simulation sandbox game built on Godot 4 as a multi-agent AI social simulation system. In this virtual world, AI characters possess independent thinking and memory, capable of autonomous social interactions, task completion, and developing complex social relationships through continuous communication.",
@@ -327,12 +327,12 @@
   },
   {
     "full_name": "Zylann/godot_heightmap_plugin",
-    "stars": 2286,
+    "stars": 2302,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "HeightMap terrain for Godot implemented in GDScript",
     "default_branch": "master",
-    "pushed_at": "2026-07-30T20:14:30Z",
+    "pushed_at": "2026-11-13T17:47:58Z",
     "topics": [
       "game-development",
       "godot-engine",
@@ -343,7 +343,7 @@
   },
   {
     "full_name": "gdquest-demos/godot-4-procedural-generation",
-    "stars": 1934,
+    "stars": 1963,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Procedural generation algorithms and demos for the Godot game engine",
@@ -360,8 +360,27 @@
     "html_url": "https://github.com/gdquest-demos/godot-4-procedural-generation"
   },
   {
+    "full_name": "Maaack/Godot-Game-Template",
+    "stars": 1762,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T06:29:49Z",
+    "topics": [
+      "game-development",
+      "godot",
+      "godot-addon",
+      "godot-plugin",
+      "godot-template",
+      "godot4",
+      "template-project"
+    ],
+    "html_url": "https://github.com/Maaack/Godot-Game-Template"
+  },
+  {
     "full_name": "SirRamEsq/SmartShape2D",
-    "stars": 1761,
+    "stars": 1762,
     "license": "MIT",
     "license_ok": true,
     "description": "A 2D Terrain Tool for Godot",
@@ -375,7 +394,7 @@
   },
   {
     "full_name": "protongraph/protongraph",
-    "stars": 1750,
+    "stars": 1755,
     "license": "MIT",
     "license_ok": true,
     "description": "Experimental node-based software for procedural content generation",
@@ -390,32 +409,13 @@
     "html_url": "https://github.com/protongraph/protongraph"
   },
   {
-    "full_name": "Maaack/Godot-Game-Template",
-    "stars": 1712,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
-    "default_branch": "main",
-    "pushed_at": "2026-10-29T05:10:21Z",
-    "topics": [
-      "game-development",
-      "godot",
-      "godot-addon",
-      "godot-plugin",
-      "godot-template",
-      "godot4",
-      "template-project"
-    ],
-    "html_url": "https://github.com/Maaack/Godot-Game-Template"
-  },
-  {
     "full_name": "nezvers/Godot-GameTemplate",
-    "stars": 1671,
+    "stars": 1677,
     "license": "MIT",
     "license_ok": true,
     "description": "Template for top-down shooter, with solutions for tough problems.",
     "default_branch": "master",
-    "pushed_at": "2026-06-18T16:13:49Z",
+    "pushed_at": "2026-11-01T21:49:58Z",
     "topics": [
       "async",
       "gdscript",
@@ -430,8 +430,19 @@
     "html_url": "https://github.com/nezvers/Godot-GameTemplate"
   },
   {
+    "full_name": "blackears/cyclopsLevelBuilder",
+    "stars": 1668,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A Godot plugin to let you block in levels inside the Godot editor.",
+    "default_branch": "master",
+    "pushed_at": "2026-10-28T11:27:24Z",
+    "topics": [],
+    "html_url": "https://github.com/blackears/cyclopsLevelBuilder"
+  },
+  {
     "full_name": "gaea-godot/gaea",
-    "stars": 1665,
+    "stars": 1668,
     "license": "MIT",
     "license_ok": true,
     "description": "Procedural generation add-on for Godot 4.",
@@ -447,19 +458,8 @@
     "html_url": "https://github.com/gaea-godot/gaea"
   },
   {
-    "full_name": "blackears/cyclopsLevelBuilder",
-    "stars": 1639,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "A Godot plugin to let you block in levels inside the Godot editor.",
-    "default_branch": "master",
-    "pushed_at": "2026-10-28T11:27:24Z",
-    "topics": [],
-    "html_url": "https://github.com/blackears/cyclopsLevelBuilder"
-  },
-  {
     "full_name": "derkork/godot-statecharts",
-    "stars": 1623,
+    "stars": 1635,
     "license": "MIT",
     "license_ok": true,
     "description": "A state charts extension for Godot 4",
@@ -470,7 +470,7 @@
   },
   {
     "full_name": "KoBeWi/Metroidvania-System",
-    "stars": 1597,
+    "stars": 1608,
     "license": "MIT",
     "license_ok": true,
     "description": "General-purpose framework for creating metroidvania games in Godot.",
@@ -484,7 +484,7 @@
   },
   {
     "full_name": "GDQuest/godot-steering-ai-framework",
-    "stars": 1591,
+    "stars": 1600,
     "license": "MIT",
     "license_ok": true,
     "description": "A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D.",
@@ -507,7 +507,7 @@
   },
   {
     "full_name": "KenneyNL/Starter-Kit-City-Builder",
-    "stars": 1501,
+    "stars": 1526,
     "license": "MIT",
     "license_ok": true,
     "description": "",
@@ -518,7 +518,7 @@
   },
   {
     "full_name": "drwhut/tabletop-club",
-    "stars": 1468,
+    "stars": 1474,
     "license": "MIT",
     "license_ok": true,
     "description": "An open-source platform for playing tabletop games in a physics-based 3D environment for Windows, macOS, and Linux! Made with the Godot Engine.",
@@ -540,7 +540,7 @@
   },
   {
     "full_name": "a-little-org-called-mario/a-little-game-called-mario",
-    "stars": 1457,
+    "stars": 1454,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "open source collective hell game",
@@ -556,7 +556,7 @@
   },
   {
     "full_name": "Ark2000/PankuConsole",
-    "stars": 1436,
+    "stars": 1438,
     "license": "MIT",
     "license_ok": true,
     "description": "Feature-packed real-time debugging toolkit for Godot Engine.",
@@ -577,7 +577,7 @@
   },
   {
     "full_name": "db0/godot-card-game-framework",
-    "stars": 1412,
+    "stars": 1420,
     "license": "AGPL-3.0",
     "license_ok": false,
     "description": "A framework which comes with prepared scenes and classes to kickstart your card game, as well as a powerful scripting engine to use to provide full rules enforcement.",
@@ -594,7 +594,7 @@
   },
   {
     "full_name": "Deep-Fold/PixelPlanets",
-    "stars": 1403,
+    "stars": 1409,
     "license": "MIT",
     "license_ok": true,
     "description": "",
@@ -605,12 +605,12 @@
   },
   {
     "full_name": "viniciusgerevini/godot-aseprite-wizard",
-    "stars": 1396,
+    "stars": 1407,
     "license": "MIT",
     "license_ok": true,
     "description": "Godot Editor plugin to help import Aseprite animations to AnimationPlayers, AnimatedSprites and SpriteFrames.",
     "default_branch": "godot_4",
-    "pushed_at": "2026-08-17T21:12:19Z",
+    "pushed_at": "2026-11-11T14:46:54Z",
     "topics": [
       "animation",
       "aseprite",
@@ -620,7 +620,7 @@
   },
   {
     "full_name": "godotengine/tps-demo",
-    "stars": 1390,
+    "stars": 1406,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Godot Third Person Shooter with high quality assets and lighting",
@@ -631,7 +631,7 @@
   },
   {
     "full_name": "mhgolkar/Arrow",
-    "stars": 1363,
+    "stars": 1380,
     "license": "MIT",
     "license_ok": true,
     "description": "Game Narrative Design Tool",
@@ -648,25 +648,8 @@
     "html_url": "https://github.com/mhgolkar/Arrow"
   },
   {
-    "full_name": "popcar2/GodotOS",
-    "stars": 1351,
-    "license": "AGPL-3.0",
-    "license_ok": false,
-    "description": "A Fake Operating System Interface made in Godot!",
-    "default_branch": "main",
-    "pushed_at": "2026-03-10T00:26:06Z",
-    "topics": [
-      "application",
-      "desktop-environment",
-      "godot-engine",
-      "godot4",
-      "interface"
-    ],
-    "html_url": "https://github.com/popcar2/GodotOS"
-  },
-  {
     "full_name": "Arnklit/Waterways",
-    "stars": 1342,
+    "stars": 1356,
     "license": "MIT",
     "license_ok": true,
     "description": "A tool to generate river meshes with flow and foam maps based on bezier curves.",
@@ -681,7 +664,7 @@
   },
   {
     "full_name": "gdquest-demos/godot-visual-effects",
-    "stars": 1342,
+    "stars": 1352,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Open-source visual effects designed in Godot, from our VFX Secrets course.",
@@ -700,19 +683,51 @@
     "html_url": "https://github.com/gdquest-demos/godot-visual-effects"
   },
   {
+    "full_name": "popcar2/GodotOS",
+    "stars": 1349,
+    "license": "AGPL-3.0",
+    "license_ok": false,
+    "description": "A Fake Operating System Interface made in Godot!",
+    "default_branch": "main",
+    "pushed_at": "2026-03-10T00:26:06Z",
+    "topics": [
+      "application",
+      "desktop-environment",
+      "godot-engine",
+      "godot4",
+      "interface"
+    ],
+    "html_url": "https://github.com/popcar2/GodotOS"
+  },
+  {
     "full_name": "cherriesandmochi/gdmaim",
-    "stars": 1328,
+    "stars": 1348,
     "license": "MIT",
     "license_ok": true,
     "description": "GDMaim is a GDScript obfuscation plugin for the Godot Engine.",
     "default_branch": "main",
-    "pushed_at": "2026-10-28T00:35:09Z",
+    "pushed_at": "2026-11-28T16:29:41Z",
     "topics": [],
     "html_url": "https://github.com/cherriesandmochi/gdmaim"
   },
   {
+    "full_name": "pablogila/TileMapDual",
+    "stars": 1326,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "An automatic, real-time dual-grid tileset system for Godot",
+    "default_branch": "main",
+    "pushed_at": "2026-09-03T17:31:09Z",
+    "topics": [
+      "gamedev",
+      "godot",
+      "tilemap"
+    ],
+    "html_url": "https://github.com/pablogila/TileMapDual"
+  },
+  {
     "full_name": "dreadpon/godot_spatial_gardener",
-    "stars": 1319,
+    "stars": 1325,
     "license": "MIT",
     "license_ok": true,
     "description": "A Godot plugin for painting plants and props on arbitrary 3D surfaces implemented in GDScript",
@@ -728,8 +743,32 @@
     "html_url": "https://github.com/dreadpon/godot_spatial_gardener"
   },
   {
+    "full_name": "godot-gdunit-labs/gdUnit4",
+    "stars": 1321,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded test inspector, extensive assertions, mocking, scene testing.",
+    "default_branch": "master",
+    "pushed_at": "2026-11-23T17:31:45Z",
+    "topics": [
+      "game-development",
+      "gdscript",
+      "gdunit4",
+      "godot4",
+      "mocking",
+      "scene-testing",
+      "test-automation",
+      "testing",
+      "testing-tools",
+      "unit-test",
+      "unittest",
+      "unittest-framework"
+    ],
+    "html_url": "https://github.com/godot-gdunit-labs/gdUnit4"
+  },
+  {
     "full_name": "mirror-engine/the-mirror",
-    "stars": 1301,
+    "stars": 1300,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "V1, Mirror Classic. V2, Mirror Engine: Join Discord for access.",
@@ -759,47 +798,28 @@
     "html_url": "https://github.com/mirror-engine/the-mirror"
   },
   {
-    "full_name": "pablogila/TileMapDual",
+    "full_name": "TheDuckCow/godot-road-generator",
     "stars": 1292,
     "license": "MIT",
     "license_ok": true,
-    "description": "An automatic, real-time dual-grid tileset system for Godot",
+    "description": "A Godot plugin for creating 3D highways/streets and lane-following traffic",
     "default_branch": "main",
-    "pushed_at": "2026-09-03T17:31:09Z",
-    "topics": [
-      "gamedev",
-      "godot",
-      "tilemap"
-    ],
-    "html_url": "https://github.com/pablogila/TileMapDual"
-  },
-  {
-    "full_name": "godot-gdunit-labs/gdUnit4",
-    "stars": 1283,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded test inspector, extensive assertions, mocking, scene testing.",
-    "default_branch": "master",
-    "pushed_at": "2026-10-29T09:49:40Z",
+    "pushed_at": "2026-11-22T17:33:11Z",
     "topics": [
       "game-development",
       "gdscript",
-      "gdunit4",
+      "godot",
+      "godot-engine",
+      "godot-plugin",
       "godot4",
-      "mocking",
-      "scene-testing",
-      "test-automation",
-      "testing",
-      "testing-tools",
-      "unit-test",
-      "unittest",
-      "unittest-framework"
+      "procedural-generation",
+      "traffic-simulation"
     ],
-    "html_url": "https://github.com/godot-gdunit-labs/gdUnit4"
+    "html_url": "https://github.com/TheDuckCow/godot-road-generator"
   },
   {
     "full_name": "gdquest-demos/godot-make-pro-2d-games",
-    "stars": 1276,
+    "stars": 1291,
     "license": "MIT",
     "license_ok": true,
     "description": "A-RPG demo made with Godot, MIT-licensed, from our Godot course",
@@ -817,7 +837,7 @@
   },
   {
     "full_name": "KenneyNL/Starter-Kit-3D-Platformer",
-    "stars": 1265,
+    "stars": 1286,
     "license": "MIT",
     "license_ok": true,
     "description": "Godot",
@@ -827,28 +847,8 @@
     "html_url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer"
   },
   {
-    "full_name": "TheDuckCow/godot-road-generator",
-    "stars": 1249,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "A Godot plugin for creating 3D highways/streets and lane-following traffic",
-    "default_branch": "main",
-    "pushed_at": "2026-10-25T18:57:54Z",
-    "topics": [
-      "game-development",
-      "gdscript",
-      "godot",
-      "godot-engine",
-      "godot-plugin",
-      "godot4",
-      "procedural-generation",
-      "traffic-simulation"
-    ],
-    "html_url": "https://github.com/TheDuckCow/godot-road-generator"
-  },
-  {
     "full_name": "w84death/Tanks-of-Freedom",
-    "stars": 1213,
+    "stars": 1216,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Indie Turn Based Strategy in Isometric Pixel Art",
@@ -858,19 +858,8 @@
     "html_url": "https://github.com/w84death/Tanks-of-Freedom"
   },
   {
-    "full_name": "jotson/ridiculous_coding",
-    "stars": 1141,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Ridiculous addon for Godot Engine 4 that adds screenshake and explosions to your coding experience",
-    "default_branch": "main",
-    "pushed_at": "2025-09-15T23:19:26Z",
-    "topics": [],
-    "html_url": "https://github.com/jotson/ridiculous_coding"
-  },
-  {
     "full_name": "lampe-games/godot-open-rts",
-    "stars": 1136,
+    "stars": 1146,
     "license": "MIT",
     "license_ok": true,
     "description": "Open Source RTS game made in Godot 4",
@@ -886,8 +875,36 @@
     "html_url": "https://github.com/lampe-games/godot-open-rts"
   },
   {
+    "full_name": "jotson/ridiculous_coding",
+    "stars": 1143,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Ridiculous addon for Godot Engine 4 that adds screenshake and explosions to your coding experience",
+    "default_branch": "main",
+    "pushed_at": "2025-09-15T23:19:26Z",
+    "topics": [],
+    "html_url": "https://github.com/jotson/ridiculous_coding"
+  },
+  {
+    "full_name": "foxssake/netfox",
+    "stars": 1140,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Addons for building multiplayer games with Godot",
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T13:27:01Z",
+    "topics": [
+      "godot",
+      "godot-engine",
+      "multiplayer",
+      "netcode",
+      "online-game"
+    ],
+    "html_url": "https://github.com/foxssake/netfox"
+  },
+  {
     "full_name": "bitbrain/pandora",
-    "stars": 1129,
+    "stars": 1139,
     "license": "MIT",
     "license_ok": true,
     "description": "Godot 4 addon for RPG data management such items, inventories, spells, mobs, quests and NPCs.",
@@ -904,25 +921,8 @@
     "html_url": "https://github.com/bitbrain/pandora"
   },
   {
-    "full_name": "foxssake/netfox",
-    "stars": 1121,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Addons for building multiplayer games with Godot",
-    "default_branch": "main",
-    "pushed_at": "2026-09-26T13:55:32Z",
-    "topics": [
-      "godot",
-      "godot-engine",
-      "multiplayer",
-      "netcode",
-      "online-game"
-    ],
-    "html_url": "https://github.com/foxssake/netfox"
-  },
-  {
     "full_name": "nathanhoad/godot_input_helper",
-    "stars": 1113,
+    "stars": 1122,
     "license": "MIT",
     "license_ok": true,
     "description": "A simple input helper for the Godot Engine",
@@ -939,7 +939,7 @@
   },
   {
     "full_name": "gdquest-demos/godot-2d-space-game",
-    "stars": 1111,
+    "stars": 1114,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "A 2D space exploration and mining game made with Godot and our AI framework",
@@ -984,7 +984,7 @@
   },
   {
     "full_name": "Maran23/script-ide",
-    "stars": 1059,
+    "stars": 1071,
     "license": "MIT",
     "license_ok": true,
     "description": "Transforms the Script UI into an IDE like UI. Multiline Tabs, Splitting, Outline with unique icons that shows all members of the script. Quick search and function override functionality.",
@@ -1004,7 +1004,7 @@
   },
   {
     "full_name": "gdquest-demos/godot-4-3d-third-person-controller",
-    "stars": 1042,
+    "stars": 1053,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Godot 4 demo with a plug-and-play 3D Third-Person Shooter (TPS) character controller inspired by games like Ratchet and Clank.",
@@ -1020,8 +1020,26 @@
     "html_url": "https://github.com/gdquest-demos/godot-4-3d-third-person-controller"
   },
   {
+    "full_name": "Whimfoome/godot-FirstPersonStarter",
+    "stars": 1042,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing project!",
+    "default_branch": "main",
+    "pushed_at": "2024-05-05T13:49:52Z",
+    "topics": [
+      "fps-template",
+      "gamedev",
+      "gdscript",
+      "godot",
+      "godot-engine",
+      "godot4"
+    ],
+    "html_url": "https://github.com/Whimfoome/godot-FirstPersonStarter"
+  },
+  {
     "full_name": "MrEliptik/godot_experiments",
-    "stars": 1034,
+    "stars": 1040,
     "license": "MIT",
     "license_ok": true,
     "description": "2D, 3D & VR experiments and tutorials in Godot 3 & 4",
@@ -1042,31 +1060,13 @@
     "html_url": "https://github.com/MrEliptik/godot_experiments"
   },
   {
-    "full_name": "Whimfoome/godot-FirstPersonStarter",
-    "stars": 1034,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing project!",
-    "default_branch": "main",
-    "pushed_at": "2024-05-05T13:49:52Z",
-    "topics": [
-      "fps-template",
-      "gamedev",
-      "gdscript",
-      "godot",
-      "godot-engine",
-      "godot4"
-    ],
-    "html_url": "https://github.com/Whimfoome/godot-FirstPersonStarter"
-  },
-  {
     "full_name": "don-tnowe/godot-resources-as-sheets-plugin",
-    "stars": 1031,
+    "stars": 1039,
     "license": "MIT",
     "license_ok": true,
     "description": "I needed to edit many Resource files, so figured someone would too.",
     "default_branch": "master",
-    "pushed_at": "2026-01-27T18:24:27Z",
+    "pushed_at": "2026-11-23T13:33:08Z",
     "topics": [
       "addon",
       "godot",
@@ -1078,7 +1078,7 @@
   },
   {
     "full_name": "KenneyNL/Starter-Kit-FPS",
-    "stars": 1010,
+    "stars": 1027,
     "license": "MIT",
     "license_ok": true,
     "description": "",
@@ -1088,107 +1088,8 @@
     "html_url": "https://github.com/KenneyNL/Starter-Kit-FPS"
   },
   {
-    "full_name": "godot-extended-libraries/godot-next",
-    "stars": 998,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Godot Node Extensions - Basic Node Extensions for Godot Engine",
-    "default_branch": "master",
-    "pushed_at": "2024-06-29T08:56:23Z",
-    "topics": [
-      "gdscript",
-      "godot",
-      "godot-engine",
-      "plugins"
-    ],
-    "html_url": "https://github.com/godot-extended-libraries/godot-next"
-  },
-  {
-    "full_name": "crystal-bit/godot-game-template",
-    "stars": 993,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Generic template for Godot games",
-    "default_branch": "main",
-    "pushed_at": "2026-06-21T15:20:16Z",
-    "topics": [
-      "game-template",
-      "godot",
-      "godot4",
-      "godotengine"
-    ],
-    "html_url": "https://github.com/crystal-bit/godot-game-template"
-  },
-  {
-    "full_name": "MarcoFazioRandom/Virtual-Joystick-Godot",
-    "stars": 991,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "A simple virtual joystick for touchscreens, for both 2D and 3D games, with useful options.",
-    "default_branch": "Main",
-    "pushed_at": "2025-01-19T15:33:38Z",
-    "topics": [
-      "gdscript",
-      "godot",
-      "joystick",
-      "touchscreen"
-    ],
-    "html_url": "https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot"
-  },
-  {
-    "full_name": "ShadowBlip/OpenGamepadUI",
-    "stars": 989,
-    "license": "GPL-3.0",
-    "license_ok": false,
-    "description": "Open source gamepad-native game launcher and overlay",
-    "default_branch": "main",
-    "pushed_at": "2026-10-13T04:12:10Z",
-    "topics": [
-      "game",
-      "gamescope",
-      "godot",
-      "godotengine",
-      "launcher",
-      "linux",
-      "overlay"
-    ],
-    "html_url": "https://github.com/ShadowBlip/OpenGamepadUI"
-  },
-  {
-    "full_name": "peter-kish/gloot",
-    "stars": 989,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "A universal inventory system for the Godot game engine.",
-    "default_branch": "master",
-    "pushed_at": "2026-07-14T19:04:39Z",
-    "topics": [
-      "gdscript",
-      "godot",
-      "godot-engine",
-      "godotengine",
-      "inventory",
-      "inventory-management",
-      "inventory-management-system",
-      "inventory-system",
-      "plugin"
-    ],
-    "html_url": "https://github.com/peter-kish/gloot"
-  },
-  {
-    "full_name": "Miziziziz/MizGodotTools",
-    "stars": 987,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Code I use in a lot of my games",
-    "default_branch": "main",
-    "pushed_at": "2026-07-20T18:26:45Z",
-    "topics": [],
-    "html_url": "https://github.com/Miziziziz/MizGodotTools"
-  },
-  {
     "full_name": "Quaint-Studios/Reia",
-    "stars": 985,
+    "stars": 1010,
     "license": "AGPL-3.0",
     "license_ok": false,
     "description": "RPG game action-adventure MMO built with Godot and Rust.",
@@ -1218,8 +1119,134 @@
     "html_url": "https://github.com/Quaint-Studios/Reia"
   },
   {
+    "full_name": "ShadowBlip/OpenGamepadUI",
+    "stars": 1010,
+    "license": "GPL-3.0",
+    "license_ok": false,
+    "description": "Open source gamepad-native game launcher and overlay",
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T05:28:50Z",
+    "topics": [
+      "game",
+      "gamescope",
+      "godot",
+      "godotengine",
+      "launcher",
+      "linux",
+      "overlay"
+    ],
+    "html_url": "https://github.com/ShadowBlip/OpenGamepadUI"
+  },
+  {
+    "full_name": "thedivergentai/Game-Dev-Agentic-Skills",
+    "stars": 1010,
+    "license": "LGPL-3.0",
+    "license_ok": false,
+    "description": "Multi-engine long-term memory for game AI agents. Deep Godot 4.7+ (99 skills, 27 genre blueprints) + Bevy docs-first parity — audited patterns, persona orchestration (Analyst · Auditor · Builder), production-grade engineering.",
+    "default_branch": "main",
+    "pushed_at": "2026-10-16T20:58:33Z",
+    "topics": [],
+    "html_url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills"
+  },
+  {
+    "full_name": "godot-extended-libraries/godot-next",
+    "stars": 1000,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Godot Node Extensions - Basic Node Extensions for Godot Engine",
+    "default_branch": "master",
+    "pushed_at": "2024-06-29T08:56:23Z",
+    "topics": [
+      "gdscript",
+      "godot",
+      "godot-engine",
+      "plugins"
+    ],
+    "html_url": "https://github.com/godot-extended-libraries/godot-next"
+  },
+  {
+    "full_name": "crystal-bit/godot-game-template",
+    "stars": 997,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Generic template for Godot games",
+    "default_branch": "main",
+    "pushed_at": "2026-06-21T15:20:16Z",
+    "topics": [
+      "game-template",
+      "godot",
+      "godot4",
+      "godotengine"
+    ],
+    "html_url": "https://github.com/crystal-bit/godot-game-template"
+  },
+  {
+    "full_name": "peter-kish/gloot",
+    "stars": 996,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A universal inventory system for the Godot game engine.",
+    "default_branch": "master",
+    "pushed_at": "2026-07-14T19:04:39Z",
+    "topics": [
+      "gdscript",
+      "godot",
+      "godot-engine",
+      "godotengine",
+      "inventory",
+      "inventory-management",
+      "inventory-management-system",
+      "inventory-system",
+      "plugin"
+    ],
+    "html_url": "https://github.com/peter-kish/gloot"
+  },
+  {
+    "full_name": "Miziziziz/MizGodotTools",
+    "stars": 995,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Code I use in a lot of my games",
+    "default_branch": "main",
+    "pushed_at": "2026-07-20T18:26:45Z",
+    "topics": [],
+    "html_url": "https://github.com/Miziziziz/MizGodotTools"
+  },
+  {
+    "full_name": "MarcoFazioRandom/Virtual-Joystick-Godot",
+    "stars": 995,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A simple virtual joystick for touchscreens, for both 2D and 3D games, with useful options.",
+    "default_branch": "Main",
+    "pushed_at": "2025-01-19T15:33:38Z",
+    "topics": [
+      "gdscript",
+      "godot",
+      "joystick",
+      "touchscreen"
+    ],
+    "html_url": "https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot"
+  },
+  {
+    "full_name": "V-Sekai/unidot_importer",
+    "stars": 993,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Import .unitypackage and other assets designed for Unity Engine as a GDScript addon for vanilla Godot 4.x",
+    "default_branch": "main",
+    "pushed_at": "2026-10-14T18:20:41Z",
+    "topics": [
+      "game-development",
+      "godot",
+      "godot-engine",
+      "unity"
+    ],
+    "html_url": "https://github.com/V-Sekai/unidot_importer"
+  },
+  {
     "full_name": "QodotPlugin/qodot-plugin",
-    "stars": 982,
+    "stars": 984,
     "license": "MIT",
     "license_ok": true,
     "description": "(LEGACY) Quake .map support for Godot 3.x",
@@ -1238,24 +1265,8 @@
     "html_url": "https://github.com/QodotPlugin/qodot-plugin"
   },
   {
-    "full_name": "V-Sekai/unidot_importer",
-    "stars": 979,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Import .unitypackage and other assets designed for Unity Engine as a GDScript addon for vanilla Godot 4.x",
-    "default_branch": "main",
-    "pushed_at": "2026-10-14T18:20:41Z",
-    "topics": [
-      "game-development",
-      "godot",
-      "godot-engine",
-      "unity"
-    ],
-    "html_url": "https://github.com/V-Sekai/unidot_importer"
-  },
-  {
     "full_name": "ramaureirac/godot-tactical-rpg",
-    "stars": 978,
+    "stars": 984,
     "license": "MIT",
     "license_ok": true,
     "description": "A tactical role-playing game demo for the Godot Engine",
@@ -1281,7 +1292,7 @@
   },
   {
     "full_name": "GarrettGunnell/Acerola-Compute",
-    "stars": 969,
+    "stars": 971,
     "license": "MIT",
     "license_ok": true,
     "description": "A compute shader wrapper for Godot",
@@ -1292,12 +1303,12 @@
   },
   {
     "full_name": "TokisanGames/Sky3D",
-    "stars": 928,
+    "stars": 967,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Atmospheric Day/Night Cycle for Godot 4",
     "default_branch": "main",
-    "pushed_at": "2026-05-19T15:05:57Z",
+    "pushed_at": "2026-11-21T15:04:52Z",
     "topics": [
       "daynight",
       "gamedev",
@@ -1312,7 +1323,7 @@
   },
   {
     "full_name": "unknown-horizons/godot-port",
-    "stars": 912,
+    "stars": 919,
     "license": "GPL-2.0",
     "license_ok": false,
     "description": "Unknown Horizons Godot Engine Port",
@@ -1329,15 +1340,15 @@
     "html_url": "https://github.com/unknown-horizons/godot-port"
   },
   {
-    "full_name": "thedivergentai/Game-Dev-Agentic-Skills",
-    "stars": 908,
-    "license": "LGPL-3.0",
-    "license_ok": false,
-    "description": "Multi-engine long-term memory for game AI agents. Deep Godot 4.7+ (99 skills, 27 genre blueprints) + Bevy docs-first parity — audited patterns, persona orchestration (Analyst · Auditor · Builder), production-grade engineering.",
+    "full_name": "func-godot/func_godot_plugin",
+    "stars": 905,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Quake .map support for Godot 4",
     "default_branch": "main",
-    "pushed_at": "2026-10-16T20:58:33Z",
+    "pushed_at": "2026-11-28T22:56:03Z",
     "topics": [],
-    "html_url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills"
+    "html_url": "https://github.com/func-godot/func_godot_plugin"
   },
   {
     "full_name": "vnen/godot-tiled-importer",
@@ -1378,19 +1389,8 @@
     "html_url": "https://github.com/alfredbaudisch/Godello"
   },
   {
-    "full_name": "func-godot/func_godot_plugin",
-    "stars": 883,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Quake .map support for Godot 4",
-    "default_branch": "main",
-    "pushed_at": "2026-10-26T19:47:06Z",
-    "topics": [],
-    "html_url": "https://github.com/func-godot/func_godot_plugin"
-  },
-  {
     "full_name": "yurineko73/Godot-MCP-Native",
-    "stars": 862,
+    "stars": 884,
     "license": "MIT",
     "license_ok": true,
     "description": "一款支持godot开源引擎的的mcp插件，支持常见godot引擎操作，使用Godot原生实现MCPServer，无需安装依赖，开箱即用，支持多种AI工具调用。An MCP plugin that supports the open-source Godot engine, enabling common Godot engine operations. It implements the MCP Server using Godot's native HTTP, requires no dependency installation, is ready to use out of the box, and supports invocation by various AI tools.",
@@ -1401,12 +1401,12 @@
   },
   {
     "full_name": "gdquest-demos/godot-4-3D-Characters",
-    "stars": 861,
+    "stars": 874,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "Beautiful 3D animated game characters for the Godot game engine, ready to drag and drop into your projects",
     "default_branch": "main",
-    "pushed_at": "2026-08-11T17:14:10Z",
+    "pushed_at": "2026-11-12T09:43:22Z",
     "topics": [
       "3d",
       "characters",
@@ -1428,7 +1428,7 @@
   },
   {
     "full_name": "YuriSizov/boscaceoil-blue",
-    "stars": 838,
+    "stars": 845,
     "license": "NOASSERTION",
     "license_ok": false,
     "description": "A beginner-friendly music making app.",
@@ -1444,7 +1444,7 @@
   },
   {
     "full_name": "nathanhoad/godot_sound_manager",
-    "stars": 830,
+    "stars": 839,
     "license": "MIT",
     "license_ok": true,
     "description": "A simple music and sound effect player for the Godot Engine",
@@ -1461,25 +1461,8 @@
     "html_url": "https://github.com/nathanhoad/godot_sound_manager"
   },
   {
-    "full_name": "MakovWait/godots",
-    "stars": 816,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "Ultimate go-to hub for managing your Godot versions and projects!",
-    "default_branch": "main",
-    "pushed_at": "2026-06-06T11:43:58Z",
-    "topics": [
-      "gdscript",
-      "godot",
-      "godot-engine",
-      "godot-engine-4",
-      "godot4"
-    ],
-    "html_url": "https://github.com/MakovWait/godots"
-  },
-  {
     "full_name": "gdquest-demos/godot-platformer-2d",
-    "stars": 815,
+    "stars": 822,
     "license": "MIT",
     "license_ok": true,
     "description": "2d Metroidvania-inspired game for the 2019 GDquest Godot Kickstarter course project.",
@@ -1500,6 +1483,23 @@
     "html_url": "https://github.com/gdquest-demos/godot-platformer-2d"
   },
   {
+    "full_name": "MakovWait/godots",
+    "stars": 817,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Ultimate go-to hub for managing your Godot versions and projects!",
+    "default_branch": "main",
+    "pushed_at": "2026-06-06T11:43:58Z",
+    "topics": [
+      "gdscript",
+      "godot",
+      "godot-engine",
+      "godot-engine-4",
+      "godot4"
+    ],
+    "html_url": "https://github.com/MakovWait/godots"
+  },
+  {
     "full_name": "bitbrain/godot-gamejam",
     "stars": 815,
     "license": "MIT",
@@ -1517,7 +1517,7 @@
   },
   {
     "full_name": "bukkbeek/GodotPixelRenderer",
-    "stars": 802,
+    "stars": 814,
     "license": "MIT",
     "license_ok": true,
     "description": "Complete 3D to Pixel Toolkit [Built using Godot Engine]",
@@ -1537,7 +1537,7 @@
   },
   {
     "full_name": "cis-ash/TEXTREME",
-    "stars": 801,
+    "stars": 802,
     "license": "MIT",
     "license_ok": true,
     "description": "",
@@ -1547,34 +1547,13 @@
     "html_url": "https://github.com/cis-ash/TEXTREME"
   },
   {
-    "full_name": "fenix-hub/godot-engine.easy-charts",
-    "stars": 787,
-    "license": "MIT",
-    "license_ok": true,
-    "description": "A Godot Engine addon for plotting general purpose charts. A collection of Control, 2D and 3D Nodes to plot every chart possible.",
-    "default_branch": "main",
-    "pushed_at": "2026-10-10T13:33:44Z",
-    "topics": [
-      "addon",
-      "charts",
-      "easy-charts",
-      "godot-engine",
-      "hacktoberfest",
-      "plot",
-      "plot-charts",
-      "plugin",
-      "tool"
-    ],
-    "html_url": "https://github.com/fenix-hub/godot-engine.easy-charts"
-  },
-  {
     "full_name": "heroiclabs/nakama-godot",
-    "stars": 783,
+    "stars": 790,
     "license": "Apache-2.0",
     "license_ok": true,
     "description": "Nakama Godot Client SDK",
     "default_branch": "master",
-    "pushed_at": "2026-09-21T22:40:29Z",
+    "pushed_at": "2026-11-04T19:13:13Z",
     "topics": [
       "chat",
       "client",
@@ -1594,19 +1573,29 @@
     "html_url": "https://github.com/heroiclabs/nakama-godot"
   },
   {
-    "full_name": "Zylann/voxelgame",
-    "stars": 777,
-    "license": "NOASSERTION",
-    "license_ok": false,
-    "description": "Voxel world prototype made with Godot Engine",
-    "default_branch": "master",
-    "pushed_at": "2025-12-04T18:49:29Z",
-    "topics": [],
-    "html_url": "https://github.com/Zylann/voxelgame"
+    "full_name": "fenix-hub/godot-engine.easy-charts",
+    "stars": 789,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A Godot Engine addon for plotting general purpose charts. A collection of Control, 2D and 3D Nodes to plot every chart possible.",
+    "default_branch": "main",
+    "pushed_at": "2026-10-10T13:33:44Z",
+    "topics": [
+      "addon",
+      "charts",
+      "easy-charts",
+      "godot-engine",
+      "hacktoberfest",
+      "plot",
+      "plot-charts",
+      "plugin",
+      "tool"
+    ],
+    "html_url": "https://github.com/fenix-hub/godot-engine.easy-charts"
   },
   {
     "full_name": "MrEliptik/godot_ui_components",
-    "stars": 777,
+    "stars": 788,
     "license": "MIT",
     "license_ok": true,
     "description": "A collection of UI designs implemented in Godot 4",
@@ -1622,12 +1611,12 @@
   },
   {
     "full_name": "anthonyec/godot_little_camera_preview",
-    "stars": 774,
+    "stars": 783,
     "license": "MIT",
     "license_ok": true,
     "description": "🎥 Picture-in-picture style preview for both 2D and 3D cameras",
     "default_branch": "main",
-    "pushed_at": "2025-11-23T15:03:04Z",
+    "pushed_at": "2026-11-23T14:38:36Z",
     "topics": [
       "gdscript",
       "godot-addon",
@@ -1636,13 +1625,24 @@
     "html_url": "https://github.com/anthonyec/godot_little_camera_preview"
   },
   {
+    "full_name": "Zylann/voxelgame",
+    "stars": 780,
+    "license": "NOASSERTION",
+    "license_ok": false,
+    "description": "Voxel world prototype made with Godot Engine",
+    "default_branch": "master",
+    "pushed_at": "2025-12-04T18:49:29Z",
+    "topics": [],
+    "html_url": "https://github.com/Zylann/voxelgame"
+  },
+  {
     "full_name": "ceceppa/anima",
     "stars": 769,
     "license": "MIT",
     "license_ok": true,
     "description": "Godot: run sequential and parallel animations with less code",
     "default_branch": "main",
-    "pushed_at": "2026-10-28T13:34:14Z",
+    "pushed_at": "2026-11-25T16:09:50Z",
     "topics": [],
     "html_url": "https://github.com/ceceppa/anima"
   },
@@ -1658,8 +1658,23 @@
     "html_url": "https://github.com/Portponky/better-terrain"
   },
   {
+    "full_name": "GodotVR/godot-xr-tools",
+    "stars": 750,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Support scenes for AR and VR in Godot",
+    "default_branch": "master",
+    "pushed_at": "2026-10-10T11:31:56Z",
+    "topics": [
+      "godot",
+      "toolkit",
+      "xr"
+    ],
+    "html_url": "https://github.com/GodotVR/godot-xr-tools"
+  },
+  {
     "full_name": "OctoD/godot-gameplay-systems",
-    "stars": 746,
+    "stars": 745,
     "license": "MIT",
     "license_ok": true,
     "description": "⚔️ A plugin for Godot to create your gameplay systems in a Godot way.",
@@ -1679,7 +1694,7 @@
   },
   {
     "full_name": "MenacingMecha/godot-psx-style-demo",
-    "stars": 741,
+    "stars": 744,
     "license": "MIT",
     "license_ok": true,
     "description": "Demo project featuring a collection of PS1 style shaders and materials for Godot engine.",
@@ -1701,18 +1716,332 @@
     "html_url": "https://github.com/MenacingMecha/godot-psx-style-demo"
   },
   {
-    "full_name": "GodotVR/godot-xr-tools",
-    "stars": 740,
-    "license": "MIT",
+    "full_name": "GodotModding/godot-mod-loader",
+    "stars": 704,
+    "license": "CC0-1.0",
     "license_ok": true,
-    "description": "Support scenes for AR and VR in Godot",
-    "default_branch": "master",
-    "pushed_at": "2026-10-10T11:31:56Z",
+    "description": "A general purpose mod loader for GDScript based Godot Games [3.x/4.x]",
+    "default_branch": "4.x-dev",
+    "pushed_at": "2026-08-21T20:11:16Z",
     "topics": [
       "godot",
-      "toolkit",
-      "xr"
+      "godot-modding",
+      "mod-loader"
     ],
-    "html_url": "https://github.com/GodotVR/godot-xr-tools"
+    "html_url": "https://github.com/GodotModding/godot-mod-loader"
+  },
+  {
+    "full_name": "barcoderdev/unitypackage_godot",
+    "stars": 698,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Import assets from UnityPackage files into Godot",
+    "default_branch": "main",
+    "pushed_at": "2023-09-16T03:11:56Z",
+    "topics": [],
+    "html_url": "https://github.com/barcoderdev/unitypackage_godot"
+  },
+  {
+    "full_name": "Ericdowney/SignalVisualizer",
+    "stars": 692,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A plugin for Godot 4.x. SignalVisualizer displays the current scene's signals and connections in a easy to read graph and tree dock.",
+    "default_branch": "main",
+    "pushed_at": "2026-07-23T16:14:33Z",
+    "topics": [],
+    "html_url": "https://github.com/Ericdowney/SignalVisualizer"
+  },
+  {
+    "full_name": "GodotNuts/GodotFirebase",
+    "stars": 689,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Implementations of Firebase for Godot using GDScript",
+    "default_branch": "main",
+    "pushed_at": "2026-09-13T12:46:45Z",
+    "topics": [
+      "firebase",
+      "firebase-auth",
+      "firebase-database",
+      "firebase-firestore",
+      "firebase-realtime-database",
+      "firebase-storage",
+      "gdscript",
+      "godot",
+      "hacktoberfest",
+      "hacktoberfest2022"
+    ],
+    "html_url": "https://github.com/GodotNuts/GodotFirebase"
+  },
+  {
+    "full_name": "ThePat02/BehaviourToolkit",
+    "stars": 684,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A collection of tools for AI Behaviour in the Godot 4 Game Engine!",
+    "default_branch": "main",
+    "pushed_at": "2026-03-16T12:24:02Z",
+    "topics": [
+      "behaviour-tree",
+      "finite-state-machine",
+      "godot"
+    ],
+    "html_url": "https://github.com/ThePat02/BehaviourToolkit"
+  },
+  {
+    "full_name": "quentincaffeino/godot-console",
+    "stars": 678,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "In-game console for Godot 3.",
+    "default_branch": "develop",
+    "pushed_at": "2026-08-29T01:56:45Z",
+    "topics": [
+      "console",
+      "csharp",
+      "game-console",
+      "gdscript",
+      "godot",
+      "godot-console"
+    ],
+    "html_url": "https://github.com/quentincaffeino/godot-console"
+  },
+  {
+    "full_name": "SakuyaCN/TowDownGame",
+    "stars": 674,
+    "license": "unknown",
+    "license_ok": false,
+    "description": "Godot  top-down 2D shooter game",
+    "default_branch": "main",
+    "pushed_at": "2024-10-30T13:07:34Z",
+    "topics": [
+      "2d",
+      "godot",
+      "godot-engine",
+      "godot4",
+      "town-down"
+    ],
+    "html_url": "https://github.com/SakuyaCN/TowDownGame"
+  },
+  {
+    "full_name": "godot-extended-libraries/godot-debug-menu",
+    "stars": 674,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Display in-game FPS/performance/hardware metrics in a Godot 4.x project",
+    "default_branch": "master",
+    "pushed_at": "2025-11-19T14:13:32Z",
+    "topics": [
+      "godot",
+      "godot-engine",
+      "godotengine"
+    ],
+    "html_url": "https://github.com/godot-extended-libraries/godot-debug-menu"
+  },
+  {
+    "full_name": "loudsmilestudios/TetraForce",
+    "stars": 673,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "GBC Zelda-inspired game with online multiplayer. Built with Godot Engine",
+    "default_branch": "master",
+    "pushed_at": "2026-09-05T00:51:43Z",
+    "topics": [
+      "game",
+      "godot",
+      "multiplayer"
+    ],
+    "html_url": "https://github.com/loudsmilestudios/TetraForce"
+  },
+  {
+    "full_name": "imjp94/gd-YAFSM",
+    "stars": 673,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Yet Another Finite State Machine for godot",
+    "default_branch": "master",
+    "pushed_at": "2025-11-01T10:50:38Z",
+    "topics": [
+      "godot"
+    ],
+    "html_url": "https://github.com/imjp94/gd-YAFSM"
+  },
+  {
+    "full_name": "kyzfrintin/Godot-Mixing-Desk",
+    "stars": 672,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A complete audio solution for Godot 3.3.x, making procedural sound and adaptive/procedural music possible with a few nodes and a couple lines of code.",
+    "default_branch": "master",
+    "pushed_at": "2022-03-16T17:52:55Z",
+    "topics": [
+      "adaptive-music",
+      "audio",
+      "game-audio",
+      "game-development",
+      "godot",
+      "interactive-music",
+      "music",
+      "procedural-sound",
+      "sound"
+    ],
+    "html_url": "https://github.com/kyzfrintin/Godot-Mixing-Desk"
+  },
+  {
+    "full_name": "alfredbaudisch/GodotDynamicInventorySystem",
+    "stars": 671,
+    "license": "NOASSERTION",
+    "license_ok": false,
+    "description": "Godot's fully dynamic inventory system, UI with infinite scrolling, item categories, equipment slots, database of items, inspired by Zelda Breath of the Wild",
+    "default_branch": "master",
+    "pushed_at": "2025-10-26T12:46:22Z",
+    "topics": [
+      "game-development",
+      "game-ui",
+      "gdscript",
+      "godot",
+      "godot-course",
+      "godot-engine",
+      "godot4",
+      "godotengine",
+      "gui",
+      "inventory"
+    ],
+    "html_url": "https://github.com/alfredbaudisch/GodotDynamicInventorySystem"
+  },
+  {
+    "full_name": "ToumaKamijou/Yugens-Terrain-Authoring-Toolkit",
+    "stars": 663,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "The public version of the Marching Squares Terrain plugin for godot.",
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T20:58:31Z",
+    "topics": [
+      "3d-pixel-art",
+      "gdscript",
+      "godot",
+      "open-source",
+      "terrain-generation"
+    ],
+    "html_url": "https://github.com/ToumaKamijou/Yugens-Terrain-Authoring-Toolkit"
+  },
+  {
+    "full_name": "glass-brick/Scene-Manager",
+    "stars": 658,
+    "license": "unknown",
+    "license_ok": false,
+    "description": "Godot plugin for managing scenes and transitions",
+    "default_branch": "main",
+    "pushed_at": "2026-08-20T13:15:20Z",
+    "topics": [],
+    "html_url": "https://github.com/glass-brick/Scene-Manager"
+  },
+  {
+    "full_name": "poingstudios/godot-admob-plugin",
+    "stars": 656,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "Complete AdMob (Google Mobile Ads SDK) plugin for Godot. Supports GDScript and C#.",
+    "default_branch": "master",
+    "pushed_at": "2026-11-27T02:01:50Z",
+    "topics": [
+      "admob",
+      "admob-plugin",
+      "android",
+      "csharp",
+      "editor",
+      "editor-plugin",
+      "godot",
+      "godot-editor",
+      "godot-engine",
+      "godotengine",
+      "ios",
+      "mediation"
+    ],
+    "html_url": "https://github.com/poingstudios/godot-admob-plugin"
+  },
+  {
+    "full_name": "youichi-uda/godot-mcp-pro",
+    "stars": 650,
+    "license": "NOASSERTION",
+    "license_ok": false,
+    "description": "162 MCP tools for AI-powered Godot 4 development. Scene, animation, 3D, physics, particles, audio, shader, input simulation, runtime analysis, navigation, testing & more. $15 one-time.",
+    "default_branch": "master",
+    "pushed_at": "2026-11-26T16:23:16Z",
+    "topics": [
+      "ai",
+      "ai-tools",
+      "claude",
+      "cursor",
+      "game-development",
+      "gamedev",
+      "gdscript",
+      "godot",
+      "godot-engine",
+      "godot-plugin",
+      "godot4",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "html_url": "https://github.com/youichi-uda/godot-mcp-pro"
+  },
+  {
+    "full_name": "Bonkahe/SunshineClouds2",
+    "stars": 643,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A procedural cloud system for Godot 4.4+",
+    "default_branch": "main",
+    "pushed_at": "2026-09-27T21:42:00Z",
+    "topics": [],
+    "html_url": "https://github.com/Bonkahe/SunshineClouds2"
+  },
+  {
+    "full_name": "csprance/gecs",
+    "stars": 630,
+    "license": "CC0-1.0",
+    "license_ok": true,
+    "description": "Godot Entity Component System - GECS",
+    "default_branch": "main",
+    "pushed_at": "2026-09-19T00:46:10Z",
+    "topics": [
+      "ecs",
+      "entity-component-system",
+      "godot"
+    ],
+    "html_url": "https://github.com/csprance/gecs"
+  },
+  {
+    "full_name": "ywmaa/Advanced-Movement-System-Godot",
+    "stars": 629,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "This project is a template for creating advanced Third/First Person movement in GODOT",
+    "default_branch": "master",
+    "pushed_at": "2024-10-03T16:20:12Z",
+    "topics": [
+      "gamedev",
+      "gdscript",
+      "godot",
+      "godot-demo",
+      "godot-engine",
+      "godot-game",
+      "godot-plugin",
+      "godotengine"
+    ],
+    "html_url": "https://github.com/ywmaa/Advanced-Movement-System-Godot"
+  },
+  {
+    "full_name": "uheartbeast/youtube-tutorials",
+    "stars": 627,
+    "license": "MIT",
+    "license_ok": true,
+    "description": "A repository for holding all the source code to my YouTube tutorial videos.",
+    "default_branch": "master",
+    "pushed_at": "2022-01-30T21:37:10Z",
+    "topics": [],
+    "html_url": "https://github.com/uheartbeast/youtube-tutorials"
   }
 ]

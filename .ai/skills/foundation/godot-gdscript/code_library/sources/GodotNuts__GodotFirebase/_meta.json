@@ -1,0 +1,22 @@
+{
+  "full_name": "GodotNuts/GodotFirebase",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 689,
+  "branch": "main",
+  "commit_sha": "68be88690f8a",
+  "commit_sha_full": "68be88690f8afd1be505f17e16af685bf33572b9",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 41,
+  "slug": "GodotNuts__GodotFirebase",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

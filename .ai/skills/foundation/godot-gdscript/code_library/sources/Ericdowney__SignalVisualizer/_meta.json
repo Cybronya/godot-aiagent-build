@@ -1,0 +1,24 @@
+{
+  "full_name": "Ericdowney/SignalVisualizer",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 692,
+  "branch": "main",
+  "commit_sha": "06a46e553897",
+  "commit_sha_full": "06a46e553897cfdcf44cfcb148aa3ce8e6796edb",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 15,
+  "slug": "Ericdowney__SignalVisualizer",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "MIT",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}
