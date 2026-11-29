@@ -1,4 +1,4 @@
-# Source:  https://github.com/bitbrain/godot-gamejam/blob/main/godot/scenes/node_example.gd
+# Source:  https://github.com/bitbrain/godot-gamejam/blob/159f2c47196a/godot/scenes/node_example.gd
 # Repo:    bitbrain/godot-gamejam (star 815) | License: MIT | Collected: 2026-10-31
 # Commit:  159f2c47196a
 extends Sprite2D

@@ -1,4 +1,4 @@
-# Source:  https://github.com/GarrettGunnell/Acerola-Compute/blob/main/Examples/exposure_shader.gd
+# Source:  https://github.com/GarrettGunnell/Acerola-Compute/blob/999a4cfbde7bc2964a8121fb0ecb05b55708b21d/Examples/exposure_shader.gd
 # Repo:    GarrettGunnell/Acerola-Compute (star 969) | License: MIT | Collected: 2026-10-29
 # Commit:  999a4cfbde7b
 @tool

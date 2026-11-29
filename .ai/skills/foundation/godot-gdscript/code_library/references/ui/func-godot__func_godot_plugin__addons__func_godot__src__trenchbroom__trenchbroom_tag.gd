@@ -1,4 +1,4 @@
-# Source:  https://github.com/func-godot/func_godot_plugin/blob/main/addons/func_godot/src/trenchbroom/trenchbroom_tag.gd
+# Source:  https://github.com/func-godot/func_godot_plugin/blob/267ed438154c/addons/func_godot/src/trenchbroom/trenchbroom_tag.gd
 # Repo:    func-godot/func_godot_plugin (star 883) | License: MIT | Collected: 2026-10-29
 # Commit:  267ed438154c
 @icon("res://addons/func_godot/icons/icon_godot_ranger.svg")

@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/characters_utility/vision_manager/vision_manager.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/characters_utility/vision_manager/vision_manager.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name VisionManager extends Node2D

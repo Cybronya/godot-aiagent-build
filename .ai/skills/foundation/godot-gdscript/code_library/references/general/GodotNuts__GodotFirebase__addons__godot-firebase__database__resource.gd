@@ -1,0 +1,19 @@
+# Source:  https://github.com/GodotNuts/GodotFirebase/blob/68be88690f8afd1be505f17e16af685bf33572b9/addons/godot-firebase/database/resource.gd
+# Repo:    GodotNuts/GodotFirebase (star 689) | License: MIT | Collected: 2026-11-29
+# Commit:  68be88690f8a
+## @meta-authors SIsilicon, fenix-hub
+## @meta-version 2.2
+## A generic resource used by Firebase Database.
+@tool
+class_name FirebaseResource
+extends Resource
+
+var key : String
+var data
+
+func _init(key : String,data):
+	self.key = key.lstrip("/")
+	self.data = data
+
+func _to_string():
+	return "{ key:{key}, data:{data} }".format({key = key, data = data})

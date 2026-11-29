@@ -1,0 +1,44 @@
+id: save_load_versionprovider
+version: 1
+category: component
+summary: "自动蒸馏片段 versionprovider（能力域 save_load），待人工抽象"
+provides:
+  - "learned_save_load"
+  - "versionprovider"
+requires: []
+capabilities:
+  required: []
+interfaces:
+  methods:
+    - "get_version"
+    - "get_git_branch_name"
+    - "get_git_commit_hash"
+    - "get_git_commit_count"
+    - "get_git_commit_ahead_branch_count"
+    - "get_export_preset_version"
+    - "get_export_preset_android_version_name"
+    - "get_export_preset_android_version_code"
+    - "get_git_tag"
+  signals: []
+  exports: []
+ownership:
+  state: []
+  rules:
+    - "机械迁移：移除 class_name，保留原始逻辑"
+    - "来源片段: KoBeWi__Godot-Universal-Mod-Manager__addons__AutoExportVersion__VersionProvider.gd"
+    - "自动蒸馏，未人工抽象；接入前必须按项目约定 review"
+composition:
+  entry_scene: ""
+  usage: "const S = preload(\"res://Features/save_load_versionprovider/save_load_versionprovider.gd\"); var x = S.new()"
+  related_features: []
+validation:
+  self_test: test_save_load_versionprovider.gd
+  command: godot --headless --path . -s res://Features/save_load_versionprovider/test_save_load_versionprovider.gd
+  expectations:
+    - 输出 PASS 且退出 0；失败输出 FAIL 且退出 1
+relations:
+  works_with: []
+  commonly_used_with: []
+  conflicts: []
+  entity_roles: []
+# 来源: KoBeWi/Godot-Universal-Mod-Manager (star 190) | License: MIT

@@ -1,4 +1,4 @@
-# Source:  https://github.com/MrEliptik/godot_ui_components/blob/main/scenes/button_fill_animate/button_fill_animate.gd
+# Source:  https://github.com/MrEliptik/godot_ui_components/blob/22d235569061/scenes/button_fill_animate/button_fill_animate.gd
 # Repo:    MrEliptik/godot_ui_components (star 777) | License: MIT | Collected: 2026-10-31
 # Commit:  22d235569061
 extends Control

@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/addons/escoria-dialog-simple/types/floating.gd
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/addons/escoria-dialog-simple/types/floating.gd
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 # A dialog UI using a label above the head of the character

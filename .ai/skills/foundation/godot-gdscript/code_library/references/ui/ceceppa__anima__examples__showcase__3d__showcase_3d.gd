@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/examples/showcase/3d/showcase_3d.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/examples/showcase/3d/showcase_3d.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## Scripted 3D promo scene for social-media capture (about 20 seconds). Every

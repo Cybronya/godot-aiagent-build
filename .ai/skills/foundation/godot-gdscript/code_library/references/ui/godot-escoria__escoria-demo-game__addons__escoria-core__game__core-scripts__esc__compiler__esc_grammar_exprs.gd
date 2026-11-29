@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/addons/escoria-core/game/core-scripts/esc/compiler/esc_grammar_exprs.gd
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/addons/escoria-core/game/core-scripts/esc/compiler/esc_grammar_exprs.gd
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 ## Implements all expressions in the scripting language's grammar. These classes

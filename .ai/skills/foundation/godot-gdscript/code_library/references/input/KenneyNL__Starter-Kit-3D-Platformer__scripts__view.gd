@@ -1,4 +1,4 @@
-# Source:  https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/main/scripts/view.gd
+# Source:  https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/scripts/view.gd
 # Repo:    KenneyNL/Starter-Kit-3D-Platformer (star 1264) | License: MIT | Collected: 2026-10-29
 # Commit:  3fa8a04b1c01
 extends Node3D

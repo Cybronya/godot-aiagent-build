@@ -1,4 +1,4 @@
-# Source:  https://github.com/MewPurPur/GodSVG/blob/main/src/ui_widgets/ProceduralControl.gd
+# Source:  https://github.com/MewPurPur/GodSVG/blob/52ad7944fcf981e80aee50b97022617a8b898905/src/ui_widgets/ProceduralControl.gd
 # Repo:    MewPurPur/GodSVG (star 2784) | License: MIT | Collected: 2026-10-28
 # Commit:  52ad7944fcf9
 ## A control meant to be fully drawn. Such controls often need flat-like buttons, so this control providing a common implementation.

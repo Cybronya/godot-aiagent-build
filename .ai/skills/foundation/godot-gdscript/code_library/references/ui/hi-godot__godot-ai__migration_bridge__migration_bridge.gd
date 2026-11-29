@@ -1,4 +1,4 @@
-# Source:  https://github.com/hi-godot/godot-ai/blob/main/migration_bridge/migration_bridge.gd
+# Source:  https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/migration_bridge/migration_bridge.gd
 # Repo:    hi-godot/godot-ai (star 3268) | License: MIT | Collected: 2026-10-29
 # Commit:  a799acfa49cd
 @tool

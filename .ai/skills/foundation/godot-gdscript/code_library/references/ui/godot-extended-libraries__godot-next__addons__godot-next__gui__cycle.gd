@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-extended-libraries/godot-next/blob/master/addons/godot-next/gui/cycle.gd
+# Source:  https://github.com/godot-extended-libraries/godot-next/blob/4ac438abe5b4/addons/godot-next/gui/cycle.gd
 # Repo:    godot-extended-libraries/godot-next (star 998) | License: MIT | Collected: 2026-10-29
 # Commit:  4ac438abe5b4
 class_name Cycle, "../icons/icon_cycle.svg"

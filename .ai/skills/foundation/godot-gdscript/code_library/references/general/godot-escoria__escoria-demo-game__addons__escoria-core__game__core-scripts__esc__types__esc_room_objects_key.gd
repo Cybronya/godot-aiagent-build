@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/addons/escoria-core/game/core-scripts/esc/types/esc_room_objects_key.gd
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/addons/escoria-core/game/core-scripts/esc/types/esc_room_objects_key.gd
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 ## Simple pair container to store a room's identifying information for use in

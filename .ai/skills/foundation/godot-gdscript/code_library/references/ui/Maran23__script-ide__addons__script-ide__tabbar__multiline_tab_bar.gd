@@ -1,4 +1,4 @@
-# Source:  https://github.com/Maran23/script-ide/blob/master/addons/script-ide/tabbar/multiline_tab_bar.gd
+# Source:  https://github.com/Maran23/script-ide/blob/c1dfb1f0b94e/addons/script-ide/tabbar/multiline_tab_bar.gd
 # Repo:    Maran23/script-ide (star 1059) | License: MIT | Collected: 2026-10-29
 # Commit:  c1dfb1f0b94e
 ## Tab bar that can show tabs in multiple lines (wrap), when there is not enough horizontal space.

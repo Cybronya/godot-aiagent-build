@@ -198,6 +198,42 @@ promote  # 选中片段 → Features/<name> 脚手架（实现仍需 Agent 重�
 对应 `AGENT_ONBOARDING.md` Rule 2：已有 Feature 直接复用；没有时先查
 code_library 找参考实现，再抽象成新 Feature。片段是教材，Feature 才是资产。
 
+## 自学习回路（云端）
+
+`tools/godot_selflearn.py` 把「搜索 → 学习 → 升级」串成可重复的一轮：
+
+```bash
+export GODOT_BIN=$HOME/work/godot
+~/py311/bin/python3 tools/godot_selflearn.py status
+nohup ~/py311/bin/python3 tools/godot_selflearn.py cycle --repos 2 --promote 1 > ~/work/selflearn.log 2>&1 &
+```
+
+一轮做什么：
+
+1. **找缺口**：读 `code_library/distill.json`，按高分片段数排序，取最弱能力域（默认 `--min-strong 10 --gaps 3`）。
+2. **搜索**：按缺口用 GitHub Search 找新的 GDScript 仓库；跳过已收集/已尝试、fork、archived、许可证不在白名单、描述不相关的仓库。
+3. **学习**：`github_collector.py fetch → catalog → check`，用 headless Godot 的 `GDScript.reload()` 真 parse（`load()` 会把语法错误误报成 OK）。
+4. **蒸馏**：`godot_distill.py` 重算能力域覆盖与分数。
+5. **升级**：从本轮新增的 parse-OK 高分片段里挑最强的，机械迁移成
+   `Features/<gap>_<name>/`：移除 `class_name`（避免全局类冲突），保留出处/
+   许可证头，从源码提取接口写 `feature.yaml`，并生成最小可运行自测；
+   自测输出 `PASS` 才保留，否则整目录回滚。
+6. **记账**：`code_library/SELFLEARN.md`（人读摘要）+ `SELFLEARN.json`（历史与下轮依据）。
+
+只升级指定仓库的片段（排查/补录用）：
+
+```bash
+~/py311/bin/python3 tools/godot_selflearn.py upgrade --slugs owner__repo --promote 2 --min-score 50
+```
+
+约束与坑：
+
+- `catalog` 重建会重算全部条目；已修成按 `sha256` 继承旧 `parse_status`，否则每跑一次就把既有 headless 校验成果清零。
+- 单仓库最多收 800 个 `.gd`；GitHub 未认证 Search 限 10 次/分钟、核心 API 60 次/小时。
+- catalog ≈5 分钟、distill ≈3.5 分钟；SSH 单命令别超过约 290 秒，长任务放后台轮询日志。
+- 升级产物是**机械迁移**，只保证可加载/可实例化；进入运行时前仍需人工按项目约定抽象。
+
+
 # References
 
 - .ai/config/SKILL_TEMPLATE.md

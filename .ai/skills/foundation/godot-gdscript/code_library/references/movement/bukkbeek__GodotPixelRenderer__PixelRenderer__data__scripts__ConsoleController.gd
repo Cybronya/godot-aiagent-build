@@ -1,4 +1,4 @@
-# Source:  https://github.com/bukkbeek/GodotPixelRenderer/blob/main/PixelRenderer/data/scripts/ConsoleController.gd
+# Source:  https://github.com/bukkbeek/GodotPixelRenderer/blob/078f2078fb9e/PixelRenderer/data/scripts/ConsoleController.gd
 # Repo:    bukkbeek/GodotPixelRenderer (star 802) | License: MIT | Collected: 2026-10-31
 # Commit:  078f2078fb9e
 extends Node

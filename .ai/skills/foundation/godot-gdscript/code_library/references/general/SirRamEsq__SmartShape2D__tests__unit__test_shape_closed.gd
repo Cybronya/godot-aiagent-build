@@ -1,4 +1,4 @@
-# Source:  https://github.com/SirRamEsq/SmartShape2D/blob/master/tests/unit/test_shape_closed.gd
+# Source:  https://github.com/SirRamEsq/SmartShape2D/blob/9617190250d017529519ef3a6af279ea96a42efd/tests/unit/test_shape_closed.gd
 # Repo:    SirRamEsq/SmartShape2D (star 1761) | License: MIT | Collected: 2026-10-29
 # Commit:  9617190250d0
 extends "res://addons/gut/test.gd"

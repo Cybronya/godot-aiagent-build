@@ -1,4 +1,4 @@
-# Source:  https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot/blob/Main/addons/virtual_joystick/virtual_joystick.gd
+# Source:  https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot/blob/b90891ee9908/addons/virtual_joystick/virtual_joystick.gd
 # Repo:    MarcoFazioRandom/Virtual-Joystick-Godot (star 991) | License: MIT | Collected: 2026-10-29
 # Commit:  b90891ee9908
 class_name VirtualJoystick

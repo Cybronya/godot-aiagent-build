@@ -1,4 +1,4 @@
-# Source:  https://github.com/ramaureirac/godot-tactical-rpg/blob/development/data/models/view/camera/tactics/service/panning.gd
+# Source:  https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/models/view/camera/tactics/service/panning.gd
 # Repo:    ramaureirac/godot-tactical-rpg (star 978) | License: MIT | Collected: 2026-10-29
 # Commit:  cfe785e5b6f8
 class_name TacticsCameraPanningService

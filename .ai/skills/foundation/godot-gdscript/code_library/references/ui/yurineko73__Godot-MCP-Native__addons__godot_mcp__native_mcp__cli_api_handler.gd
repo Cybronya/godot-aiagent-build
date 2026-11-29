@@ -1,4 +1,4 @@
-# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/main/addons/godot_mcp/native_mcp/cli_api_handler.gd
+# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/eef4807190e7/addons/godot_mcp/native_mcp/cli_api_handler.gd
 # Repo:    yurineko73/Godot-MCP-Native (star 862) | License: MIT | Collected: 2026-10-29
 # Commit:  eef4807190e7
 class_name CliApiHandler

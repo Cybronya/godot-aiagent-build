@@ -1,4 +1,4 @@
-# Source:  https://github.com/MrEliptik/godot_ui_components/blob/main/scenes/balatro/shaders/oil.gdshader
+# Source:  https://github.com/MrEliptik/godot_ui_components/blob/22d235569061/scenes/balatro/shaders/oil.gdshader
 # Repo:    MrEliptik/godot_ui_components (star 777) | License: MIT | Collected: 2026-10-31
 # Commit:  22d235569061
 #ifdef GL_ES

@@ -1,4 +1,4 @@
-# Source:  https://github.com/nezvers/Godot-GameTemplate/blob/master/addons/top_down/scripts/shaders/dust_partickle.gdshader
+# Source:  https://github.com/nezvers/Godot-GameTemplate/blob/d5d8d15887423b3a8acf0502efb6271c600a80bc/addons/top_down/scripts/shaders/dust_partickle.gdshader
 # Repo:    nezvers/Godot-GameTemplate (star 1670) | License: MIT | Collected: 2026-10-26
 # Commit:  d5d8d1588742
 // NOTE: Shader automatically converted from Godot Engine 4.3.stable's ParticleProcessMaterial.

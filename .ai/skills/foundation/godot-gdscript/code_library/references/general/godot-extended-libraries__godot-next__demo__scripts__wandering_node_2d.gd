@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-extended-libraries/godot-next/blob/master/demo/scripts/wandering_node_2d.gd
+# Source:  https://github.com/godot-extended-libraries/godot-next/blob/4ac438abe5b4/demo/scripts/wandering_node_2d.gd
 # Repo:    godot-extended-libraries/godot-next (star 998) | License: MIT | Collected: 2026-10-29
 # Commit:  4ac438abe5b4
 extends Node2D

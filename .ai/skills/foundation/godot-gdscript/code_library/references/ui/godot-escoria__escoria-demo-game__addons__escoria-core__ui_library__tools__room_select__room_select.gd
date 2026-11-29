@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/addons/escoria-core/ui_library/tools/room_select/room_select.gd
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/addons/escoria-core/ui_library/tools/room_select/room_select.gd
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 # A small utility to quickly switch to a room while developing

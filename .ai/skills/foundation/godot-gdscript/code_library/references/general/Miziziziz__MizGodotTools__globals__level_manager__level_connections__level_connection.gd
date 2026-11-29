@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/globals/level_manager/level_connections/level_connection.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/globals/level_manager/level_connections/level_connection.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name LevelConnector extends Area2D

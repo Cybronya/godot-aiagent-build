@@ -1,4 +1,4 @@
-# Source:  https://github.com/heroiclabs/nakama-godot/blob/master/test_suite/utils/config.gd
+# Source:  https://github.com/heroiclabs/nakama-godot/blob/6dc7b3951d98/test_suite/utils/config.gd
 # Repo:    heroiclabs/nakama-godot (star 783) | License: Apache-2.0 | Collected: 2026-10-31
 # Commit:  6dc7b3951d98
 extends Node

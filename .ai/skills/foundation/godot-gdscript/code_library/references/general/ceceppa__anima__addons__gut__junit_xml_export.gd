@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/gut/junit_xml_export.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/gut/junit_xml_export.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## Exposes functionality to export results of a test run in JUnit XML format.

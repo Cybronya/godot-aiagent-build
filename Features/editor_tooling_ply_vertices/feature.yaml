@@ -1,0 +1,35 @@
+id: editor_tooling_ply_vertices
+version: 1
+category: component
+summary: "自动蒸馏片段 ply_vertices（能力域 editor_tooling），待人工抽象"
+provides:
+  - "learned_editor_tooling"
+  - "ply_vertices"
+requires: []
+capabilities:
+  required: []
+interfaces:
+  methods: []
+  signals: []
+  exports: []
+ownership:
+  state: []
+  rules:
+    - "机械迁移：移除 class_name，保留原始逻辑"
+    - "来源片段: jarneson__godot-ply__addons__ply__nodes__ply_vertices.gd"
+    - "自动蒸馏，未人工抽象；接入前必须按项目约定 review"
+composition:
+  entry_scene: ""
+  usage: "const S = preload(\"res://Features/editor_tooling_ply_vertices/editor_tooling_ply_vertices.gd\"); var x = S.new()"
+  related_features: []
+validation:
+  self_test: test_editor_tooling_ply_vertices.gd
+  command: godot --headless --path . -s res://Features/editor_tooling_ply_vertices/test_editor_tooling_ply_vertices.gd
+  expectations:
+    - 输出 PASS 且退出 0；失败输出 FAIL 且退出 1
+relations:
+  works_with: []
+  commonly_used_with: []
+  conflicts: []
+  entity_roles: []
+# 来源: jarneson/godot-ply (star 427) | License: MIT

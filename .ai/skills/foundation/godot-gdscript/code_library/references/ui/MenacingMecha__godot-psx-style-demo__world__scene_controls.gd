@@ -1,4 +1,4 @@
-# Source:  https://github.com/MenacingMecha/godot-psx-style-demo/blob/master/world/scene_controls.gd
+# Source:  https://github.com/MenacingMecha/godot-psx-style-demo/blob/91bd24988f70/world/scene_controls.gd
 # Repo:    MenacingMecha/godot-psx-style-demo (star 741) | License: MIT | Collected: 2026-10-31
 # Commit:  91bd24988f70
 extends Node

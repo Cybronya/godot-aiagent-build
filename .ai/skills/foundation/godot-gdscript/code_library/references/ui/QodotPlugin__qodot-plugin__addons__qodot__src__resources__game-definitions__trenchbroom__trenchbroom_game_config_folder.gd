@@ -1,4 +1,4 @@
-# Source:  https://github.com/QodotPlugin/qodot-plugin/blob/master/addons/qodot/src/resources/game-definitions/trenchbroom/trenchbroom_game_config_folder.gd
+# Source:  https://github.com/QodotPlugin/qodot-plugin/blob/4731a36dec69/addons/qodot/src/resources/game-definitions/trenchbroom/trenchbroom_game_config_folder.gd
 # Repo:    QodotPlugin/qodot-plugin (star 982) | License: MIT | Collected: 2026-10-29
 # Commit:  4731a36dec69
 ## Defines a new game in Trenchbroom to express a set of entity definitions and editor defaults.

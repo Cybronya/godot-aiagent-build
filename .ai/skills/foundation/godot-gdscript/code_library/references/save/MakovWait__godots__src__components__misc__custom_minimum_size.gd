@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/misc/custom_minimum_size.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/misc/custom_minimum_size.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name CustomMinimumSize

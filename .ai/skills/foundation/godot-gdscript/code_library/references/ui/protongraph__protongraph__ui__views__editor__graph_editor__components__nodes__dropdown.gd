@@ -1,4 +1,4 @@
-# Source:  https://github.com/protongraph/protongraph/blob/main/ui/views/editor/graph_editor/components/nodes/dropdown.gd
+# Source:  https://github.com/protongraph/protongraph/blob/1e2411a29464a704cbaae761aaeba441ede4d124/ui/views/editor/graph_editor/components/nodes/dropdown.gd
 # Repo:    protongraph/protongraph (star 1749) | License: MIT | Collected: 2026-10-29
 # Commit:  1e2411a29464
 class_name DropdownComponent

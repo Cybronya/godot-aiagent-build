@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/tests/cases/dir_extensions/list_dir_recursive/list_dir_test.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/tests/cases/dir_extensions/list_dir_recursive/list_dir_test.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name GdUnitExampleTest

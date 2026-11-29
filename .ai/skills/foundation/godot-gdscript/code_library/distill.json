@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29",
- "library": ".",
- "scanned": 7735,
+ "generated_at": "2026-11-30",
+ "library": "code_library",
+ "scanned": 7849,
  "skipped": {
-  "duplicate": 680,
+  "duplicate": 686,
   "vendored_copy": 35
  },
  "weights": {
@@ -18,33 +18,33 @@
   "coupling_cap": 20
  },
  "coverage": {
-  "editor_tooling": 87,
+  "editor_tooling": 91,
   "debug": 245,
-  "save_load": 242,
-  "input": 298,
-  "ui": 933,
-  "data_resource": 231,
+  "save_load": 247,
+  "input": 299,
+  "ui": 946,
+  "data_resource": 242,
   "animation": 221,
-  "procedural": 330,
-  "audio": 133,
-  "inventory_items": 295,
-  "camera": 138,
-  "movement": 340,
+  "procedural": 357,
+  "audio": 134,
+  "inventory_items": 297,
+  "camera": 142,
+  "movement": 341,
   "state_machine": 380,
   "combat_health": 124,
   "ai_pathfinding": 126,
-  "modding": 49,
+  "modding": 76,
   "network": 236
  },
  "coverage_strong": {
-  "editor_tooling": 5,
+  "editor_tooling": 6,
   "debug": 30,
   "save_load": 33,
   "input": 80,
-  "ui": 147,
+  "ui": 148,
   "data_resource": 49,
   "animation": 59,
-  "procedural": 32,
+  "procedural": 35,
   "audio": 24,
   "inventory_items": 34,
   "camera": 55,
@@ -2393,6 +2393,31 @@
     ]
    },
    {
+    "id": "jarneson__godot-ply__addons__ply__gui__inspector__spin_slider.gd",
+    "repo": "jarneson/godot-ply",
+    "repo_slug": "jarneson__godot-ply",
+    "repo_path": "addons/ply/gui/inspector/spin_slider.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 427,
+    "parse_status": "OK",
+    "source_url": "https://github.com/jarneson/godot-ply/blob/4457a19e0316aeabcf81badfb7e0b906410a97b9/addons/ply/gui/inspector/spin_slider.gd",
+    "score": 63.3,
+    "lines": 176,
+    "funcs": 10,
+    "signals": 3,
+    "exports": 0,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [],
+    "reasons": [
+     "parse OK",
+     "体量适中",
+     "10 个函数",
+     "signal "
+    ]
+   },
+   {
     "id": "don-tnowe__godot-resources-as-sheets-plugin__addons__resources_spreadsheet_view__plugin.gd",
     "repo": "don-tnowe/godot-resources-as-sheets-plugin",
     "repo_slug": "don-tnowe__godot-resources-as-sheets-plugin",
@@ -2550,31 +2575,6 @@
      "parse FAIL(依赖原工程)",
      "体量适中",
      "11 个函数",
-     "signal "
-    ]
-   },
-   {
-    "id": "mhgolkar__Arrow__scripts__editor__panels__inspector_project.gd",
-    "repo": "mhgolkar/Arrow",
-    "repo_slug": "mhgolkar__Arrow",
-    "repo_path": "scripts/editor/panels/inspector_project.gd",
-    "domain": "ui",
-    "license": "MIT",
-    "stars": 1363,
-    "parse_status": "FAIL",
-    "source_url": "https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/inspector_project.gd",
-    "score": 39.3,
-    "lines": 180,
-    "funcs": 22,
-    "signals": 1,
-    "exports": 0,
-    "docs": 0,
-    "has_class_name": false,
-    "coupling": [],
-    "reasons": [
-     "parse FAIL(依赖原工程)",
-     "体量适中",
-     "22 个函数",
      "signal "
     ]
    }
@@ -3137,6 +3137,37 @@
     ]
    },
    {
+    "id": "KoBeWi__Godot-Universal-Mod-Manager__Nodes__PathEdit.gd",
+    "repo": "KoBeWi/Godot-Universal-Mod-Manager",
+    "repo_slug": "KoBeWi__Godot-Universal-Mod-Manager",
+    "repo_path": "Nodes/PathEdit.gd",
+    "domain": "ui",
+    "license": "MIT",
+    "stars": 190,
+    "parse_status": "unchecked",
+    "source_url": "https://github.com/KoBeWi/Godot-Universal-Mod-Manager/blob/80a2590d11f56d9b5d91f7a9f827b360fdeb640c/Nodes/PathEdit.gd",
+    "score": 44.5,
+    "lines": 47,
+    "funcs": 5,
+    "signals": 1,
+    "exports": 1,
+    "docs": 0,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "$NodePath 引用",
+      3
+     ]
+    ],
+    "reasons": [
+     "未校验",
+     "体量适中",
+     "5 个函数",
+     "signal @export",
+     "耦合 $NodePath 引用x3"
+    ]
+   },
+   {
     "id": "GodotModding__godot-mod-loader__addons__JSON_Schema_Validator__json_schema_validator.gd",
     "repo": "GodotModding/godot-mod-loader",
     "repo_slug": "GodotModding__godot-mod-loader",
@@ -3199,51 +3230,34 @@
     ]
    },
    {
-    "id": "GodotModding__godot-mod-loader__addons__mod_loader__internal__cli.gd",
-    "repo": "GodotModding/godot-mod-loader",
-    "repo_slug": "GodotModding__godot-mod-loader",
-    "repo_path": "addons/mod_loader/internal/cli.gd",
+    "id": "KoBeWi__Godot-Universal-Mod-Manager__addons__AutoExportVersion__VersionProvider.gd",
+    "repo": "KoBeWi/Godot-Universal-Mod-Manager",
+    "repo_slug": "KoBeWi__Godot-Universal-Mod-Manager",
+    "repo_path": "addons/AutoExportVersion/VersionProvider.gd",
     "domain": "ui",
-    "license": "CC0-1.0",
-    "stars": 704,
-    "parse_status": "OK",
-    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/internal/cli.gd",
-    "score": 40.7,
-    "lines": 89,
-    "funcs": 0,
+    "license": "MIT",
+    "stars": 190,
+    "parse_status": "unchecked",
+    "source_url": "https://github.com/KoBeWi/Godot-Universal-Mod-Manager/blob/80a2590d11f56d9b5d91f7a9f827b360fdeb640c/addons/AutoExportVersion/VersionProvider.gd",
+    "score": 41.9,
+    "lines": 144,
+    "funcs": 9,
     "signals": 0,
     "exports": 0,
-    "docs": 0,
-    "has_class_name": true,
-    "coupling": [],
+    "docs": 28,
+    "has_class_name": false,
+    "coupling": [
+     [
+      "硬编码 res:// 路径",
+      1
+     ]
+    ],
     "reasons": [
-     "parse OK",
+     "未校验",
      "体量适中",
-     "含 class_name(需改名)"
-    ]
-   },
-   {
-    "id": "GodotModding__godot-mod-loader__addons__mod_loader__resources__mod_user_profile.gd",
-    "repo": "GodotModding/godot-mod-loader",
-    "repo_slug": "GodotModding__godot-mod-loader",
-    "repo_path": "addons/mod_loader/resources/mod_user_profile.gd",
-    "domain": "save",
-    "license": "CC0-1.0",
-    "stars": 704,
-    "parse_status": "OK",
-    "source_url": "https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/resources/mod_user_profile.gd",
-    "score": 40.7,
-    "lines": 26,
-    "funcs": 1,
-    "signals": 0,
-    "exports": 0,
-    "docs": 11,
-    "has_class_name": true,
-    "coupling": [],
-    "reasons": [
-     "parse OK",
+     "9 个函数",
      "有文档注释",
-     "含 class_name(需改名)"
+     "耦合 硬编码 res:// 路径x1"
     ]
    }
   ],

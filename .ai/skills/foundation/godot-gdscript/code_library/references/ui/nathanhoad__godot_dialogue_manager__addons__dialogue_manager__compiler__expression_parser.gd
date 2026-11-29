@@ -1,4 +1,4 @@
-# Source:  https://github.com/nathanhoad/godot_dialogue_manager/blob/main/addons/dialogue_manager/compiler/expression_parser.gd
+# Source:  https://github.com/nathanhoad/godot_dialogue_manager/blob/ebfc3f0cb6e146f8b27c76be288157fcde0f0ffc/addons/dialogue_manager/compiler/expression_parser.gd
 # Repo:    nathanhoad/godot_dialogue_manager (star 3946) | License: MIT | Collected: 2026-10-26
 # Commit:  ebfc3f0cb6e1
 ## A class for parsing a condition/mutation expression for use with the [DMCompiler].

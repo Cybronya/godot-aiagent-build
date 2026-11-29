@@ -1,4 +1,4 @@
-# Source:  https://github.com/godotengine/godot-demo-projects/blob/master/mobile/multitouch_view/touch_helper.gd
+# Source:  https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/mobile/multitouch_view/touch_helper.gd
 # Repo:    godotengine/godot-demo-projects (star 9711) | License: MIT | Collected: 2026-10-26
 # Commit:  b761b4cd5718
 # This will track the position of every pointer in its public `state` property, which is a

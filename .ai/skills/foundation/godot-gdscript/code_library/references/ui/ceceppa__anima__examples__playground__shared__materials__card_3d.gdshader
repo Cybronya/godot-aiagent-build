@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/examples/playground/shared/materials/card_3d.gdshader
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/examples/playground/shared/materials/card_3d.gdshader
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 // Faceted-glass look for Card3D — translucent faces, a bright fresnel rim

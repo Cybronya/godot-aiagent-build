@@ -1,4 +1,4 @@
-# Source:  https://github.com/GodotVR/godot-xr-tools/blob/master/assets/meshes/control_pad/control_pad_display.gd
+# Source:  https://github.com/GodotVR/godot-xr-tools/blob/6c6189bdfcdf855052ef1aeb9f3e0ec4c7a7eb60/assets/meshes/control_pad/control_pad_display.gd
 # Repo:    GodotVR/godot-xr-tools (star 740) | License: MIT | Collected: 2026-10-31
 # Commit:  6c6189bdfcdf
 extends TabContainer

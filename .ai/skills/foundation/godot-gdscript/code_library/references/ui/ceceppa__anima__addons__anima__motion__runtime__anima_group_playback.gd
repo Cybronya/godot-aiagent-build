@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/anima/motion/runtime/anima_group_playback.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/anima/motion/runtime/anima_group_playback.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## Runtime instance for [AnimaGroupMotion] — resolves its target collection

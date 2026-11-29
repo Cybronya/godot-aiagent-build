@@ -1,4 +1,4 @@
-# Source:  https://github.com/j-p-higgins/SoundThread/blob/main/dev_tools/json_editor/json_editor.gd
+# Source:  https://github.com/j-p-higgins/SoundThread/blob/a33198a84fa4/dev_tools/json_editor/json_editor.gd
 # Repo:    j-p-higgins/SoundThread (star 3260) | License: MIT | Collected: 2026-10-29
 # Commit:  a33198a84fa4
 extends Control

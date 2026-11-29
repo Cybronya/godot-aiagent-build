@@ -1,4 +1,4 @@
-# Source:  https://github.com/KsanaDock/Microverse/blob/main/script/ai/background_story/BackgroundStoryManager.gd
+# Source:  https://github.com/KsanaDock/Microverse/blob/7a061d41ed67825496588e39ca37b0b2b7465fb2/script/ai/background_story/BackgroundStoryManager.gd
 # Repo:    KsanaDock/Microverse (star 2502) | License: MIT | Collected: 2026-10-28
 # Commit:  7a061d41ed67
 extends RefCounted

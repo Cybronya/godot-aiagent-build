@@ -1,4 +1,4 @@
-# Source:  https://github.com/jotson/ridiculous_coding/blob/main/addons/ridiculous_coding/blip.gd
+# Source:  https://github.com/jotson/ridiculous_coding/blob/6ead7f02e64e607cf91a770f46d5130b093f78ca/addons/ridiculous_coding/blip.gd
 # Repo:    jotson/ridiculous_coding (star 1141) | License: MIT | Collected: 2026-10-29
 # Commit:  6ead7f02e64e
 @tool

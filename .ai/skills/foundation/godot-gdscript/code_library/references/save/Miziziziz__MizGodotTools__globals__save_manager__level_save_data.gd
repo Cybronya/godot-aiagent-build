@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/globals/save_manager/level_save_data.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/globals/save_manager/level_save_data.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name LevelSaveData extends Node

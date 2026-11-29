@@ -1,4 +1,4 @@
-# Source:  https://github.com/MewPurPur/GodSVG/blob/main/src/utils/XIDUtils.gd
+# Source:  https://github.com/MewPurPur/GodSVG/blob/52ad7944fcf981e80aee50b97022617a8b898905/src/utils/XIDUtils.gd
 # Repo:    MewPurPur/GodSVG (star 2784) | License: MIT | Collected: 2026-10-28
 # Commit:  52ad7944fcf9
 ## XID stands for XML Node ID. These IDs take the form of a PackedInt32Array with indices.

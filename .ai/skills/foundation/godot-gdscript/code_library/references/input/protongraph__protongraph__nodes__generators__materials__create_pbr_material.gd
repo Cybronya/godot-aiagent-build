@@ -1,4 +1,4 @@
-# Source:  https://github.com/protongraph/protongraph/blob/main/nodes/generators/materials/create_pbr_material.gd
+# Source:  https://github.com/protongraph/protongraph/blob/1e2411a29464a704cbaae761aaeba441ede4d124/nodes/generators/materials/create_pbr_material.gd
 # Repo:    protongraph/protongraph (star 1749) | License: MIT | Collected: 2026-10-29
 # Commit:  1e2411a29464
 extends ProtonNode

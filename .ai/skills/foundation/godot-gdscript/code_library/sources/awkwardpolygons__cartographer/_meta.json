@@ -1,0 +1,24 @@
+{
+  "full_name": "awkwardpolygons/cartographer",
+  "default_branch": "master",
+  "license": "Apache-2.0",
+  "license_source": "github_api_spdx",
+  "stars": 390,
+  "branch": "master",
+  "commit_sha": "8703a0e9eabc",
+  "commit_sha_full": "8703a0e9eabc699837c125b31687a7cd536aee32",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 43,
+  "slug": "awkwardpolygons__cartographer",
+  "license_files": [
+    "LICENSE"
+  ],
+  "license_text_present": true,
+  "license_id": "Apache-2.0",
+  "license_status": "eligible",
+  "license_basis": "spdx_allowlist_and_local_text",
+  "license_risk": "none_known",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

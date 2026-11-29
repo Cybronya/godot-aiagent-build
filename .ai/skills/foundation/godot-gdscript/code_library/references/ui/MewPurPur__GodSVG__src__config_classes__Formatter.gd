@@ -1,4 +1,4 @@
-# Source:  https://github.com/MewPurPur/GodSVG/blob/main/src/config_classes/Formatter.gd
+# Source:  https://github.com/MewPurPur/GodSVG/blob/52ad7944fcf981e80aee50b97022617a8b898905/src/config_classes/Formatter.gd
 # Repo:    MewPurPur/GodSVG (star 2784) | License: MIT | Collected: 2026-10-28
 # Commit:  52ad7944fcf9
 ## A resource used to determine how to structure the XML and format attribute values.

@@ -1,4 +1,4 @@
-# Source:  https://github.com/viniciusgerevini/godot-aseprite-wizard/blob/godot_4/addons/AsepriteWizard/interface/docks/wizard/wizard_nodes/list_actions.gd
+# Source:  https://github.com/viniciusgerevini/godot-aseprite-wizard/blob/18ebea9868ea567782ae9e53b27ad260dbc8e062/addons/AsepriteWizard/interface/docks/wizard/wizard_nodes/list_actions.gd
 # Repo:    viniciusgerevini/godot-aseprite-wizard (star 1396) | License: MIT | Collected: 2026-10-29
 # Commit:  18ebea9868ea
 @tool

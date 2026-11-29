@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/config.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/config.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 extends Node

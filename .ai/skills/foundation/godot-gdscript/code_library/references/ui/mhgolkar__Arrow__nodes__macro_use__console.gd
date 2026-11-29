@@ -1,4 +1,4 @@
-# Source:  https://github.com/mhgolkar/Arrow/blob/main/nodes/macro_use/console.gd
+# Source:  https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/nodes/macro_use/console.gd
 # Repo:    mhgolkar/Arrow (star 1363) | License: MIT | Collected: 2026-10-29
 # Commit:  5c0291c72e0f
 # Arrow

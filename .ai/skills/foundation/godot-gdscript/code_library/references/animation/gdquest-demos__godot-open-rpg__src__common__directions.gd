@@ -1,4 +1,4 @@
-# Source:  https://github.com/gdquest-demos/godot-open-rpg/blob/main/src/common/directions.gd
+# Source:  https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/src/common/directions.gd
 # Repo:    gdquest-demos/godot-open-rpg (star 3028) | License: MIT | Collected: 2026-10-26
 # Commit:  d59f2f71bc04
 ## A utility class converting between Godot angles (+'ve x axis is 0 rads) and cardinal points.

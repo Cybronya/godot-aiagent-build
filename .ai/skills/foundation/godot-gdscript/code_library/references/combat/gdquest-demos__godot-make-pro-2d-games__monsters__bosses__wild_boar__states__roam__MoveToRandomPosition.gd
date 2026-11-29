@@ -1,4 +1,4 @@
-# Source:  https://github.com/gdquest-demos/godot-make-pro-2d-games/blob/master/monsters/bosses/wild_boar/states/roam/MoveToRandomPosition.gd
+# Source:  https://github.com/gdquest-demos/godot-make-pro-2d-games/blob/7290681309ffcd700c2c08a8e59a57bfbec14d5e/monsters/bosses/wild_boar/states/roam/MoveToRandomPosition.gd
 # Repo:    gdquest-demos/godot-make-pro-2d-games (star 1276) | License: MIT | Collected: 2026-10-29
 # Commit:  7290681309ff
 extends "res://utils/state/State.gd"

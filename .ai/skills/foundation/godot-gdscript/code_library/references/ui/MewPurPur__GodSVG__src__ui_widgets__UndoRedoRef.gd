@@ -1,4 +1,4 @@
-# Source:  https://github.com/MewPurPur/GodSVG/blob/main/src/ui_widgets/UndoRedoRef.gd
+# Source:  https://github.com/MewPurPur/GodSVG/blob/52ad7944fcf981e80aee50b97022617a8b898905/src/ui_widgets/UndoRedoRef.gd
 # Repo:    MewPurPur/GodSVG (star 2784) | License: MIT | Collected: 2026-10-28
 # Commit:  52ad7944fcf9
 # This class only exists because it's stupid how Godot's UndoRedo extends Object.

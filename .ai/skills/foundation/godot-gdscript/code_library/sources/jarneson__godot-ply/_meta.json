@@ -1,0 +1,22 @@
+{
+  "full_name": "jarneson/godot-ply",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 427,
+  "branch": "main",
+  "commit_sha": "4457a19e0316",
+  "commit_sha_full": "4457a19e0316aeabcf81badfb7e0b906410a97b9",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 35,
+  "slug": "jarneson__godot-ply",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

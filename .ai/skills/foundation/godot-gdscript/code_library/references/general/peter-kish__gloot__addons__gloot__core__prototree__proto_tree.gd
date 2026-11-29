@@ -1,4 +1,4 @@
-# Source:  https://github.com/peter-kish/gloot/blob/master/addons/gloot/core/prototree/proto_tree.gd
+# Source:  https://github.com/peter-kish/gloot/blob/6b09b87ac07a/addons/gloot/core/prototree/proto_tree.gd
 # Repo:    peter-kish/gloot (star 989) | License: MIT | Collected: 2026-10-29
 # Commit:  6b09b87ac07a
 class_name ProtoTree

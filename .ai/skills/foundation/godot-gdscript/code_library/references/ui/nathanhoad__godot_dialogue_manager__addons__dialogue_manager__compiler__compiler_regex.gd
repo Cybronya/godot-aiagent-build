@@ -1,4 +1,4 @@
-# Source:  https://github.com/nathanhoad/godot_dialogue_manager/blob/main/addons/dialogue_manager/compiler/compiler_regex.gd
+# Source:  https://github.com/nathanhoad/godot_dialogue_manager/blob/ebfc3f0cb6e146f8b27c76be288157fcde0f0ffc/addons/dialogue_manager/compiler/compiler_regex.gd
 # Repo:    nathanhoad/godot_dialogue_manager (star 3946) | License: MIT | Collected: 2026-10-26
 # Commit:  ebfc3f0cb6e1
 ## A collection of [RegEx] for use by the [DMCompiler].

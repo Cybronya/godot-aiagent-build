@@ -1,4 +1,4 @@
-# Source:  https://github.com/alfredbaudisch/Godello/blob/master/scripts/board_card.gd
+# Source:  https://github.com/alfredbaudisch/Godello/blob/4458a143644f/scripts/board_card.gd
 # Repo:    alfredbaudisch/Godello (star 890) | License: MIT | Collected: 2026-10-29
 # Commit:  4458a143644f
 extends Button

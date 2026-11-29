@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/editors/remote/remote_editor_install/remote_editor_install.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/editors/remote/remote_editor_install/remote_editor_install.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name RemoteEditorInstallControl

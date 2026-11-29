@@ -1,4 +1,4 @@
-# Source:  https://github.com/SirRamEsq/SmartShape2D/blob/master/script_templates/SS2D_Action/editor_action.gd
+# Source:  https://github.com/SirRamEsq/SmartShape2D/blob/9617190250d017529519ef3a6af279ea96a42efd/script_templates/SS2D_Action/editor_action.gd
 # Repo:    SirRamEsq/SmartShape2D (star 1761) | License: MIT | Collected: 2026-10-29
 # Commit:  9617190250d0
 # meta-name: SS2D Action

@@ -1,4 +1,4 @@
-# Source:  https://github.com/crystal-bit/godot-game-template/blob/main/addons/ggt-core/scenes/scenes-history.gd
+# Source:  https://github.com/crystal-bit/godot-game-template/blob/e9dc8926d156/addons/ggt-core/scenes/scenes-history.gd
 # Repo:    crystal-bit/godot-game-template (star 993) | License: MIT | Collected: 2026-10-29
 # Commit:  e9dc8926d156
 extends RefCounted

@@ -1,4 +1,4 @@
-# Source:  https://github.com/GodotVR/godot-xr-tools/blob/master/addons/godot-xr-tools/overrides/ground_physics_settings.gd
+# Source:  https://github.com/GodotVR/godot-xr-tools/blob/6c6189bdfcdf855052ef1aeb9f3e0ec4c7a7eb60/addons/godot-xr-tools/overrides/ground_physics_settings.gd
 # Repo:    GodotVR/godot-xr-tools (star 740) | License: MIT | Collected: 2026-10-31
 # Commit:  6c6189bdfcdf
 @tool

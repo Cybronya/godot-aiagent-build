@@ -533,6 +533,15 @@ def _commit_catalog_stage(stage_refs: Path, stage_catalog: Path,
                 print(f"[catalog] WARN 无法清理旧备份 {backup}: {exc}")
 
 
+def _carried_parse_status(old: dict | None, content_hash: str) -> str:
+    """catalog 重建时继承旧 parse 状态：内容 sha 未变才继承。"""
+    if old and old.get("sha256") == content_hash:
+        status = old.get("parse_status")
+        if status in ("OK", "FAIL"):
+            return status
+    return "unchecked"
+
+
 def cmd_catalog(args: argparse.Namespace, *, sources_dir: Path | None = None,
                 references_dir: Path | None = None,
                 catalog_path: Path | None = None,
@@ -551,6 +560,11 @@ def cmd_catalog(args: argparse.Namespace, *, sources_dir: Path | None = None,
 
     try:
         prepared = _preflight_sources(sources_dir)
+        # 重建会重算全部条目；已有条目的 parse 结果按内容 sha 继承，
+        # 否则每跑一次 catalog 就把之前的 headless 校验成果全部清零。
+        prev_entries: dict[str, dict] = {}
+        if Path(catalog_path).is_file():
+            prev_entries = {e["id"]: e for e in _read_catalog_entries(catalog_path)}
         stage_parent = references_dir.parent
         if not stage_parent.is_dir():
             _catalog_fail(f"临时目录父目录不存在: {stage_parent}")
@@ -619,7 +633,9 @@ def cmd_catalog(args: argparse.Namespace, *, sources_dir: Path | None = None,
                     "collected_at": meta.get("fetched_at", _now()),
                     "parse_status": ("duplicate" if dup_of else
                                      "skipped_shader" if f.suffix.lower() == ".gdshader"
-                                     else "unchecked"),
+                                     else _carried_parse_status(
+                                         prev_entries.get(flat),
+                                         content_hash[:12])),
                 }
                 entries.append(entry)
                 if dup_of:

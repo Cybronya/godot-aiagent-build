@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/asset_lib_projects/sort_option_button.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/asset_lib_projects/sort_option_button.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 extends OptionButton

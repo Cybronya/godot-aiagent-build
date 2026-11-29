@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/inventory/item_world_detector.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/inventory/item_world_detector.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends Area2D

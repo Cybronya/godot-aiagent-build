@@ -1,4 +1,4 @@
-# Source:  https://github.com/bitbrain/beehave/blob/godot-4.x/addons/beehave/nodes/decorators/repeater.gd
+# Source:  https://github.com/bitbrain/beehave/blob/fe589153fa780a3f88989578ceb5f539afffb7c2/addons/beehave/nodes/decorators/repeater.gd
 # Repo:    bitbrain/beehave (star 3312) | License: MIT | Collected: 2026-10-26
 # Commit:  fe589153fa78
 ## The repeater will execute its child until it returns `SUCCESS` a certain amount of times.

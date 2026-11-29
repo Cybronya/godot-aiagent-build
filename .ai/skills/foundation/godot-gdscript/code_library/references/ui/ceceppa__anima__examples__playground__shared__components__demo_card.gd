@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/examples/playground/shared/components/demo_card.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/examples/playground/shared/components/demo_card.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 class_name DemoCard

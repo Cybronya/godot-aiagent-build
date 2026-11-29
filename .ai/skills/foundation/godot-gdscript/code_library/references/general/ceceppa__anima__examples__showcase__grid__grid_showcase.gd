@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/examples/showcase/grid/grid_showcase.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/examples/showcase/grid/grid_showcase.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## Scripted, self-contained scene for social-media capture — plays the full

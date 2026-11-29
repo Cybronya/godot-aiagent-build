@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/characters_utility/procedurally_animated_stepper/procedurally_animated_stepper.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/characters_utility/procedurally_animated_stepper/procedurally_animated_stepper.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name ProcedurallyAnimatedStepper extends Sprite2D

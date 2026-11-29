@@ -1,4 +1,4 @@
-# Source:  https://github.com/bitbrain/pandora/blob/godot-4.x/addons/pandora/model/entity.gd
+# Source:  https://github.com/bitbrain/pandora/blob/fa48e30e6609ecd6dbd9edf25e0a26f64deb26a0/addons/pandora/model/entity.gd
 # Repo:    bitbrain/pandora (star 1129) | License: MIT | Collected: 2026-10-29
 # Commit:  fa48e30e6609
 ## An entity acts a container for properties and is used to represent

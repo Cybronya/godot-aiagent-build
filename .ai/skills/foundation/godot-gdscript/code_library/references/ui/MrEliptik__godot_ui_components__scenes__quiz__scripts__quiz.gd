@@ -1,4 +1,4 @@
-# Source:  https://github.com/MrEliptik/godot_ui_components/blob/main/scenes/quiz/scripts/quiz.gd
+# Source:  https://github.com/MrEliptik/godot_ui_components/blob/22d235569061/scenes/quiz/scripts/quiz.gd
 # Repo:    MrEliptik/godot_ui_components (star 777) | License: MIT | Collected: 2026-10-31
 # Commit:  22d235569061
 extends Control

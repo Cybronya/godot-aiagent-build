@@ -1,4 +1,4 @@
-# Source:  https://github.com/pablogila/TileMapDual/blob/main/assets/shader/shader.gdshader
+# Source:  https://github.com/pablogila/TileMapDual/blob/b4dc7750035432fc7ec76076589bed34721cb147/assets/shader/shader.gdshader
 # Repo:    pablogila/TileMapDual (star 1292) | License: MIT | Collected: 2026-10-29
 # Commit:  b4dc77500354
 // Based on jess::codes https://www.youtube.com/watch?v=eYlBociPwdw and https://www.youtube.com/watch?v=QB2o5Dys6Tc

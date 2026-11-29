@@ -1,4 +1,4 @@
-# Source:  https://github.com/peter-kish/gloot/blob/master/addons/gloot/core/stack_manager.gd
+# Source:  https://github.com/peter-kish/gloot/blob/6b09b87ac07a/addons/gloot/core/stack_manager.gd
 # Repo:    peter-kish/gloot (star 989) | License: MIT | Collected: 2026-10-29
 # Commit:  6b09b87ac07a
 const _ItemCount = preload("res://addons/gloot/core/item_count.gd")

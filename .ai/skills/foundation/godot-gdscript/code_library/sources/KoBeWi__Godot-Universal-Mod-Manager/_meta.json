@@ -1,0 +1,22 @@
+{
+  "full_name": "KoBeWi/Godot-Universal-Mod-Manager",
+  "default_branch": "master",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 190,
+  "branch": "master",
+  "commit_sha": "80a2590d11f5",
+  "commit_sha_full": "80a2590d11f56d9b5d91f7a9f827b360fdeb640c",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 32,
+  "slug": "KoBeWi__Godot-Universal-Mod-Manager",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

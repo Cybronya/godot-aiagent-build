@@ -1,4 +1,4 @@
-# Source:  https://github.com/peter-kish/gloot/blob/master/addons/gloot/core/verify.gd
+# Source:  https://github.com/peter-kish/gloot/blob/6b09b87ac07a/addons/gloot/core/verify.gd
 # Repo:    peter-kish/gloot (star 989) | License: MIT | Collected: 2026-10-29
 # Commit:  6b09b87ac07a
 const type_names: Array = [

@@ -1,4 +1,4 @@
-# Source:  https://github.com/Deep-Fold/PixelPlanets/blob/main/Planets/IceWorld/IceWorld.gd
+# Source:  https://github.com/Deep-Fold/PixelPlanets/blob/8ec6ee305527946ae415f4e7875587c974add273/Planets/IceWorld/IceWorld.gd
 # Repo:    Deep-Fold/PixelPlanets (star 1403) | License: MIT | Collected: 2026-10-28
 # Commit:  8ec6ee305527
 extends "res://Planets/Planet.gd"

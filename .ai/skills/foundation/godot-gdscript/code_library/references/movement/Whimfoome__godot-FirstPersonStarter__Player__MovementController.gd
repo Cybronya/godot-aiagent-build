@@ -1,4 +1,4 @@
-# Source:  https://github.com/Whimfoome/godot-FirstPersonStarter/blob/main/Player/MovementController.gd
+# Source:  https://github.com/Whimfoome/godot-FirstPersonStarter/blob/893db99a10ee/Player/MovementController.gd
 # Repo:    Whimfoome/godot-FirstPersonStarter (star 1034) | License: MIT | Collected: 2026-10-29
 # Commit:  893db99a10ee
 extends CharacterBody3D

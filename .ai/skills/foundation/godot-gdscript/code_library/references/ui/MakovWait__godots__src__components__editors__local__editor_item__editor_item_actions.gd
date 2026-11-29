@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/editors/local/editor_item/editor_item_actions.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/editors/local/editor_item/editor_item_actions.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name EditorItemActions

@@ -1,4 +1,4 @@
-# Source:  https://github.com/V-Sekai/unidot_importer/blob/main/vrm_integration.gd
+# Source:  https://github.com/V-Sekai/unidot_importer/blob/9719eaa2c5ac10c6444800913a06f28934f4dc34/vrm_integration.gd
 # Repo:    V-Sekai/unidot_importer (star 979) | License: MIT | Collected: 2026-10-29
 # Commit:  9719eaa2c5ac
 extends RefCounted

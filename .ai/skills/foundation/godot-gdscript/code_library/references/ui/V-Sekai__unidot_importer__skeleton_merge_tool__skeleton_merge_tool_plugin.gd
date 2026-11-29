@@ -1,4 +1,4 @@
-# Source:  https://github.com/V-Sekai/unidot_importer/blob/main/skeleton_merge_tool/skeleton_merge_tool_plugin.gd
+# Source:  https://github.com/V-Sekai/unidot_importer/blob/9719eaa2c5ac10c6444800913a06f28934f4dc34/skeleton_merge_tool/skeleton_merge_tool_plugin.gd
 # Repo:    V-Sekai/unidot_importer (star 979) | License: MIT | Collected: 2026-10-29
 # Commit:  9719eaa2c5ac
 @tool

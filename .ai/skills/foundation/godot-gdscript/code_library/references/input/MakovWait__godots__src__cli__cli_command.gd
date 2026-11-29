@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/cli/cli_command.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/cli/cli_command.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name CliCommand

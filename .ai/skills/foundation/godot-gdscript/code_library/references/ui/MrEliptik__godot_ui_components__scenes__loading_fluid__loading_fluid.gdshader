@@ -1,4 +1,4 @@
-# Source:  https://github.com/MrEliptik/godot_ui_components/blob/main/scenes/loading_fluid/loading_fluid.gdshader
+# Source:  https://github.com/MrEliptik/godot_ui_components/blob/22d235569061/scenes/loading_fluid/loading_fluid.gdshader
 # Repo:    MrEliptik/godot_ui_components (star 777) | License: MIT | Collected: 2026-10-31
 # Commit:  22d235569061
 shader_type canvas_item;

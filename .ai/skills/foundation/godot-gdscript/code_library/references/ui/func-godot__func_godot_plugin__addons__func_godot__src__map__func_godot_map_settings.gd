@@ -1,4 +1,4 @@
-# Source:  https://github.com/func-godot/func_godot_plugin/blob/main/addons/func_godot/src/map/func_godot_map_settings.gd
+# Source:  https://github.com/func-godot/func_godot_plugin/blob/267ed438154c/addons/func_godot/src/map/func_godot_map_settings.gd
 # Repo:    func-godot/func_godot_plugin (star 883) | License: MIT | Collected: 2026-10-29
 # Commit:  267ed438154c
 @tool

@@ -1,4 +1,4 @@
-# Source:  https://github.com/HungryProton/scatter/blob/main/addons/proton_scatter/src/particles/example_random_motion.gdshader
+# Source:  https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/particles/example_random_motion.gdshader
 # Repo:    HungryProton/scatter (star 3017) | License: MIT | Collected: 2026-10-28
 # Commit:  7198cc00078e
 shader_type particles;

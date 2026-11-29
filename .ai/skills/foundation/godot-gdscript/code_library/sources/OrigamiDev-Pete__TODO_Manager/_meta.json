@@ -1,0 +1,22 @@
+{
+  "full_name": "OrigamiDev-Pete/TODO_Manager",
+  "default_branch": "main",
+  "license": "MIT",
+  "license_source": "github_api_spdx",
+  "stars": 514,
+  "branch": "main",
+  "commit_sha": "8c8db80c4fd9",
+  "commit_sha_full": "8c8db80c4fd9297c1d6d9a441c776f89828f45c4",
+  "fetched_at": "2026-11-29",
+  "gd_file_count": 10,
+  "slug": "OrigamiDev-Pete__TODO_Manager",
+  "license_files": [],
+  "license_text_present": false,
+  "license_id": "MIT",
+  "license_status": "license_text_missing",
+  "license_basis": "spdx_allowlist_existing_policy",
+  "license_risk": "local_license_text_missing",
+  "copy_allowed": true,
+  "provenance_status": "complete",
+  "provenance_reason": "full commit SHA is recorded"
+}

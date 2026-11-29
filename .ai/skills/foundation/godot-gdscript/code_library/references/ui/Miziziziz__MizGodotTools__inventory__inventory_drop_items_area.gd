@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/inventory/inventory_drop_items_area.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/inventory/inventory_drop_items_area.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name InventoryDropItemsArea extends InventoryContainer

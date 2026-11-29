@@ -1,4 +1,4 @@
-# Source:  https://github.com/ramokz/phantom-camera/blob/main/addons/phantom_camera/scripts/panel/updater/update_button.gd
+# Source:  https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/panel/updater/update_button.gd
 # Repo:    ramokz/phantom-camera (star 3640) | License: MIT | Collected: 2026-10-26
 # Commit:  9874dfe68827
 #######################################################################

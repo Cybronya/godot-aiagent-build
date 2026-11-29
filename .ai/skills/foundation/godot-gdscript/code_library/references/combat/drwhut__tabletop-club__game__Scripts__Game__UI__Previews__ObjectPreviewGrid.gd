@@ -1,4 +1,4 @@
-# Source:  https://github.com/drwhut/tabletop-club/blob/master/game/Scripts/Game/UI/Previews/ObjectPreviewGrid.gd
+# Source:  https://github.com/drwhut/tabletop-club/blob/a4fb379b0f4af1f066bf378bd652d8be90d64e32/game/Scripts/Game/UI/Previews/ObjectPreviewGrid.gd
 # Repo:    drwhut/tabletop-club (star 1467) | License: MIT | Collected: 2026-10-28
 # Commit:  a4fb379b0f4a
 # tabletop-club

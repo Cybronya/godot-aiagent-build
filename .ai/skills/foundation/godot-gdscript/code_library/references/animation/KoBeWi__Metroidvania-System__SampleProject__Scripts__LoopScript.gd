@@ -1,4 +1,4 @@
-# Source:  https://github.com/KoBeWi/Metroidvania-System/blob/master/SampleProject/Scripts/LoopScript.gd
+# Source:  https://github.com/KoBeWi/Metroidvania-System/blob/0065ae8974291d1c4dfe72f55cfca0f37e3d6ef3/SampleProject/Scripts/LoopScript.gd
 # Repo:    KoBeWi/Metroidvania-System (star 1596) | License: MIT | Collected: 2026-10-26
 # Commit:  0065ae897429
 # Overrides room transitions to create confusing maps. Takes effect when player is inside the area. It has to be placed in the middle of room transition.

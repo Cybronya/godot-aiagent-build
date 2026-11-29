@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/example_scenes/settings_and_ui_sounds_example/settings_example.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/example_scenes/settings_and_ui_sounds_example/settings_example.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends Control

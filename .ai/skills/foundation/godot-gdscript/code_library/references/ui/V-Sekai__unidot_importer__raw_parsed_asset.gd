@@ -1,4 +1,4 @@
-# Source:  https://github.com/V-Sekai/unidot_importer/blob/main/raw_parsed_asset.gd
+# Source:  https://github.com/V-Sekai/unidot_importer/blob/9719eaa2c5ac10c6444800913a06f28934f4dc34/raw_parsed_asset.gd
 # Repo:    V-Sekai/unidot_importer (star 979) | License: MIT | Collected: 2026-10-29
 # Commit:  9719eaa2c5ac
 # This file is part of Unidot Importer. See LICENSE.txt for full MIT license.

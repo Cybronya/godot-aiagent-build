@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/examples/playground/animation_catalog_sprite.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/examples/playground/animation_catalog_sprite.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## A Sprite2D with a synthetic `size` property, so a preset whose dynamic

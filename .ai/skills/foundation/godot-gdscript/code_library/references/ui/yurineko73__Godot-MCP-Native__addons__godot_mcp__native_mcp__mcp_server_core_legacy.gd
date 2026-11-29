@@ -1,4 +1,4 @@
-# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/main/addons/godot_mcp/native_mcp/mcp_server_core_legacy.gd
+# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/eef4807190e7/addons/godot_mcp/native_mcp/mcp_server_core_legacy.gd
 # Repo:    yurineko73/Godot-MCP-Native (star 862) | License: MIT | Collected: 2026-10-29
 # Commit:  eef4807190e7
 # mcp_server_core.gd - MCP服务器核心实现

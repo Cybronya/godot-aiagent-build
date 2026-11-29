@@ -1,4 +1,4 @@
-# Source:  https://github.com/blackears/cyclopsLevelBuilder/blob/master/godot/shaders/animated_standard_shader.gdshader
+# Source:  https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/godot/shaders/animated_standard_shader.gdshader
 # Repo:    blackears/cyclopsLevelBuilder (star 1639) | License: MIT | Collected: 2026-10-29
 # Commit:  ea41feaab5dd
 // NOTE: Shader automatically converted from Godot Engine 4.2.1.stable's StandardMaterial3D.

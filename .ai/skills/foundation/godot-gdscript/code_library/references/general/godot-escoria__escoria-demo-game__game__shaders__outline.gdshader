@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/game/shaders/outline.gdshader
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/game/shaders/outline.gdshader
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 // Source : https://godotshaders.com/shader/2d-outline-inline/

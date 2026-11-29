@@ -1,4 +1,4 @@
-# Source:  https://github.com/mhgolkar/Arrow/blob/main/scripts/editor/panels/new_document_prompt.gd
+# Source:  https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/new_document_prompt.gd
 # Repo:    mhgolkar/Arrow (star 1363) | License: MIT | Collected: 2026-10-29
 # Commit:  5c0291c72e0f
 # Arrow

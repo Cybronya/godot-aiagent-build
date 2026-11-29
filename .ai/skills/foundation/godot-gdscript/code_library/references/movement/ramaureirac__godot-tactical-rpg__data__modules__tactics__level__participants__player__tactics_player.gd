@@ -1,4 +1,4 @@
-# Source:  https://github.com/ramaureirac/godot-tactical-rpg/blob/development/data/modules/tactics/level/participants/player/tactics_player.gd
+# Source:  https://github.com/ramaureirac/godot-tactical-rpg/blob/cfe785e5b6f8/data/modules/tactics/level/participants/player/tactics_player.gd
 # Repo:    ramaureirac/godot-tactical-rpg (star 978) | License: MIT | Collected: 2026-10-29
 # Commit:  cfe785e5b6f8
 class_name TacticsPlayer

@@ -1,6 +1,6 @@
 {
   "registry_version": 2,
-  "generated_at": "2026-10-31T13:29:04Z",
+  "generated_at": "2026-11-29T17:27:23Z",
   "features": [
     {
       "id": "anima_behaviour",
@@ -15,7 +15,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/anima_behaviour/test_anima_behaviour.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/anima_behaviour/test_anima_behaviour.gd"
       },
       "relations": {
         "works_with": [],
@@ -50,7 +50,7 @@
         "attack_hit"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/attack_emitter/test_attack_emitter.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/attack_emitter/test_attack_emitter.gd"
       },
       "relations": {
         "works_with": [
@@ -84,7 +84,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/attribute_editor/test_attribute_editor.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/attribute_editor/test_attribute_editor.gd"
       },
       "relations": {
         "works_with": [],
@@ -107,7 +107,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/audio_player_pool/test_audio_player_pool.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/audio_player_pool/test_audio_player_pool.gd"
       },
       "relations": {
         "works_with": [
@@ -133,7 +133,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/blackboard/test_blackboard.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/blackboard/test_blackboard.gd"
       },
       "relations": {
         "works_with": [],
@@ -159,7 +159,7 @@
       ],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/chase_movement/test_chase_movement.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/chase_movement/test_chase_movement.gd"
       },
       "relations": {
         "works_with": [],
@@ -188,7 +188,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/clean_copy/test_clean_copy.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/clean_copy/test_clean_copy.gd"
       },
       "relations": {
         "works_with": [],
@@ -218,7 +218,7 @@
         "collected"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/collect_pickup/test_collect_pickup.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/collect_pickup/test_collect_pickup.gd"
       },
       "relations": {
         "works_with": [
@@ -257,7 +257,7 @@
         "fulfilled"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/condition_gate/test_condition_gate.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/condition_gate/test_condition_gate.gd"
       },
       "relations": {
         "works_with": [
@@ -292,7 +292,7 @@
       ],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/contact_damage/test_contact_damage.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/contact_damage/test_contact_damage.gd"
       },
       "relations": {
         "works_with": [
@@ -335,7 +335,7 @@
         "cooldown_finished"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/cooldown/test_cooldown.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/cooldown/test_cooldown.gd"
       },
       "relations": {
         "works_with": [
@@ -357,6 +357,28 @@
       }
     },
     {
+      "id": "editor_tooling_ply_vertices",
+      "version": "1",
+      "category": "component",
+      "provides": [
+        "learned_editor_tooling",
+        "ply_vertices"
+      ],
+      "requires": [],
+      "interfaces": [],
+      "signals": [],
+      "validation": {
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/editor_tooling_ply_vertices/test_editor_tooling_ply_vertices.gd"
+      },
+      "relations": {
+        "works_with": [],
+        "commonly_used_with": [],
+        "conflicts": [],
+        "entity_roles": [],
+        "requires": []
+      }
+    },
+    {
       "id": "flying_letter",
       "version": "1",
       "category": "animation",
@@ -369,7 +391,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/flying_letter/test_flying_letter.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/flying_letter/test_flying_letter.gd"
       },
       "relations": {
         "works_with": [],
@@ -396,7 +418,7 @@
       ],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/heal_pickup/test_heal_pickup.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/heal_pickup/test_heal_pickup.gd"
       },
       "relations": {
         "works_with": [],
@@ -439,7 +461,7 @@
         "died"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/health/test_health.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/health/test_health.gd"
       },
       "relations": {
         "works_with": [],
@@ -478,7 +500,7 @@
       ],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/health_bar/test_health_bar.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/health_bar/test_health_bar.gd"
       },
       "relations": {
         "works_with": [],
@@ -519,7 +541,7 @@
         "flashing"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/hit_flash/test_hit_flash.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/hit_flash/test_hit_flash.gd"
       },
       "relations": {
         "works_with": [
@@ -565,7 +587,7 @@
         "protected"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/i_frames/test_i_frames.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/i_frames/test_i_frames.gd"
       },
       "relations": {
         "works_with": [
@@ -607,7 +629,7 @@
         "knockback_changed"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/knockback/test_knockback.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/knockback/test_knockback.gd"
       },
       "relations": {
         "works_with": [
@@ -641,7 +663,7 @@
       ],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/moving_platform/test_moving_platform.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/moving_platform/test_moving_platform.gd"
       },
       "relations": {
         "works_with": [],
@@ -677,7 +699,7 @@
         "state_changed"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/openable_door/test_openable_door.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/openable_door/test_openable_door.gd"
       },
       "relations": {
         "works_with": [
@@ -715,7 +737,7 @@
         "waypoint_reached"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/patrol_movement/test_patrol_movement.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/patrol_movement/test_patrol_movement.gd"
       },
       "relations": {
         "works_with": [
@@ -749,7 +771,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/pedestal_interaction/test_pedestal_interaction.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/pedestal_interaction/test_pedestal_interaction.gd"
       },
       "relations": {
         "works_with": [],
@@ -772,7 +794,7 @@
       "interfaces": [],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/pickable_audio/test_pickable_audio.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/pickable_audio/test_pickable_audio.gd"
       },
       "relations": {
         "works_with": [
@@ -803,7 +825,7 @@
       ],
       "signals": [],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/player_movement/test_player_movement.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/player_movement/test_player_movement.gd"
       },
       "relations": {
         "works_with": [],
@@ -846,7 +868,7 @@
         "finished"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/projectile/test_projectile.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/projectile/test_projectile.gd"
       },
       "relations": {
         "works_with": [
@@ -893,7 +915,7 @@
         "game_loaded"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/save_game/test_save_game.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/save_game/test_save_game.gd"
       },
       "relations": {
         "works_with": [
@@ -908,6 +930,28 @@
         "entity_roles": [
           "logic"
         ],
+        "requires": []
+      }
+    },
+    {
+      "id": "save_load_versionprovider",
+      "version": "1",
+      "category": "component",
+      "provides": [
+        "learned_save_load",
+        "versionprovider"
+      ],
+      "requires": [],
+      "interfaces": [],
+      "signals": [],
+      "validation": {
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/save_load_versionprovider/test_save_load_versionprovider.gd"
+      },
+      "relations": {
+        "works_with": [],
+        "commonly_used_with": [],
+        "conflicts": [],
+        "entity_roles": [],
         "requires": []
       }
     },
@@ -932,7 +976,7 @@
         "shaking"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/screen_shake/test_screen_shake.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/screen_shake/test_screen_shake.gd"
       },
       "relations": {
         "works_with": [
@@ -969,7 +1013,7 @@
         "played"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/sfx_pool/test_sfx_pool.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/sfx_pool/test_sfx_pool.gd"
       },
       "relations": {
         "works_with": [
@@ -1009,7 +1053,7 @@
         "state_changed"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/state_machine/test_state_machine.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/state_machine/test_state_machine.gd"
       },
       "relations": {
         "works_with": [],
@@ -1052,7 +1096,7 @@
         "stunned"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/stun/test_stun.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/stun/test_stun.gd"
       },
       "relations": {
         "works_with": [
@@ -1093,7 +1137,7 @@
         "activated"
       ],
       "validation": {
-        "test_path": "F:/Godot_v4.7-stable/game/Features/trigger_switch/test_trigger_switch.gd"
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/trigger_switch/test_trigger_switch.gd"
       },
       "relations": {
         "works_with": [

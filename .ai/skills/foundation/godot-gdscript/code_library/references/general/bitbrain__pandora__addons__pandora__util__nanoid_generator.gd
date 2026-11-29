@@ -1,4 +1,4 @@
-# Source:  https://github.com/bitbrain/pandora/blob/godot-4.x/addons/pandora/util/nanoid_generator.gd
+# Source:  https://github.com/bitbrain/pandora/blob/fa48e30e6609ecd6dbd9edf25e0a26f64deb26a0/addons/pandora/util/nanoid_generator.gd
 # Repo:    bitbrain/pandora (star 1129) | License: MIT | Collected: 2026-10-29
 # Commit:  fa48e30e6609
 # inspired by github.com/eth0net/nanoid-godot (MIT) v0.2.0

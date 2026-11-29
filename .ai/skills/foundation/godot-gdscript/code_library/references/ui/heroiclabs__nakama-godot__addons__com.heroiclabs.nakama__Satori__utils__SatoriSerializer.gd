@@ -1,4 +1,4 @@
-# Source:  https://github.com/heroiclabs/nakama-godot/blob/master/addons/com.heroiclabs.nakama/Satori/utils/SatoriSerializer.gd
+# Source:  https://github.com/heroiclabs/nakama-godot/blob/6dc7b3951d98/addons/com.heroiclabs.nakama/Satori/utils/SatoriSerializer.gd
 # Repo:    heroiclabs/nakama-godot (star 783) | License: Apache-2.0 | Collected: 2026-10-31
 # Commit:  6dc7b3951d98
 extends RefCounted

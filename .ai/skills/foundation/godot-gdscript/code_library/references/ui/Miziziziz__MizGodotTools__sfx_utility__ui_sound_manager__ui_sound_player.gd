@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/sfx_utility/ui_sound_manager/ui_sound_player.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/sfx_utility/ui_sound_manager/ui_sound_player.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends Node

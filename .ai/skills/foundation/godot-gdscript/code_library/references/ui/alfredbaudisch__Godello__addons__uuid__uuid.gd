@@ -1,4 +1,4 @@
-# Source:  https://github.com/alfredbaudisch/Godello/blob/master/addons/uuid/uuid.gd
+# Source:  https://github.com/alfredbaudisch/Godello/blob/4458a143644f/addons/uuid/uuid.gd
 # Repo:    alfredbaudisch/Godello (star 890) | License: MIT | Collected: 2026-10-29
 # Commit:  4458a143644f
 class_name UUID extends Node

@@ -1,4 +1,4 @@
-# Source:  https://github.com/Deep-Fold/PixelPlanets/blob/main/addons/gdgifexporter/lookup_similar.gdshader
+# Source:  https://github.com/Deep-Fold/PixelPlanets/blob/8ec6ee305527946ae415f4e7875587c974add273/addons/gdgifexporter/lookup_similar.gdshader
 # Repo:    Deep-Fold/PixelPlanets (star 1403) | License: MIT | Collected: 2026-10-28
 # Commit:  8ec6ee305527
 shader_type canvas_item;

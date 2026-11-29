@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/effects/drop_shadows/global_shadow_manager.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/effects/drop_shadows/global_shadow_manager.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name GlobalShadowManager extends Node2D

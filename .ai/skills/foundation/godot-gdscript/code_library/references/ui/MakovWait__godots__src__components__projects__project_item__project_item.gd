@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/projects/project_item/project_item.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/projects/project_item/project_item.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name ProjectListItemControl

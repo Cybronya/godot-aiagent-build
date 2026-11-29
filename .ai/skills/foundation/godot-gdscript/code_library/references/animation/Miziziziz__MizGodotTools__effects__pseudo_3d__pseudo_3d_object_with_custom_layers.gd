@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/effects/pseudo_3d/pseudo_3d_object_with_custom_layers.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/effects/pseudo_3d/pseudo_3d_object_with_custom_layers.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name Pseudo3DObjectWithCustomLayers extends Pseudo3DObject

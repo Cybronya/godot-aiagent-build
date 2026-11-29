@@ -1,6 +1,6 @@
-# Code Library Distillation Digest — 2026-11-29
+# Code Library Distillation Digest — 2026-11-30
 
-由 `tools/godot_distill.py` 生成，供 Agent 做检索前置过滤。本次扫描 **7735** 个去重片段。
+由 `tools/godot_distill.py` 生成，供 Agent 做检索前置过滤。本次扫描 **7849** 个去重片段。
 
 ## 怎么用
 
@@ -20,23 +20,23 @@
 
 | 能力域 | 片段数 | 其中高分(≥45) |
 |---|---|---|
-| ui | 933 | 147 |
+| ui | 946 | 148 |
 | state_machine | 380 | 52 |
-| movement | 340 | 67 |
-| procedural | 330 | 32 |
-| input | 298 | 80 |
-| inventory_items | 295 | 34 |
+| procedural | 357 | 35 |
+| movement | 341 | 67 |
+| input | 299 | 80 |
+| inventory_items | 297 | 34 |
+| save_load | 247 | 33 |
 | debug | 245 | 30 |
-| save_load | 242 | 33 |
+| data_resource | 242 | 49 |
 | network | 236 | 29 |
-| data_resource | 231 | 49 |
 | animation | 221 | 59 |
-| camera | 138 | 55 |
-| audio | 133 | 24 |
+| camera | 142 | 55 |
+| audio | 134 | 24 |
 | ai_pathfinding | 126 | 25 |
 | combat_health | 124 | 12 |
-| editor_tooling | 87 | 5 |
-| modding | 49 | 4 |
+| editor_tooling | 91 | 6 |
+| modding | 76 | 4 |
 
 ## ai_pathfinding — Top 8
 
@@ -134,15 +134,15 @@
 | 分数 | 片段 | 行 | parse | 说明 | 来源 |
 |---|---|---|---|---|---|
 | 65.0 | `HungryProton__scatter__addons__proton_scatter__src__stack__inspector_plugin__ui__modifier__components__base_parameter.gd` | 63 | OK | parse OK; 体量适中; 8 个函数; signal  | [HungryProton/scatter](https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/base_parameter.gd) |
+| 63.3 | `jarneson__godot-ply__addons__ply__gui__inspector__spin_slider.gd` | 176 | OK | parse OK; 体量适中; 10 个函数; signal  | [jarneson/godot-ply](https://github.com/jarneson/godot-ply/blob/4457a19e0316aeabcf81badfb7e0b906410a97b9/addons/ply/gui/inspector/spin_slider.gd) |
 | 56.0 | `don-tnowe__godot-resources-as-sheets-plugin__addons__resources_spreadsheet_view__plugin.gd` | 47 | OK | parse OK; 体量适中; 6 个函数 | [don-tnowe/godot-resources-as-sheets-plugin](https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/addons/resources_spreadsheet_view/plugin.gd) |
 | 55.8 | `don-tnowe__godot-resources-as-sheets-plugin__addons__resources_spreadsheet_view__editor_view.gd` | 541 | OK | parse OK; 34 个函数; signal ; 耦合 硬编码 res:// 路径x1 | [don-tnowe/godot-resources-as-sheets-plugin](https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/addons/resources_spreadsheet_view/editor_view.gd) |
 | 53.9 | `ramokz__phantom-camera__addons__phantom_camera__inspector__phantom_camera_inspector_plugin.gd` | 50 | OK | parse OK; 体量适中; 3 个函数; 耦合 硬编码 res:// 路径x1 | [ramokz/phantom-camera](https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/inspector/phantom_camera_inspector_plugin.gd) |
 | 52.7 | `mhgolkar__Arrow__nodes__entry__inspector.gd` | 88 | OK | parse OK; 体量适中; 3 个函数; 耦合 $NodePath 引用x3 | [mhgolkar/Arrow](https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/nodes/entry/inspector.gd) |
 | 42.1 | `ramokz__phantom-camera__addons__phantom_camera__scripts__panel__editor.gd` | 27 | OK | parse OK | [ramokz/phantom-camera](https://github.com/ramokz/phantom-camera/blob/9874dfe6882724362ee10b15788f7811beb6371a/addons/phantom_camera/scripts/panel/editor.gd) |
 | 39.3 | `mhgolkar__Arrow__scripts__editor__panels__inspector.gd` | 138 | FAIL | parse FAIL(依赖原工程); 体量适中; 11 个函数; signal  | [mhgolkar/Arrow](https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/inspector.gd) |
-| 39.3 | `mhgolkar__Arrow__scripts__editor__panels__inspector_project.gd` | 180 | FAIL | parse FAIL(依赖原工程); 体量适中; 22 个函数; signal  | [mhgolkar/Arrow](https://github.com/mhgolkar/Arrow/blob/5c0291c72e0fe1c1ac3024cb68826caa213532ee/scripts/editor/panels/inspector_project.gd) |
 
-> 本域有 3 条低于阈值的条目，仅作补充参考。
+> 本域有 2 条低于阈值的条目，仅作补充参考。
 
 ## input — Top 8
 
@@ -178,10 +178,10 @@
 | 58.5 | `hi-godot__godot-ai__plugin__addons__godot_ai__utils__update_activation_runner.gd` | 395 | OK | parse OK; 体量适中; 18 个函数; 有文档注释; 耦合 硬编码 res:// 路径x5 | [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai/blob/a799acfa49cd9510738b7976355aae85cf7577b9/plugin/addons/godot_ai/utils/update_activation_runner.gd) |
 | 56.2 | `GodotModding__godot-mod-loader__addons__mod_loader__restart_notification.gd` | 38 | OK | parse OK; 4 个函数; @export | [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/restart_notification.gd) |
 | 45.7 | `barcoderdev__unitypackage_godot__unitypackage_godot__lib__unitypackage__lib__quaterion_builder.gd` | 49 | OK | parse OK; 体量适中; 含 class_name(需改名) | [barcoderdev/unitypackage_godot](https://github.com/barcoderdev/unitypackage_godot/blob/63ca781aff8ff3ab94c32f7f114fea6249e07f2b/unitypackage_godot/lib/unitypackage/lib/quaterion_builder.gd) |
+| 44.5 | `KoBeWi__Godot-Universal-Mod-Manager__Nodes__PathEdit.gd` | 47 | unchecked | 未校验; 体量适中; 5 个函数; signal @export; 耦合 $NodePath 引用x3 | [KoBeWi/Godot-Universal-Mod-Manager](https://github.com/KoBeWi/Godot-Universal-Mod-Manager/blob/80a2590d11f56d9b5d91f7a9f827b360fdeb640c/Nodes/PathEdit.gd) |
 | 42.8 | `GodotModding__godot-mod-loader__addons__JSON_Schema_Validator__json_schema_validator.gd` | 520 | OK | parse OK; 11 个函数; 耦合 $NodePath 引用x1; 含 class_name(需改名) | [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/JSON_Schema_Validator/json_schema_validator.gd) |
 | 42.3 | `GodotModding__godot-mod-loader__addons__mod_loader__mod_loader.gd` | 260 | FAIL | parse FAIL(依赖原工程); 体量适中; 4 个函数; 有文档注释; signal ; 耦合 硬编码 res:// 路径x2 | [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/mod_loader.gd) |
-| 40.7 | `GodotModding__godot-mod-loader__addons__mod_loader__internal__cli.gd` | 89 | OK | parse OK; 体量适中; 含 class_name(需改名) | [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/internal/cli.gd) |
-| 40.7 | `GodotModding__godot-mod-loader__addons__mod_loader__resources__mod_user_profile.gd` | 26 | OK | parse OK; 有文档注释; 含 class_name(需改名) | [GodotModding/godot-mod-loader](https://github.com/GodotModding/godot-mod-loader/blob/2fbf7b0671aec9e1999617055e40c275214d3ae9/addons/mod_loader/resources/mod_user_profile.gd) |
+| 41.9 | `KoBeWi__Godot-Universal-Mod-Manager__addons__AutoExportVersion__VersionProvider.gd` | 144 | unchecked | 未校验; 体量适中; 9 个函数; 有文档注释; 耦合 硬编码 res:// 路径x1 | [KoBeWi/Godot-Universal-Mod-Manager](https://github.com/KoBeWi/Godot-Universal-Mod-Manager/blob/80a2590d11f56d9b5d91f7a9f827b360fdeb640c/addons/AutoExportVersion/VersionProvider.gd) |
 
 > 本域有 4 条低于阈值的条目，仅作补充参考。
 

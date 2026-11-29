@@ -1,4 +1,4 @@
-# Source:  https://github.com/anthonyec/godot_little_camera_preview/blob/main/addons/anthonyec.camera_preview/preview.gd
+# Source:  https://github.com/anthonyec/godot_little_camera_preview/blob/883df11051c7/addons/anthonyec.camera_preview/preview.gd
 # Repo:    anthonyec/godot_little_camera_preview (star 774) | License: MIT | Collected: 2026-10-31
 # Commit:  883df11051c7
 @tool

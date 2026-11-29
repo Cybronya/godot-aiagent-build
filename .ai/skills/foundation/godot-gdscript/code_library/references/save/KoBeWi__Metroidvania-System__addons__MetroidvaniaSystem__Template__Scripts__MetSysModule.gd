@@ -1,4 +1,4 @@
-# Source:  https://github.com/KoBeWi/Metroidvania-System/blob/master/addons/MetroidvaniaSystem/Template/Scripts/MetSysModule.gd
+# Source:  https://github.com/KoBeWi/Metroidvania-System/blob/0065ae8974291d1c4dfe72f55cfca0f37e3d6ef3/addons/MetroidvaniaSystem/Template/Scripts/MetSysModule.gd
 # Repo:    KoBeWi/Metroidvania-System (star 1596) | License: MIT | Collected: 2026-10-26
 # Commit:  0065ae897429
 ## Module for extending MetSysGame.

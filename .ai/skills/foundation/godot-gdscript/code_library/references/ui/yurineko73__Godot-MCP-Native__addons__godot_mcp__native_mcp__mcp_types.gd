@@ -1,4 +1,4 @@
-# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/main/addons/godot_mcp/native_mcp/mcp_types.gd
+# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/eef4807190e7/addons/godot_mcp/native_mcp/mcp_types.gd
 # Repo:    yurineko73/Godot-MCP-Native (star 862) | License: MIT | Collected: 2026-10-29
 # Commit:  eef4807190e7
 # mcp_types.gd - MCP类型定义和常量

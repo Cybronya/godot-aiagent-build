@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/examples/editor/motion_composer_showcase_node.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/examples/editor/motion_composer_showcase_node.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## A plain node exposing an [AnimaMotion] field so the Motion Composer's

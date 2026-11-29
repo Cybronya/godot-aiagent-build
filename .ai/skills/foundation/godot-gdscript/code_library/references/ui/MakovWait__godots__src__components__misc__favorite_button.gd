@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/misc/favorite_button.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/misc/favorite_button.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 extends TextureButton

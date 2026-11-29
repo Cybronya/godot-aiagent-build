@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/gut/gui/about.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/gut/gui/about.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 @tool

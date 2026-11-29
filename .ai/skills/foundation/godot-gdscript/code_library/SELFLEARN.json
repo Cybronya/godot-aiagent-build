@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "cycles": [
+  {
+   "at": "2026-11-29T16:59:21Z",
+   "finished_at": "2026-11-29T17:06:59Z",
+   "gaps": [
+    "modding",
+    "editor_tooling"
+   ],
+   "repos": [
+    {
+     "full_name": "KoBeWi/Godot-Universal-Mod-Manager",
+     "slug": "KoBeWi__Godot-Universal-Mod-Manager",
+     "stars": 190,
+     "license": "MIT"
+    },
+    {
+     "full_name": "OrigamiDev-Pete/TODO_Manager",
+     "slug": "OrigamiDev-Pete__TODO_Manager",
+     "stars": 514,
+     "license": "MIT"
+    }
+   ],
+   "before": {
+    "catalog": 8450,
+    "unique": 7770,
+    "parse_ok": 1770,
+    "repos": 92
+   },
+   "after": {
+    "catalog": 8492,
+    "unique": 7806,
+    "parse_ok": 13,
+    "repos": 94
+   },
+   "new_snippets": 36,
+   "new_parse_ok": 13,
+   "capability_delta": [
+    {
+     "capability": "ui",
+     "before": 147,
+     "after": 189
+    },
+    {
+     "capability": "inventory_items",
+     "before": 34,
+     "after": 66
+    },
+    {
+     "capability": "state_machine",
+     "before": 52,
+     "after": 82
+    },
+    {
+     "capability": "combat_health",
+     "before": 12,
+     "after": 28
+    },
+    {
+     "capability": "network",
+     "before": 29,
+     "after": 44
+    },
+    {
+     "capability": "input",
+     "before": 80,
+     "after": 93
+    },
+    {
+     "capability": "audio",
+     "before": 24,
+     "after": 36
+    },
+    {
+     "capability": "debug",
+     "before": 30,
+     "after": 41
+    },
+    {
+     "capability": "movement",
+     "before": 67,
+     "after": 78
+    },
+    {
+     "capability": "procedural",
+     "before": 32,
+     "after": 37
+    },
+    {
+     "capability": "save_load",
+     "before": 33,
+     "after": 38
+    },
+    {
+     "capability": "data_resource",
+     "before": 49,
+     "after": 51
+    },
+    {
+     "capability": "editor_tooling",
+     "before": 5,
+     "after": 7
+    },
+    {
+     "capability": "modding",
+     "before": 4,
+     "after": 6
+    },
+    {
+     "capability": "ai_pathfinding",
+     "before": 25,
+     "after": 24
+    },
+    {
+     "capability": "animation",
+     "before": 59,
+     "after": 51
+    },
+    {
+     "capability": "camera",
+     "before": 55,
+     "after": 33
+    }
+   ],
+   "top_new": [
+    {
+     "id": "KoBeWi__Godot-Universal-Mod-Manager__addons__AutoExportVersion__VersionProvider.gd",
+     "score": 58.9,
+     "gap": "modding",
+     "parse_status": "OK",
+     "repo": "KoBeWi/Godot-Universal-Mod-Manager"
+    }
+   ],
+   "upgrades": [
+    {
+     "name": "modding_versionprovider",
+     "passed": true,
+     "score": 58.9,
+     "gap": "modding",
+     "snippet": "KoBeWi__Godot-Universal-Mod-Manager__addons__AutoExportVersion__VersionProvider.gd",
+     "repo": "KoBeWi/Godot-Universal-Mod-Manager",
+     "license": "MIT",
+     "source_url": "https://github.com/KoBeWi/Godot-Universal-Mod-Manager/blob/80a2590d11f56d9b5d91f7a9f827b360fdeb640c/addons/AutoExportVersion/VersionProvider.gd"
+    }
+   ],
+   "rejected": [],
+   "next_gaps": [
+    {
+     "capability": "modding",
+     "total": 75,
+     "strong": 6
+    },
+    {
+     "capability": "editor_tooling",
+     "total": 87,
+     "strong": 7
+    }
+   ]
+  },
+  {
+   "at": "2026-11-29T17:18:02Z",
+   "finished_at": "2026-11-29T17:27:24Z",
+   "gaps": [
+    "modding",
+    "editor_tooling",
+    "ai_pathfinding"
+   ],
+   "repos": [
+    {
+     "full_name": "jarneson/godot-ply",
+     "slug": "jarneson__godot-ply",
+     "stars": 427,
+     "license": "MIT"
+    },
+    {
+     "full_name": "awkwardpolygons/cartographer",
+     "slug": "awkwardpolygons__cartographer",
+     "stars": 390,
+     "license": "Apache-2.0"
+    }
+   ],
+   "before": {
+    "catalog": 8492,
+    "unique": 7806,
+    "parse_ok": 13,
+    "repos": 94
+   },
+   "after": {
+    "catalog": 8570,
+    "unique": 7884,
+    "parse_ok": 15,
+    "repos": 96
+   },
+   "new_snippets": 78,
+   "new_parse_ok": 15,
+   "capability_delta": [
+    {
+     "capability": "procedural",
+     "before": 37,
+     "after": 40
+    },
+    {
+     "capability": "editor_tooling",
+     "before": 7,
+     "after": 8
+    },
+    {
+     "capability": "ui",
+     "before": 189,
+     "after": 190
+    },
+    {
+     "capability": "data_resource",
+     "before": 51,
+     "after": 49
+    },
+    {
+     "capability": "modding",
+     "before": 6,
+     "after": 2
+    }
+   ],
+   "top_new": [
+    {
+     "id": "jarneson__godot-ply__addons__ply__nodes__ply_vertices.gd",
+     "score": 50.3,
+     "gap": "editor_tooling",
+     "parse_status": "OK",
+     "repo": "jarneson/godot-ply"
+    },
+    {
+     "id": "jarneson__godot-ply__addons__ply__nodes__ply_wireframe.gd",
+     "score": 50.3,
+     "gap": "editor_tooling",
+     "parse_status": "OK",
+     "repo": "jarneson/godot-ply"
+    }
+   ],
+   "upgrades": [
+    {
+     "name": "editor_tooling_ply_vertices",
+     "passed": true,
+     "score": 50.3,
+     "gap": "editor_tooling",
+     "snippet": "jarneson__godot-ply__addons__ply__nodes__ply_vertices.gd",
+     "repo": "jarneson/godot-ply",
+     "license": "MIT",
+     "source_url": "https://github.com/jarneson/godot-ply/blob/4457a19e0316aeabcf81badfb7e0b906410a97b9/addons/ply/nodes/ply_vertices.gd"
+    }
+   ],
+   "rejected": [],
+   "next_gaps": [
+    {
+     "capability": "modding",
+     "total": 76,
+     "strong": 2
+    },
+    {
+     "capability": "editor_tooling",
+     "total": 91,
+     "strong": 8
+    },
+    {
+     "capability": "ai_pathfinding",
+     "total": 126,
+     "strong": 24
+    },
+    {
+     "capability": "combat_health",
+     "total": 124,
+     "strong": 28
+    }
+   ]
+  }
+ ],
+ "tried_repos": [
+  "KoBeWi__Godot-Universal-Mod-Manager",
+  "OrigamiDev-Pete__TODO_Manager",
+  "jarneson__godot-ply",
+  "awkwardpolygons__cartographer"
+ ],
+ "updated_at": "2026-11-29T17:18:02Z"
+}

@@ -1,4 +1,4 @@
-# Source:  https://github.com/Arnklit/Waterways/blob/main/addons/waterways/water_helper_methods.gd
+# Source:  https://github.com/Arnklit/Waterways/blob/cd2e2193fe2c7792efb4c35118ade3ad868538b4/addons/waterways/water_helper_methods.gd
 # Repo:    Arnklit/Waterways (star 1342) | License: MIT | Collected: 2026-10-29
 # Commit:  cd2e2193fe2c
 # Copyright © 2021 Kasper Arnklit Frandsen - MIT License

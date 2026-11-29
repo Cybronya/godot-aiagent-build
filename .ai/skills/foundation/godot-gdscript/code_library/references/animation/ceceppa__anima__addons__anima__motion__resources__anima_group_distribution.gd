@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/anima/motion/resources/anima_group_distribution.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/anima/motion/resources/anima_group_distribution.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## Describes how a staggered group spreads its starts across its visible items.

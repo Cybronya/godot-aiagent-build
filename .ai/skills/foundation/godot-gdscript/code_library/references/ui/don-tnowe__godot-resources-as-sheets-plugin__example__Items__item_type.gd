@@ -1,4 +1,4 @@
-# Source:  https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/master/example/Items/item_type.gd
+# Source:  https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/example/Items/item_type.gd
 # Repo:    don-tnowe/godot-resources-as-sheets-plugin (star 1031) | License: MIT | Collected: 2026-10-29
 # Commit:  3363e0d2136c
 extends Resource

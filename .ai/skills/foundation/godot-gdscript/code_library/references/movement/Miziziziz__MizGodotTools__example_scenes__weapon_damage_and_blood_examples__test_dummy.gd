@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/example_scenes/weapon_damage_and_blood_examples/test_dummy.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/example_scenes/weapon_damage_and_blood_examples/test_dummy.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends CharacterBody2D

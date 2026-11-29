@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/game/rooms/no_escoria/player.gd
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/game/rooms/no_escoria/player.gd
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 extends Area2D

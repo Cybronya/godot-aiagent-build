@@ -1,4 +1,4 @@
-# Source:  https://github.com/crystal-bit/godot-game-template/blob/main/addons/ggt-core/utils/resource_multithread_loader.gd
+# Source:  https://github.com/crystal-bit/godot-game-template/blob/e9dc8926d156/addons/ggt-core/utils/resource_multithread_loader.gd
 # Repo:    crystal-bit/godot-game-template (star 993) | License: MIT | Collected: 2026-10-29
 # Commit:  e9dc8926d156
 extends RefCounted

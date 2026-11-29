@@ -1,4 +1,4 @@
-# Source:  https://github.com/Maran23/script-ide/blob/master/addons/script-ide/quickopen/quick_open_popup.gd
+# Source:  https://github.com/Maran23/script-ide/blob/c1dfb1f0b94e/addons/script-ide/quickopen/quick_open_popup.gd
 # Repo:    Maran23/script-ide (star 1059) | License: MIT | Collected: 2026-10-29
 # Commit:  c1dfb1f0b94e
 ## Quick open panel to quickly access all resources that are in the project.

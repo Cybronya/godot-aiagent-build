@@ -1,4 +1,4 @@
-# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/main/addons/godot_mcp/tools/script_tools_native.gd
+# Source:  https://github.com/yurineko73/Godot-MCP-Native/blob/eef4807190e7/addons/godot_mcp/tools/script_tools_native.gd
 # Repo:    yurineko73/Godot-MCP-Native (star 862) | License: MIT | Collected: 2026-10-29
 # Commit:  eef4807190e7
 # script_tools_native.gd - Script Tools原生实现（简化版）

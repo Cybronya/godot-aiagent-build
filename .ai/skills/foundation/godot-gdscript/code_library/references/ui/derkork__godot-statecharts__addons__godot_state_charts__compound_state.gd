@@ -1,4 +1,4 @@
-# Source:  https://github.com/derkork/godot-statecharts/blob/main/addons/godot_state_charts/compound_state.gd
+# Source:  https://github.com/derkork/godot-statecharts/blob/76d226a3efac66a72aea825382b320c94808f409/addons/godot_state_charts/compound_state.gd
 # Repo:    derkork/godot-statecharts (star 1623) | License: MIT | Collected: 2026-10-26
 # Commit:  76d226a3efac
 @tool

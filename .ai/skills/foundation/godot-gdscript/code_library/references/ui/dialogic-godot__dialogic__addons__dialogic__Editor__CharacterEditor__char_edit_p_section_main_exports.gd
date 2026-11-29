@@ -1,4 +1,4 @@
-# Source:  https://github.com/dialogic-godot/dialogic/blob/main/addons/dialogic/Editor/CharacterEditor/char_edit_p_section_main_exports.gd
+# Source:  https://github.com/dialogic-godot/dialogic/blob/701b67bbe60114e010476d1685f7de1261091c29/addons/dialogic/Editor/CharacterEditor/char_edit_p_section_main_exports.gd
 # Repo:    dialogic-godot/dialogic (star 6121) | License: MIT | Collected: 2026-10-26
 # Commit:  701b67bbe601
 @tool

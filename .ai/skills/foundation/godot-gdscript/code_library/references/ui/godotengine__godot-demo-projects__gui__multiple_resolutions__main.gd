@@ -1,4 +1,4 @@
-# Source:  https://github.com/godotengine/godot-demo-projects/blob/master/gui/multiple_resolutions/main.gd
+# Source:  https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/gui/multiple_resolutions/main.gd
 # Repo:    godotengine/godot-demo-projects (star 9711) | License: MIT | Collected: 2026-10-26
 # Commit:  b761b4cd5718
 # The root Control node ("Main") and AspectRatioContainer nodes are the most important

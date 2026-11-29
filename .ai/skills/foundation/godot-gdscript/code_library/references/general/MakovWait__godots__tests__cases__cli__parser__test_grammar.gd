@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/tests/cases/cli/parser/test_grammar.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/tests/cases/cli/parser/test_grammar.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name TestGrammar

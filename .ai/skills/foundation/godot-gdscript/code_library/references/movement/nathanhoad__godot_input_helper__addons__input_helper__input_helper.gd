@@ -1,4 +1,4 @@
-# Source:  https://github.com/nathanhoad/godot_input_helper/blob/main/addons/input_helper/input_helper.gd
+# Source:  https://github.com/nathanhoad/godot_input_helper/blob/ccfad58f7eea997e3d4f0903dcac9212da2b2208/addons/input_helper/input_helper.gd
 # Repo:    nathanhoad/godot_input_helper (star 1113) | License: MIT | Collected: 2026-10-29
 # Commit:  ccfad58f7eea
 extends Node

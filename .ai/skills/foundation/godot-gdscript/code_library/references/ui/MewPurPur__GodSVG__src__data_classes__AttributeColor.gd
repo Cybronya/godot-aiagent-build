@@ -1,4 +1,4 @@
-# Source:  https://github.com/MewPurPur/GodSVG/blob/main/src/data_classes/AttributeColor.gd
+# Source:  https://github.com/MewPurPur/GodSVG/blob/52ad7944fcf981e80aee50b97022617a8b898905/src/data_classes/AttributeColor.gd
 # Repo:    MewPurPur/GodSVG (star 2784) | License: MIT | Collected: 2026-10-28
 # Commit:  52ad7944fcf9
 ## An attribute representing a color string or a url to the ID of a paint element.

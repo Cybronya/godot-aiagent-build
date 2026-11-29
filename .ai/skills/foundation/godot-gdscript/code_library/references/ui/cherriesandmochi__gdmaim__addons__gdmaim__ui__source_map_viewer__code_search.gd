@@ -1,4 +1,4 @@
-# Source:  https://github.com/cherriesandmochi/gdmaim/blob/main/addons/gdmaim/ui/source_map_viewer/code_search.gd
+# Source:  https://github.com/cherriesandmochi/gdmaim/blob/42a4eecf5418fd343178fbe2781e8146ea2a36a3/addons/gdmaim/ui/source_map_viewer/code_search.gd
 # Repo:    cherriesandmochi/gdmaim (star 1327) | License: MIT | Collected: 2026-10-29
 # Commit:  42a4eecf5418
 @tool

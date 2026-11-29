@@ -1,4 +1,4 @@
-# Source:  https://github.com/j-p-higgins/SoundThread/blob/main/scenes/Nodes/waveform_preview.gd
+# Source:  https://github.com/j-p-higgins/SoundThread/blob/a33198a84fa4/scenes/Nodes/waveform_preview.gd
 # Repo:    j-p-higgins/SoundThread (star 3260) | License: MIT | Collected: 2026-10-29
 # Commit:  a33198a84fa4
 extends Control

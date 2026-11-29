@@ -1,4 +1,4 @@
-# Source:  https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/master/addons/resources_spreadsheet_view/typed_cells/cell_editor_enum_array.gd
+# Source:  https://github.com/don-tnowe/godot-resources-as-sheets-plugin/blob/3363e0d2136c/addons/resources_spreadsheet_view/typed_cells/cell_editor_enum_array.gd
 # Repo:    don-tnowe/godot-resources-as-sheets-plugin (star 1031) | License: MIT | Collected: 2026-10-29
 # Commit:  3363e0d2136c
 extends "res://addons/resources_spreadsheet_view/typed_cells/cell_editor_array.gd"

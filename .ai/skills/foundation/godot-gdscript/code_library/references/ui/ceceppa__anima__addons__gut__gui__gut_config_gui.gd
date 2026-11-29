@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/gut/gui/gut_config_gui.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/gut/gui/gut_config_gui.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 var PanelControls = load("res://addons/gut/gui/panel_controls.gd")

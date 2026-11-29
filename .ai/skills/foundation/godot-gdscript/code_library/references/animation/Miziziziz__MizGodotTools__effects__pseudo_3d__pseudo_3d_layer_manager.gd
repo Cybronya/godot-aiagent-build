@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/effects/pseudo_3d/pseudo_3d_layer_manager.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/effects/pseudo_3d/pseudo_3d_layer_manager.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name Pseudo3DLayerManager extends Node2D

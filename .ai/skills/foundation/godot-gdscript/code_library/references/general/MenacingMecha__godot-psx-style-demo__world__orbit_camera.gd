@@ -1,4 +1,4 @@
-# Source:  https://github.com/MenacingMecha/godot-psx-style-demo/blob/master/world/orbit_camera.gd
+# Source:  https://github.com/MenacingMecha/godot-psx-style-demo/blob/91bd24988f70/world/orbit_camera.gd
 # Repo:    MenacingMecha/godot-psx-style-demo (star 741) | License: MIT | Collected: 2026-10-31
 # Commit:  91bd24988f70
 extends Node3D

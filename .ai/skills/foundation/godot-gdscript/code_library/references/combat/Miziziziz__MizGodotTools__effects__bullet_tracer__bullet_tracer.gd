@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/effects/bullet_tracer/bullet_tracer.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/effects/bullet_tracer/bullet_tracer.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends Node2D

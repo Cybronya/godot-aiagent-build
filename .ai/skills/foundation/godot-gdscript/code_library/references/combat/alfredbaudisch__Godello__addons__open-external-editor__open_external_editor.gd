@@ -1,4 +1,4 @@
-# Source:  https://github.com/alfredbaudisch/Godello/blob/master/addons/open-external-editor/open_external_editor.gd
+# Source:  https://github.com/alfredbaudisch/Godello/blob/4458a143644f/addons/open-external-editor/open_external_editor.gd
 # Repo:    alfredbaudisch/Godello (star 890) | License: MIT | Collected: 2026-10-29
 # Commit:  4458a143644f
 # Copyright (c) 2018 Calvin Ikenberry.

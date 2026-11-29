@@ -1,4 +1,4 @@
-# Source:  https://github.com/pablogila/TileMapDual/blob/main/addons/TileMapDual/tile_map_dual_legacy.gd
+# Source:  https://github.com/pablogila/TileMapDual/blob/b4dc7750035432fc7ec76076589bed34721cb147/addons/TileMapDual/tile_map_dual_legacy.gd
 # Repo:    pablogila/TileMapDual (star 1292) | License: MIT | Collected: 2026-10-29
 # Commit:  b4dc77500354
 @tool

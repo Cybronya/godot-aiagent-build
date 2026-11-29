@@ -1,4 +1,4 @@
-# Source:  https://github.com/derkork/godot-statecharts/blob/main/addons/godot_state_charts/utilities/editor_debugger/editor_debugger_remote.gd
+# Source:  https://github.com/derkork/godot-statecharts/blob/76d226a3efac66a72aea825382b320c94808f409/addons/godot_state_charts/utilities/editor_debugger/editor_debugger_remote.gd
 # Repo:    derkork/godot-statecharts (star 1623) | License: MIT | Collected: 2026-10-26
 # Commit:  76d226a3efac
 ## This is the remote part of the editor debugger. It attaches to a state

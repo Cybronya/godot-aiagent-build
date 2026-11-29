@@ -1,4 +1,4 @@
-# Source:  https://github.com/Maran23/script-ide/blob/master/addons/script-ide/tabbar/custom_tab.gd
+# Source:  https://github.com/Maran23/script-ide/blob/c1dfb1f0b94e/addons/script-ide/tabbar/custom_tab.gd
 # Repo:    Maran23/script-ide (star 1059) | License: MIT | Collected: 2026-10-29
 # Commit:  c1dfb1f0b94e
 ## Button that is used as a custom tab implementation for the multiline tab bar.

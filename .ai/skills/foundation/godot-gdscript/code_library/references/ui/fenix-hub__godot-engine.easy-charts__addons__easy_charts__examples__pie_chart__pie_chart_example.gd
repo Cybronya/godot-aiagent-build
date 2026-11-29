@@ -1,4 +1,4 @@
-# Source:  https://github.com/fenix-hub/godot-engine.easy-charts/blob/main/addons/easy_charts/examples/pie_chart/pie_chart_example.gd
+# Source:  https://github.com/fenix-hub/godot-engine.easy-charts/blob/860b256ce980/addons/easy_charts/examples/pie_chart/pie_chart_example.gd
 # Repo:    fenix-hub/godot-engine.easy-charts (star 787) | License: MIT | Collected: 2026-10-31
 # Commit:  860b256ce980
 extends Control

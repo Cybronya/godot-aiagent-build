@@ -1,4 +1,4 @@
-# Source:  https://github.com/nathanhoad/godot_sound_manager/blob/main/addons/sound_manager/music.gd
+# Source:  https://github.com/nathanhoad/godot_sound_manager/blob/1c041582db80/addons/sound_manager/music.gd
 # Repo:    nathanhoad/godot_sound_manager (star 830) | License: MIT | Collected: 2026-10-31
 # Commit:  1c041582db80
 extends "./abstract_audio_player_pool.gd"

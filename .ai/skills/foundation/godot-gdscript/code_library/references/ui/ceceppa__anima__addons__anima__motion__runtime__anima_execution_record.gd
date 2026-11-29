@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/anima/motion/runtime/anima_execution_record.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/anima/motion/runtime/anima_execution_record.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## A retained snapshot of exactly how one group execution was resolved and

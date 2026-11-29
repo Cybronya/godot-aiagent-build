@@ -1,4 +1,4 @@
-# Source:  https://github.com/gdquest-demos/godot-open-rpg/blob/main/src/combat/ui/battler_entry/ui_battler_entry.gd
+# Source:  https://github.com/gdquest-demos/godot-open-rpg/blob/d59f2f71bc046ac53239a4e590861269e7100a36/src/combat/ui/battler_entry/ui_battler_entry.gd
 # Repo:    gdquest-demos/godot-open-rpg (star 3028) | License: MIT | Collected: 2026-10-26
 # Commit:  d59f2f71bc04
 ## An entry in the [UIPlayerBattlerList] for one of the player's [Battler]s.

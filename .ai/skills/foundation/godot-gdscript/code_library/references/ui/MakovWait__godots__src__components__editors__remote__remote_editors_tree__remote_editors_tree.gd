@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/editors/remote/remote_editors_tree/remote_editors_tree.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/editors/remote/remote_editors_tree/remote_editors_tree.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name RemoteEditorsTreeControl

@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/services/local_editors.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/services/local_editors.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name LocalEditors

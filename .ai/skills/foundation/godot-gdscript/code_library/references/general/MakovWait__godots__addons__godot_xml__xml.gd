@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/addons/godot_xml/xml.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/addons/godot_xml/xml.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 ## GodotXML - Advanced XML support for Godot 4.

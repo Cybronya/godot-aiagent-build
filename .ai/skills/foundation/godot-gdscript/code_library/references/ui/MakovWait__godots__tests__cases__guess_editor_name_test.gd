@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/tests/cases/guess_editor_name_test.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/tests/cases/guess_editor_name_test.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 extends GdUnitTestSuite

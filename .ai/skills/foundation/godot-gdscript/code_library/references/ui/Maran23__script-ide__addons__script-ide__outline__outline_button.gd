@@ -1,4 +1,4 @@
-# Source:  https://github.com/Maran23/script-ide/blob/master/addons/script-ide/outline/outline_button.gd
+# Source:  https://github.com/Maran23/script-ide/blob/c1dfb1f0b94e/addons/script-ide/outline/outline_button.gd
 # Repo:    Maran23/script-ide (star 1059) | License: MIT | Collected: 2026-10-29
 # Commit:  c1dfb1f0b94e
 ## Button that is used as in the outline for a concrete outline type.

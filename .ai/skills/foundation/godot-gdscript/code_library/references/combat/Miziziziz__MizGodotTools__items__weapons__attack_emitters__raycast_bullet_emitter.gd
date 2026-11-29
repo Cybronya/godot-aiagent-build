@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/items/weapons/attack_emitters/raycast_bullet_emitter.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/items/weapons/attack_emitters/raycast_bullet_emitter.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends AttackEmitter

@@ -1,4 +1,4 @@
-# Source:  https://github.com/TheDuckCow/godot-road-generator/blob/main/road_demos/road_museum/sidescroll_camera.gd
+# Source:  https://github.com/TheDuckCow/godot-road-generator/blob/7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0/road_demos/road_museum/sidescroll_camera.gd
 # Repo:    TheDuckCow/godot-road-generator (star 1249) | License: MIT | Collected: 2026-10-29
 # Commit:  7cbefde04e57
 extends Camera3D

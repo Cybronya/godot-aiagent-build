@@ -1,4 +1,4 @@
-# Source:  https://github.com/ceceppa/anima/blob/main/addons/anima/motion/resources/anima_parallel.gd
+# Source:  https://github.com/ceceppa/anima/blob/f4a454ebd4d5/addons/anima/motion/resources/anima_parallel.gd
 # Repo:    ceceppa/anima (star 769) | License: MIT | Collected: 2026-10-31
 # Commit:  f4a454ebd4d5
 ## Starts every enabled child in [member children] together; [member completion_policy]

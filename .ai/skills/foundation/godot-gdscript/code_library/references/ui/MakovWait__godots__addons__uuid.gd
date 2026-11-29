@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/addons/uuid.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/addons/uuid.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 # Note: The code might not be as pretty it could be, since it's written

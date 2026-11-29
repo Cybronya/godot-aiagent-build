@@ -1,4 +1,4 @@
-# Source:  https://github.com/KenneyNL/Starter-Kit-FPS/blob/main/objects/enemy.gd
+# Source:  https://github.com/KenneyNL/Starter-Kit-FPS/blob/185fd2326d74/objects/enemy.gd
 # Repo:    KenneyNL/Starter-Kit-FPS (star 1010) | License: MIT | Collected: 2026-10-29
 # Commit:  185fd2326d74
 extends Node3D

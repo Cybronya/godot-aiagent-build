@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/menus/sub_menus/settings_menu/audio_settings_menu.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/menus/sub_menus/settings_menu/audio_settings_menu.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 extends ScrollContainer

@@ -1,4 +1,4 @@
-# Source:  https://github.com/Portponky/better-terrain/blob/main/addons/better-terrain/editor/Dock.gd
+# Source:  https://github.com/Portponky/better-terrain/blob/e93040e1cdd9/addons/better-terrain/editor/Dock.gd
 # Repo:    Portponky/better-terrain (star 752) | License: Unlicense | Collected: 2026-10-31
 # Commit:  e93040e1cdd9
 @tool

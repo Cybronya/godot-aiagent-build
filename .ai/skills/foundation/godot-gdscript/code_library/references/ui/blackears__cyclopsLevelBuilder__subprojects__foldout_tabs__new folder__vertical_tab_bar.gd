@@ -1,4 +1,4 @@
-# Source:  https://github.com/blackears/cyclopsLevelBuilder/blob/master/subprojects/foldout_tabs/new folder/vertical_tab_bar.gd
+# Source:  https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/subprojects/foldout_tabs/new%20folder/vertical_tab_bar.gd
 # Repo:    blackears/cyclopsLevelBuilder (star 1639) | License: MIT | Collected: 2026-10-29
 # Commit:  ea41feaab5dd
 @tool

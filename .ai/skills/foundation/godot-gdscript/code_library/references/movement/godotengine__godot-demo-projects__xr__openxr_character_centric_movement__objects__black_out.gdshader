@@ -1,4 +1,4 @@
-# Source:  https://github.com/godotengine/godot-demo-projects/blob/master/xr/openxr_character_centric_movement/objects/black_out.gdshader
+# Source:  https://github.com/godotengine/godot-demo-projects/blob/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/xr/openxr_character_centric_movement/objects/black_out.gdshader
 # Repo:    godotengine/godot-demo-projects (star 9711) | License: MIT | Collected: 2026-10-26
 # Commit:  b761b4cd5718
 shader_type spatial;

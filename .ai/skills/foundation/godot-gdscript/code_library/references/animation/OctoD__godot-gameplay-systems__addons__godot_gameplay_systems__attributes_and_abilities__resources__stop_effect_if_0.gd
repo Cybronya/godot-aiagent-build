@@ -1,4 +1,4 @@
-# Source:  https://github.com/OctoD/godot-gameplay-systems/blob/main/addons/godot_gameplay_systems/attributes_and_abilities/resources/stop_effect_if_0.gd
+# Source:  https://github.com/OctoD/godot-gameplay-systems/blob/9349931cc7a5/addons/godot_gameplay_systems/attributes_and_abilities/resources/stop_effect_if_0.gd
 # Repo:    OctoD/godot-gameplay-systems (star 746) | License: MIT | Collected: 2026-10-31
 # Commit:  9349931cc7a5
 class_name StopEffectIf0 extends AttributeEffectCondition

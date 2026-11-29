@@ -1,4 +1,4 @@
-# Source:  https://github.com/derkork/godot-statecharts/blob/main/godot_state_charts_examples/random_transitions/wandering_frog/wandering_frog.gd
+# Source:  https://github.com/derkork/godot-statecharts/blob/76d226a3efac66a72aea825382b320c94808f409/godot_state_charts_examples/random_transitions/wandering_frog/wandering_frog.gd
 # Repo:    derkork/godot-statecharts (star 1623) | License: MIT | Collected: 2026-10-26
 # Commit:  76d226a3efac
 extends CharacterBody2D

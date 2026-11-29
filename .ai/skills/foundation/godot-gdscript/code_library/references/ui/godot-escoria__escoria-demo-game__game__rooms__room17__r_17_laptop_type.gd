@@ -1,4 +1,4 @@
-# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/main/game/rooms/room17/r_17_laptop_type.gd
+# Source:  https://github.com/godot-escoria/escoria-demo-game/blob/92e650697717/game/rooms/room17/r_17_laptop_type.gd
 # Repo:    godot-escoria/escoria-demo-game (star 855) | License: MIT | Collected: 2026-10-29
 # Commit:  92e650697717
 extends Control

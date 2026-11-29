@@ -1,4 +1,4 @@
-# Source:  https://github.com/MakovWait/godots/blob/main/src/components/asset_lib_projects/error_container.gd
+# Source:  https://github.com/MakovWait/godots/blob/8e4eb2baa050/src/components/asset_lib_projects/error_container.gd
 # Repo:    MakovWait/godots (star 816) | License: MIT | Collected: 2026-10-31
 # Commit:  8e4eb2baa050
 class_name AssetLibProjectsErrorContainer

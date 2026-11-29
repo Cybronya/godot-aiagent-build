@@ -1,4 +1,4 @@
-# Source:  https://github.com/HungryProton/scatter/blob/main/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/parameter_vector2.gd
+# Source:  https://github.com/HungryProton/scatter/blob/7198cc00078ebde61307578137c3f35223c6e438/addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/parameter_vector2.gd
 # Repo:    HungryProton/scatter (star 3017) | License: MIT | Collected: 2026-10-28
 # Commit:  7198cc00078e
 # warning-ignore-all:return_value_discarded

@@ -1,4 +1,4 @@
-# Source:  https://github.com/QodotPlugin/qodot-plugin/blob/master/addons/qodot/src/util/qodot_texture_loader.gd
+# Source:  https://github.com/QodotPlugin/qodot-plugin/blob/4731a36dec69/addons/qodot/src/util/qodot_texture_loader.gd
 # Repo:    QodotPlugin/qodot-plugin (star 982) | License: MIT | Collected: 2026-10-29
 # Commit:  4731a36dec69
 class_name QodotTextureLoader

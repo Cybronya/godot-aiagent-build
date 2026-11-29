@@ -1,4 +1,4 @@
-# Source:  https://github.com/Miziziziz/MizGodotTools/blob/main/items/weapons/gun.gd
+# Source:  https://github.com/Miziziziz/MizGodotTools/blob/cb548f9035a3/items/weapons/gun.gd
 # Repo:    Miziziziz/MizGodotTools (star 987) | License: MIT | Collected: 2026-10-29
 # Commit:  cb548f9035a3
 class_name Gun extends Weapon

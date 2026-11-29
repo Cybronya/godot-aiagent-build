@@ -1,4 +1,4 @@
-# Source:  https://github.com/foxssake/netfox/blob/main/test/netfox/servers/interpolation-server.perf.gd
+# Source:  https://github.com/foxssake/netfox/blob/cf5189d18e98766022c8c1c5e637a6a30c4c3703/test/netfox/servers/interpolation-server.perf.gd
 # Repo:    foxssake/netfox (star 1121) | License: MIT | Collected: 2026-10-29
 # Commit:  cf5189d18e98
 extends VestTest

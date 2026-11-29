@@ -1,4 +1,4 @@
-# Source:  https://github.com/vnen/godot-tiled-importer/blob/master/addons/vnen.tiled_importer/polygon_sorter.gd
+# Source:  https://github.com/vnen/godot-tiled-importer/blob/4381b3df5d84/addons/vnen.tiled_importer/polygon_sorter.gd
 # Repo:    vnen/godot-tiled-importer (star 900) | License: MIT | Collected: 2026-10-29
 # Commit:  4381b3df5d84
 # The MIT License (MIT)
