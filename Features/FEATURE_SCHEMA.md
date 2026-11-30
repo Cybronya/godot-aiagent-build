@@ -50,6 +50,9 @@ relations:              # 关系元数据（Composition Planner 使用，全部�
   entity_roles: []      # 适合的实体角色（enemy/player/trap/world_item/level_geometry/logic 等）
   # requires: [能力标签] —— 关系型前置（可写在本节，也可写在顶层 requires）
 composition:            # 组合入口
+  mode: brick            # brick | snippet；省略时按 entry_scene 自动推断
+                         #   brick  = 有入口场景 + template.yaml，可进 lego 配方
+                         #   snippet= 只有脚本（静态类 / Resource / 需宿主挂载），只按需复制
   entry_scene: Health.tscn
   usage: 一句话复用方式
   related_features: []  # 常与之组合的其它 Feature id

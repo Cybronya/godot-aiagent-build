@@ -1,0 +1,205 @@
+{
+  "schema": "lego_snippets/v1",
+  "generated_at": "2026-11-30T12:07:21.855934+00:00",
+  "note": "知识点不参与组合、不生成场景；只保证 usage 可直接复用、自测可跑通。",
+  "counts": {
+    "snippets": 10
+  },
+  "snippets": [
+    {
+      "id": "anima_behaviour",
+      "category": "animation",
+      "summary": "动画触发器——节点进入/退出场景树时自动播放子 AnimationPlayer 的入场/退场动画。",
+      "provides": [
+        "animation_trigger",
+        "motion_entry_exit",
+        "auto_animation_playback"
+      ],
+      "requires": [],
+      "usage": "var mt = MotionTrigger.new(); mt.play_in_on_ready = true; add_child(mt); mt.add_child(AnimationPlayer.new())",
+      "self_test": "test_anima_behaviour.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/anima_behaviour/test_anima_behaviour.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "attribute_editor",
+      "category": "combat",
+      "summary": "属性表——管理一组游戏属性（如生命值、体力），支持定义、查询、更新、范围验证。",
+      "provides": [
+        "gameplay_attributes",
+        "stat_management",
+        "attribute_validation"
+      ],
+      "requires": [],
+      "usage": "var table = AttributeTable.new(); table.add_attribute(\"health\", 100, 0, 200, \"int\"); table.update_attribute(\"health\", 50)",
+      "self_test": "test_attribute_editor.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/attribute_editor/test_attribute_editor.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "audio_player_pool",
+      "category": "audio",
+      "summary": "音频播放器池——管理 AudioStreamPlayer 轮转，prepare() 获取播放器、play() 快捷播放、fade_volume() 淡入淡出，池满自动扩容。",
+      "provides": [
+        "audio_pool",
+        "sfx_playback",
+        "volume_fade"
+      ],
+      "requires": [],
+      "usage": "var pool = $AudioPlayerPool; pool.play(sound) 播放音效，pool.prepare(stream) 获取播放器后手动控制",
+      "self_test": "test_audio_player_pool.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/audio_player_pool/test_audio_player_pool.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "blackboard",
+      "category": "ai",
+      "summary": "行为树黑板——存储多个命名数据表，行为树节点间共享数据，支持 set/get/has/erase。",
+      "provides": [
+        "behavior_tree_blackboard",
+        "shared_data_store"
+      ],
+      "requires": [],
+      "usage": "var bb = Blackboard.new(); bb.set_value(\"target\", node); var target = bb.get_value(\"target\")",
+      "self_test": "test_blackboard.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/blackboard/test_blackboard.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "clean_copy",
+      "category": "general",
+      "summary": "路径注册表——管理命名路径列表和替换字符串映射，持久化到 ProjectSettings。",
+      "provides": [
+        "project_settings_registry",
+        "path_list_management",
+        "string_replacement_map"
+      ],
+      "requires": [],
+      "usage": "PathRegistry.add_path(\"levels\", \"res://levels/forest\"); var paths = PathRegistry.get_paths(\"levels\")",
+      "self_test": "test_clean_copy.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/clean_copy/test_clean_copy.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "editor_tooling_ply_vertices",
+      "category": "component",
+      "summary": "自动蒸馏片段 ply_vertices（能力域 editor_tooling），待人工抽象",
+      "provides": [
+        "learned_editor_tooling",
+        "ply_vertices"
+      ],
+      "requires": [],
+      "usage": "const S = preload(\"res://Features/editor_tooling_ply_vertices/editor_tooling_ply_vertices.gd\"); var x = S.new()",
+      "self_test": "test_editor_tooling_ply_vertices.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/editor_tooling_ply_vertices/test_editor_tooling_ply_vertices.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "flying_letter",
+      "category": "animation",
+      "summary": "浮动文字效果——文字向上飘飞，带重力下落和旋转，常用于伤害数字/经验提示。",
+      "provides": [
+        "floating_text",
+        "damage_number",
+        "experience_popup"
+      ],
+      "requires": [],
+      "usage": "var f = FlyingLetter.new(); f.setup(\"100\", Vector2(100,100)); add_child(f)",
+      "self_test": "test_flying_letter.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/flying_letter/test_flying_letter.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "pedestal_interaction",
+      "category": "ui",
+      "summary": "交互底座——管理物品放置/移除，追踪正确性，支持多底座谜题组全对触发。",
+      "provides": [
+        "puzzle_interaction",
+        "item_placement",
+        "puzzle_group_coordinator"
+      ],
+      "requires": [],
+      "usage": "var p = PedestalInteraction.new(); p.expected_item_id = 1; p.join_puzzle_group(\"puzzle1\"); p.place_item(1)",
+      "self_test": "test_pedestal_interaction.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/pedestal_interaction/test_pedestal_interaction.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "pickable_audio",
+      "category": "audio",
+      "summary": "3D 交互音效——在交互事件（拿起/放下/碰撞）时播放不同音效，音量随速度衰减。",
+      "provides": [
+        "3d_spatial_audio",
+        "interaction_sound",
+        "velocity_volume_attenuation"
+      ],
+      "requires": [],
+      "usage": "var audio = InteractionAudio3D.new(); audio.grab_sound = grab_wav; audio.on_picked_up()",
+      "self_test": "test_pickable_audio.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/pickable_audio/test_pickable_audio.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "save_load_versionprovider",
+      "category": "component",
+      "summary": "自动蒸馏片段 versionprovider（能力域 save_load），待人工抽象",
+      "provides": [
+        "learned_save_load",
+        "versionprovider"
+      ],
+      "requires": [],
+      "usage": "const S = preload(\"res://Features/save_load_versionprovider/save_load_versionprovider.gd\"); var x = S.new()",
+      "self_test": "test_save_load_versionprovider.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/save_load_versionprovider/test_save_load_versionprovider.gd",
+      "why_not_brick": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    }
+  ],
+  "snippet_check": {
+    "checked_at": "2026-11-30T12:07:21.856213+00:00",
+    "godot": "/public/home/acg5ft35xa/work/godot",
+    "passed": [
+      "anima_behaviour",
+      "attribute_editor",
+      "audio_player_pool",
+      "blackboard",
+      "clean_copy",
+      "editor_tooling_ply_vertices",
+      "flying_letter",
+      "pedestal_interaction",
+      "pickable_audio",
+      "save_load_versionprovider"
+    ],
+    "failed": [],
+    "skipped": []
+  }
+}

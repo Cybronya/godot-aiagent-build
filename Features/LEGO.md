@@ -4,6 +4,8 @@
 
 组合方式：在 `lego/<recipe>.yaml` 里按 `id` 选择积木并覆写导出属性，然后 `python tools/godot_lego.py build && python tools/godot_lego.py test`。
 
+没有入口场景 / `template.yaml` 的 Feature 是**知识点**，不在这张表里，见 [SNIPPETS.md](SNIPPETS.md)。
+
 | id | 类别 | 根类型 | 信号 | 依赖 | 可组合 |
 | --- | --- | --- | --- | --- | --- |
 | `attack_emitter` | component | Node2D | attacked, attack_performed, attack_hit | - | ✅ |
@@ -31,30 +33,8 @@
 | `state_machine` | logic | Node | state_changed | - | ✅ |
 | `stun` | component | CharacterBody2D | stunned | health_state | ✅ |
 | `trigger_switch` | interactive | Area2D | activated | - | ✅ |
-| `anima_behaviour` | animation | - | - | - | ❌ 无入口场景、无 template.yaml |
-| `attribute_editor` | combat | - | - | - | ❌ 无入口场景、无 template.yaml |
-| `audio_player_pool` | audio | - | player_prepared(player: AudioStreamPlayer) | - | ❌ 无入口场景、无 template.yaml |
-| `blackboard` | ai | - | - | - | ❌ 无入口场景、无 template.yaml |
-| `clean_copy` | general | - | - | - | ❌ 无入口场景、无 template.yaml |
-| `editor_tooling_ply_vertices` | component | - | - | - | ❌ 无入口场景、无 template.yaml |
-| `flying_letter` | animation | - | letter_finished | - | ❌ 无入口场景、无 template.yaml |
-| `pedestal_interaction` | ui | - | item_placed(item_id: int), item_removed(), state_changed(is_correct: bool), puzzle_solved() | - | ❌ 无入口场景、无 template.yaml |
-| `pickable_audio` | audio | - | - | - | ❌ 无入口场景、无 template.yaml |
-| `save_load_versionprovider` | component | - | - | - | ❌ 无入口场景、无 template.yaml |
 
 ## 统计
 
-- 积木：35（可组合 25 / 待抽象 10）
-
-## 待抽象（不可进入组合配方）
-
-- `anima_behaviour`：无入口场景、无 template.yaml
-- `attribute_editor`：无入口场景、无 template.yaml
-- `audio_player_pool`：无入口场景、无 template.yaml
-- `blackboard`：无入口场景、无 template.yaml
-- `clean_copy`：无入口场景、无 template.yaml
-- `editor_tooling_ply_vertices`：无入口场景、无 template.yaml
-- `flying_letter`：无入口场景、无 template.yaml
-- `pedestal_interaction`：无入口场景、无 template.yaml
-- `pickable_audio`：无入口场景、无 template.yaml
-- `save_load_versionprovider`：无入口场景、无 template.yaml
+- 积木：35（可组合 25）
+- 知识点（snippet，不进配方）：10 —— 见 SNIPPETS.md

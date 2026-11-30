@@ -1,15 +1,17 @@
 {
   "schema": "lego_bricks/v1",
-  "generated_at": "2026-11-30T08:50:58.593298+00:00",
+  "generated_at": "2026-11-30T12:07:03.915019+00:00",
   "counts": {
     "bricks": 35,
     "composable": 25,
     "blocked": 10,
+    "snippets": 10,
     "recipes": 3
   },
   "bricks": [
     {
       "id": "anima_behaviour",
+      "mode": "snippet",
       "category": "animation",
       "summary": "动画触发器——节点进入/退出场景树时自动播放子 AnimationPlayer 的入场/退场动画。",
       "provides": [
@@ -21,6 +23,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var mt = MotionTrigger.new(); mt.play_in_on_ready = true; add_child(mt); mt.add_child(AnimationPlayer.new())",
       "signals": [],
       "methods": [
         "play_motion_in() -> void",
@@ -36,6 +39,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_anima_behaviour.gd",
+      "self_test_path": "res://Features/anima_behaviour/test_anima_behaviour.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/anima_behaviour/test_anima_behaviour.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -44,6 +49,7 @@
     },
     {
       "id": "attack_emitter",
+      "mode": "brick",
       "category": "component",
       "summary": "攻击发射器组件：可嵌套的攻击发起单元，damage/攻击源/排除列表沿链传播；射线实现做瞬时命中判定并按 Health.take_damage 协议结算；视觉反馈由信号交组合层。",
       "provides": [
@@ -55,6 +61,7 @@
       "entry_scene": "AttackEmitter.tscn",
       "scene_path": "res://Features/attack_emitter/AttackEmitter.tscn",
       "root_type": "Node2D",
+      "usage": "基类场景可直接挂子发射器组合多形态；射线形态给 Node2D 挂 raycast_attack_emitter.gd 并配 RayCast2D 子节点；武器节点在攻击输入时调 do_attack()",
       "signals": [
         "attacked",
         "attack_performed",
@@ -83,11 +90,14 @@
         "attack_hit"
       ],
       "self_test": "test_attack_emitter.gd",
+      "self_test_path": "res://Features/attack_emitter/test_attack_emitter.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/attack_emitter/test_attack_emitter.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "attribute_editor",
+      "mode": "snippet",
       "category": "combat",
       "summary": "属性表——管理一组游戏属性（如生命值、体力），支持定义、查询、更新、范围验证。",
       "provides": [
@@ -99,6 +109,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var table = AttributeTable.new(); table.add_attribute(\"health\", 100, 0, 200, \"int\"); table.update_attribute(\"health\", 50)",
       "signals": [],
       "methods": [
         "add_attribute(name: String, value: Variant = 0, min_value: float = 0.0, max_value: float = 100.0, attr_type: String = \"int\") -> void",
@@ -117,6 +128,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_attribute_editor.gd",
+      "self_test_path": "res://Features/attribute_editor/test_attribute_editor.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/attribute_editor/test_attribute_editor.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -125,6 +138,7 @@
     },
     {
       "id": "audio_player_pool",
+      "mode": "snippet",
       "category": "audio",
       "summary": "音频播放器池——管理 AudioStreamPlayer 轮转，prepare() 获取播放器、play() 快捷播放、fade_volume() 淡入淡出，池满自动扩容。",
       "provides": [
@@ -136,6 +150,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var pool = $AudioPlayerPool; pool.play(sound) 播放音效，pool.prepare(stream) 获取播放器后手动控制",
       "signals": [
         "player_prepared(player: AudioStreamPlayer)"
       ],
@@ -156,6 +171,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_audio_player_pool.gd",
+      "self_test_path": "res://Features/audio_player_pool/test_audio_player_pool.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/audio_player_pool/test_audio_player_pool.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -164,6 +181,7 @@
     },
     {
       "id": "blackboard",
+      "mode": "snippet",
       "category": "ai",
       "summary": "行为树黑板——存储多个命名数据表，行为树节点间共享数据，支持 set/get/has/erase。",
       "provides": [
@@ -174,6 +192,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var bb = Blackboard.new(); bb.set_value(\"target\", node); var target = bb.get_value(\"target\")",
       "signals": [],
       "methods": [
         "set_value(key: Variant, value: Variant, blackboard_name: String = \"default\") -> void",
@@ -192,6 +211,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_blackboard.gd",
+      "self_test_path": "res://Features/blackboard/test_blackboard.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/blackboard/test_blackboard.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -200,6 +221,7 @@
     },
     {
       "id": "chase_movement",
+      "mode": "brick",
       "category": "behavior",
       "summary": "朝目标节点持续移动的 2D 追击组件（CharacterBody2D 根脚本），不读任何输入。",
       "provides": [
@@ -211,6 +233,7 @@
       "entry_scene": "ChaseMovement.tscn",
       "scene_path": "res://Features/chase_movement/ChaseMovement.tscn",
       "root_type": "CharacterBody2D",
+      "usage": "实例化 ChaseMovement.tscn 作为实体根（要求 CharacterBody2D），或以 chase_movement.gd 作根脚本；Entity Blueprint 推导时按 template.yaml 的 attach.root_instance 作为**实体根实例**加入（不再作为子节点，否则位移只会发生在子节点上）；target_path 配置追击目标；与其他组件（如 Health.tscn）同层组合",
       "signals": [],
       "methods": [],
       "exports": [
@@ -226,11 +249,14 @@
       ],
       "template_signals": [],
       "self_test": "test_chase_movement.gd",
+      "self_test_path": "res://Features/chase_movement/test_chase_movement.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/chase_movement/test_chase_movement.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "clean_copy",
+      "mode": "snippet",
       "category": "general",
       "summary": "路径注册表——管理命名路径列表和替换字符串映射，持久化到 ProjectSettings。",
       "provides": [
@@ -242,6 +268,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "PathRegistry.add_path(\"levels\", \"res://levels/forest\"); var paths = PathRegistry.get_paths(\"levels\")",
       "signals": [],
       "methods": [
         "get_paths(name: String) -> Array[String]",
@@ -259,6 +286,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_clean_copy.gd",
+      "self_test_path": "res://Features/clean_copy/test_clean_copy.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/clean_copy/test_clean_copy.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -267,6 +296,7 @@
     },
     {
       "id": "collect_pickup",
+      "mode": "brick",
       "category": "interactive",
       "summary": "接触拾取组件：目标组实体接触后广播 collected 并从场景移除自身；不负值、不与 Health 交互。",
       "provides": [
@@ -278,6 +308,7 @@
       "entry_scene": "CollectPickup.tscn",
       "scene_path": "res://Features/collect_pickup/CollectPickup.tscn",
       "root_type": "Area2D",
+      "usage": "实例化到场景中；同节点下添加 CollisionShape2D；配置 pickup_id / target_group；需条件聚合时将 collected 直连 ConditionGate.set_condition（binds=[pickup_id]）",
       "signals": [
         "collected"
       ],
@@ -300,11 +331,14 @@
         "collected"
       ],
       "self_test": "test_collect_pickup.gd",
+      "self_test_path": "res://Features/collect_pickup/test_collect_pickup.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/collect_pickup/test_collect_pickup.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "condition_gate",
+      "mode": "brick",
       "category": "logic",
       "summary": "条件聚合门（AND/AtLeast）：把 N 个布尔输入聚合为单一 fulfilled 输出；纯逻辑、无场景依赖。",
       "provides": [
@@ -316,6 +350,7 @@
       "entry_scene": "ConditionGate.tscn",
       "scene_path": "res://Features/condition_gate/ConditionGate.tscn",
       "root_type": "Node",
+      "usage": "实例化为场景节点；触发源 activated(bool) 直连 set_condition（binds=[\"条件id\"]）；fulfilled 直连 OpenableDoor.set_open 或场景胶水",
       "signals": [
         "fulfilled"
       ],
@@ -339,11 +374,14 @@
         "fulfilled"
       ],
       "self_test": "test_condition_gate.gd",
+      "self_test_path": "res://Features/condition_gate/test_condition_gate.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/condition_gate/test_condition_gate.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "contact_damage",
+      "mode": "brick",
       "category": "interactive",
       "summary": "接触伤害组件：对与宿主重叠、属于目标组的实体按节拍造成伤害；伤害规则复用 health。",
       "provides": [
@@ -356,6 +394,7 @@
       "entry_scene": "ContactDamage.tscn",
       "scene_path": "res://Features/contact_damage/ContactDamage.tscn",
       "root_type": "Area2D",
+      "usage": "实例化为实体（Area2D 亦可作实体根）的子节点或根；同节点下需要 CollisionShape2D 定义接触范围（template.yaml 已声明默认 36x36 接触形状，实体蓝图可用同名节点覆盖）；配置 damage / tick_interval / target_group",
       "signals": [],
       "methods": [],
       "exports": [
@@ -373,11 +412,14 @@
       ],
       "template_signals": [],
       "self_test": "test_contact_damage.gd",
+      "self_test_path": "res://Features/contact_damage/test_contact_damage.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/contact_damage/test_contact_damage.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "cooldown",
+      "mode": "brick",
       "category": "component",
       "summary": "通用冷却组件：start() 开始/重启倒计时，期间 is_ready 为 false，到期广播 finished；用于攻击间隔、技能 CD 等节流场景。",
       "provides": [
@@ -388,6 +430,7 @@
       "entry_scene": "Cooldown.tscn",
       "scene_path": "res://Features/cooldown/Cooldown.tscn",
       "root_type": "Node",
+      "usage": "实例化为任意节点的子节点；节流点判断 is_ready 后行动并 start；到期自动回就绪，无需手动复位",
       "signals": [
         "cooldown_started",
         "cooldown_finished"
@@ -416,11 +459,14 @@
         "cooldown_finished"
       ],
       "self_test": "test_cooldown.gd",
+      "self_test_path": "res://Features/cooldown/test_cooldown.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/cooldown/test_cooldown.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "damage_aura",
+      "mode": "brick",
       "category": "interactive",
       "summary": "周期伤害光环：按固定 physics 帧间隔，对半径内目标组的实体调用 Health.take_damage；帧驱动、无物理依赖、可观测 tick。",
       "provides": [
@@ -433,6 +479,7 @@
       "entry_scene": "DamageAura.tscn",
       "scene_path": "res://Features/damage_aura/DamageAura.tscn",
       "root_type": "Node2D",
+      "usage": "实例化到任意 Node2D 节点下，设 radius / damage / interval_seconds / target_group；目标实体带 \"Health\" 子节点即可",
       "signals": [
         "ticked"
       ],
@@ -460,11 +507,14 @@
         "ticked"
       ],
       "self_test": "test_damage_aura.gd",
+      "self_test_path": "res://Features/damage_aura/test_damage_aura.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/damage_aura/test_damage_aura.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "death_spawner",
+      "mode": "brick",
       "category": "component",
       "summary": "死亡生成器：宿主父节点的 \"Health\" 死亡时，按路径实例化一个场景到宿主位置（掉落、残骸、爆炸），带次数上限与幂等保护。",
       "provides": [
@@ -477,6 +527,7 @@
       "entry_scene": "DeathSpawner.tscn",
       "scene_path": "res://Features/death_spawner/DeathSpawner.tscn",
       "root_type": "Node",
+      "usage": "作为宿主实体的子节点，父节点下需有 \"Health\"；设置 spawn_scene_path 即完成死亡掉落接线",
       "signals": [
         "spawned"
       ],
@@ -504,11 +555,14 @@
         "spawned"
       ],
       "self_test": "test_death_spawner.gd",
+      "self_test_path": "res://Features/death_spawner/test_death_spawner.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/death_spawner/test_death_spawner.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "editor_tooling_ply_vertices",
+      "mode": "snippet",
       "category": "component",
       "summary": "自动蒸馏片段 ply_vertices（能力域 editor_tooling），待人工抽象",
       "provides": [
@@ -519,6 +573,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "const S = preload(\"res://Features/editor_tooling_ply_vertices/editor_tooling_ply_vertices.gd\"); var x = S.new()",
       "signals": [],
       "methods": [],
       "exports": [],
@@ -527,6 +582,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_editor_tooling_ply_vertices.gd",
+      "self_test_path": "res://Features/editor_tooling_ply_vertices/test_editor_tooling_ply_vertices.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/editor_tooling_ply_vertices/test_editor_tooling_ply_vertices.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -535,6 +592,7 @@
     },
     {
       "id": "flying_letter",
+      "mode": "snippet",
       "category": "animation",
       "summary": "浮动文字效果——文字向上飘飞，带重力下落和旋转，常用于伤害数字/经验提示。",
       "provides": [
@@ -546,6 +604,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var f = FlyingLetter.new(); f.setup(\"100\", Vector2(100,100)); add_child(f)",
       "signals": [
         "letter_finished"
       ],
@@ -565,6 +624,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_flying_letter.gd",
+      "self_test_path": "res://Features/flying_letter/test_flying_letter.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/flying_letter/test_flying_letter.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -573,6 +634,7 @@
     },
     {
       "id": "heal_pickup",
+      "mode": "brick",
       "category": "interactive",
       "summary": "治疗拾取物：目标组实体接触时恢复其 Health，随后从场景移除自身；满血或死亡目标不消费。",
       "provides": [
@@ -585,6 +647,7 @@
       "entry_scene": "HealPickup.tscn",
       "scene_path": "res://Features/heal_pickup/HealPickup.tscn",
       "root_type": "Area2D",
+      "usage": "实例化到场景中；同节点下添加 CollisionShape2D；配置 heal_amount / target_group",
       "signals": [],
       "methods": [],
       "exports": [
@@ -600,11 +663,14 @@
       ],
       "template_signals": [],
       "self_test": "test_heal_pickup.gd",
+      "self_test_path": "res://Features/heal_pickup/test_heal_pickup.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/heal_pickup/test_heal_pickup.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "health",
+      "mode": "brick",
       "category": "component",
       "summary": "通用生命值组件：当前生命值、伤害处理、恢复处理、死亡状态与死亡事件。",
       "provides": [
@@ -617,6 +683,7 @@
       "entry_scene": "Health.tscn",
       "scene_path": "res://Features/health/Health.tscn",
       "root_type": "Node",
+      "usage": "将 Health.tscn 实例化为任意实体的子节点（不依赖父节点类型）；差异化配置通过覆写 max_health 表达",
       "signals": [
         "health_changed",
         "died"
@@ -646,11 +713,14 @@
         "died"
       ],
       "self_test": "test_health.gd",
+      "self_test_path": "res://Features/health/test_health.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/health/test_health.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "health_bar",
+      "mode": "brick",
       "category": "component",
       "summary": "血条显示组件：绑定宿主 Health，按当前/最大生命值比例绘制双色血条；纯显示、只读。",
       "provides": [
@@ -663,6 +733,7 @@
       "entry_scene": "HealthBar.tscn",
       "scene_path": "res://Features/health_bar/HealthBar.tscn",
       "root_type": "Node2D",
+      "usage": "实例化为实体子节点（Node2D），health_path 指向同实体的 Health；颜色/尺寸经导出属性覆写",
       "signals": [],
       "methods": [
         "get_ratio"
@@ -683,11 +754,14 @@
       ],
       "template_signals": [],
       "self_test": "test_health_bar.gd",
+      "self_test_path": "res://Features/health_bar/test_health_bar.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/health_bar/test_health_bar.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "hit_flash",
+      "mode": "brick",
       "category": "component",
       "summary": "受击闪白组件：宿主生命值下降时把目标 CanvasItem 的 modulate 抬到 flash_color 并线性衰减回基色；受击触发与 API 触发可并存。",
       "provides": [
@@ -700,6 +774,7 @@
       "entry_scene": "HitFlash.tscn",
       "scene_path": "res://Features/hit_flash/HitFlash.tscn",
       "root_type": "Node2D",
+      "usage": "实例化为 CanvasItem 实体（Node2D 等）的子节点；受击自动触发需宿主带 Health 组件，也可代码调用 flash(duration)；与 Health / ContactDamage / ScreenShake 组合",
       "signals": [
         "flashing"
       ],
@@ -726,11 +801,14 @@
         "flashing"
       ],
       "self_test": "test_hit_flash.gd",
+      "self_test_path": "res://Features/hit_flash/test_hit_flash.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/hit_flash/test_hit_flash.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "i_frames",
+      "mode": "brick",
       "category": "component",
       "summary": "受击无敌帧组件：宿主受伤后自动在 Health 上开启一段无敌窗口，窗口内免伤，到期自动恢复；计时复用 Cooldown，门控复用 Health 无敌门。",
       "provides": [
@@ -744,6 +822,7 @@
       "entry_scene": "IFrames.tscn",
       "scene_path": "res://Features/i_frames/IFrames.tscn",
       "root_type": "Node",
+      "usage": "实例化为带 Health 组件的实体子节点；受击自动开窗，或代码调用 grant(duration)（技能无敌）；窗口内 contact_damage 的攻击会被 Health 门静默拒绝",
       "signals": [
         "protected"
       ],
@@ -769,11 +848,14 @@
         "protected"
       ],
       "self_test": "test_i_frames.gd",
+      "self_test_path": "res://Features/i_frames/test_i_frames.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/i_frames/test_i_frames.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "knockback",
+      "mode": "brick",
       "category": "component",
       "summary": "击退组件：挂在 CharacterBody2D 实体下，施加一段线性衰减的位置位移脉冲，用于受击反馈。不碰宿主 velocity，与移动类根脚本天然无冲突。",
       "provides": [
@@ -784,6 +866,7 @@
       "entry_scene": "Knockback.tscn",
       "scene_path": "res://Features/knockback/Knockback.tscn",
       "root_type": "CharacterBody2D",
+      "usage": "实例化为 CharacterBody2D 的直接子节点；触发方（受击/爆炸等）调用 apply(direction, force)，衰减与停止自动完成",
       "signals": [
         "knockback_changed"
       ],
@@ -804,11 +887,14 @@
         "knockback_changed"
       ],
       "self_test": "test_knockback.gd",
+      "self_test_path": "res://Features/knockback/test_knockback.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/knockback/test_knockback.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "moving_platform",
+      "mode": "brick",
       "category": "world",
       "summary": "移动平台（AnimatableBody2D）：在起点与起点+travel 间三角波往返；进入 RideZone 的目标组实体被渡载。",
       "provides": [
@@ -820,6 +906,7 @@
       "entry_scene": "MovingPlatform.tscn",
       "scene_path": "res://Features/moving_platform/MovingPlatform.tscn",
       "root_type": "AnimatableBody2D",
+      "usage": "实例化到场景中放置起点；travel/period 配置运动；RideZone 的 target_group 决定可乘坐者；移动资源用父子节点组合（父变换传播），不挂在本体 RideZone 下",
       "signals": [],
       "methods": [],
       "exports": [
@@ -836,11 +923,14 @@
       ],
       "template_signals": [],
       "self_test": "test_moving_platform.gd",
+      "self_test_path": "res://Features/moving_platform/test_moving_platform.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/moving_platform/test_moving_platform.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "openable_door",
+      "mode": "brick",
       "category": "logic",
       "summary": "状态门（StaticBody2D）：接收 set_open(bool) 切换阻挡/通行，视觉同步；纯被动、幂等。",
       "provides": [
@@ -852,6 +942,7 @@
       "entry_scene": "OpenableDoor.tscn",
       "scene_path": "res://Features/openable_door/OpenableDoor.tscn",
       "root_type": "StaticBody2D",
+      "usage": "实例化到场景中；任意 activated(bool)/fulfilled(bool) 信号直连 set_open；多信号连同一 set_open 即 OR",
       "signals": [
         "state_changed"
       ],
@@ -876,11 +967,14 @@
         "state_changed"
       ],
       "self_test": "test_openable_door.gd",
+      "self_test_path": "res://Features/openable_door/test_openable_door.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/openable_door/test_openable_door.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "patrol_movement",
+      "mode": "brick",
       "category": "movement",
       "summary": "巡逻移动组件：沿预设路径点循环（或往返）行进，与 player_movement（读输入）和 chase_movement（追目标）互为镜像，职责单一。",
       "provides": [
@@ -891,6 +985,7 @@
       "entry_scene": "PatrolMovement.tscn",
       "scene_path": "res://Features/patrol_movement/PatrolMovement.tscn",
       "root_type": "CharacterBody2D",
+      "usage": "作为巡逻实体（CharacterBody2D）的根脚本；场景中摆实体、填 points 本地偏移即可；与 chase_movement 二选一（同为根脚本，由组合层/上层逻辑切换）",
       "signals": [
         "waypoint_reached"
       ],
@@ -916,11 +1011,14 @@
         "waypoint_reached"
       ],
       "self_test": "test_patrol_movement.gd",
+      "self_test_path": "res://Features/patrol_movement/test_patrol_movement.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/patrol_movement/test_patrol_movement.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "pedestal_interaction",
+      "mode": "snippet",
       "category": "ui",
       "summary": "交互底座——管理物品放置/移除，追踪正确性，支持多底座谜题组全对触发。",
       "provides": [
@@ -932,6 +1030,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var p = PedestalInteraction.new(); p.expected_item_id = 1; p.join_puzzle_group(\"puzzle1\"); p.place_item(1)",
       "signals": [
         "item_placed(item_id: int)",
         "item_removed()",
@@ -955,6 +1054,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_pedestal_interaction.gd",
+      "self_test_path": "res://Features/pedestal_interaction/test_pedestal_interaction.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/pedestal_interaction/test_pedestal_interaction.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -963,6 +1064,7 @@
     },
     {
       "id": "pickable_audio",
+      "mode": "snippet",
       "category": "audio",
       "summary": "3D 交互音效——在交互事件（拿起/放下/碰撞）时播放不同音效，音量随速度衰减。",
       "provides": [
@@ -974,6 +1076,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "var audio = InteractionAudio3D.new(); audio.grab_sound = grab_wav; audio.on_picked_up()",
       "signals": [],
       "methods": [
         "on_picked_up() -> void",
@@ -993,6 +1096,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_pickable_audio.gd",
+      "self_test_path": "res://Features/pickable_audio/test_pickable_audio.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/pickable_audio/test_pickable_audio.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -1001,6 +1106,7 @@
     },
     {
       "id": "player_movement",
+      "mode": "brick",
       "category": "behavior",
       "summary": "方向键驱动的 2D 角色移动（CharacterBody2D），输入动作名与速度可配置。",
       "provides": [
@@ -1012,6 +1118,7 @@
       "entry_scene": "Player.tscn",
       "scene_path": "res://Features/player_movement/Player.tscn",
       "root_type": "CharacterBody2D",
+      "usage": "实例化 Player.tscn 或以 player_controller.gd 作为 CharacterBody2D 根脚本；项目需预定义 move_* 输入动作，动作名可经导出属性覆写（如 Player2 的 p2_*）",
       "signals": [],
       "methods": [],
       "exports": [
@@ -1032,11 +1139,14 @@
       ],
       "template_signals": [],
       "self_test": "test_player_movement.gd",
+      "self_test_path": "res://Features/player_movement/test_player_movement.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/player_movement/test_player_movement.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "projectile",
+      "mode": "brick",
       "category": "component",
       "summary": "直线抛射物：恒速飞行，命中带 Health 的实体（\"Health\" 子节点约定）造成伤害；穿透数上限与生命期双重终止，到期自释放。",
       "provides": [
@@ -1049,6 +1159,7 @@
       "entry_scene": "Projectile.tscn",
       "scene_path": "res://Features/projectile/Projectile.tscn",
       "root_type": "Area2D",
+      "usage": "代码实例化后 launch(direction) 发射（或 launch_on_ready + rotation 定向）；碰撞层/掩码决定能打谁，damage 走 Health 契约",
       "signals": [
         "hit",
         "finished"
@@ -1077,11 +1188,14 @@
         "finished"
       ],
       "self_test": "test_projectile.gd",
+      "self_test_path": "res://Features/projectile/test_projectile.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/projectile/test_projectile.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "save_game",
+      "mode": "brick",
       "category": "logic",
       "summary": "槽位存档组件：收集 player/serializable/instanced 三类节点快照到 JSON 槽位文件，恢复时清场重建；只管快照的收集/落盘/应用，场景切换由组合层编排。",
       "provides": [
@@ -1093,6 +1207,7 @@
       "entry_scene": "SaveGame.tscn",
       "scene_path": "res://Features/save_game/SaveGame.tscn",
       "root_type": "Node",
+      "usage": "将 SaveGame.tscn 实例化挂到编排层（如 Orchestration 的 Game 节点下）；实体按协议实现两方法并加入对应组",
       "signals": [
         "game_saved",
         "game_loaded"
@@ -1121,11 +1236,14 @@
         "game_loaded"
       ],
       "self_test": "test_save_game.gd",
+      "self_test_path": "res://Features/save_game/test_save_game.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/save_game/test_save_game.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "save_load_versionprovider",
+      "mode": "snippet",
       "category": "component",
       "summary": "自动蒸馏片段 versionprovider（能力域 save_load），待人工抽象",
       "provides": [
@@ -1136,6 +1254,7 @@
       "entry_scene": "",
       "scene_path": "",
       "root_type": "",
+      "usage": "const S = preload(\"res://Features/save_load_versionprovider/save_load_versionprovider.gd\"); var x = S.new()",
       "signals": [],
       "methods": [
         "get_version",
@@ -1154,6 +1273,8 @@
       "required_nodes": [],
       "template_signals": [],
       "self_test": "test_save_load_versionprovider.gd",
+      "self_test_path": "res://Features/save_load_versionprovider/test_save_load_versionprovider.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/save_load_versionprovider/test_save_load_versionprovider.gd",
       "composable": false,
       "not_composable_reasons": [
         "无入口场景",
@@ -1162,6 +1283,7 @@
     },
     {
       "id": "screen_shake",
+      "mode": "brick",
       "category": "component",
       "summary": "屏幕震动组件：挂在 Camera2D 下，trauma 强度衰减 + 种子化噪声驱动相机 offset，产生可复现的衰减式抖动。",
       "provides": [
@@ -1172,6 +1294,7 @@
       "entry_scene": "ScreenShake.tscn",
       "scene_path": "res://Features/screen_shake/ScreenShake.tscn",
       "root_type": "Camera2D",
+      "usage": "实例化为 Camera2D 的直接子节点；触发方（受击/爆炸等）调用 add_trauma(amount) 叠加强度，衰减与停止自动完成",
       "signals": [
         "shaking"
       ],
@@ -1193,11 +1316,14 @@
         "shaking"
       ],
       "self_test": "test_screen_shake.gd",
+      "self_test_path": "res://Features/screen_shake/test_screen_shake.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/screen_shake/test_screen_shake.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "sfx_pool",
+      "mode": "brick",
       "category": "component",
       "summary": "音效池组件：运行时创建一组 AudioStreamPlayer 轮转播放一次性音效，音调随机去重复感；忙碌簿记自管，headless 下行为确定。",
       "provides": [
@@ -1208,6 +1334,7 @@
       "entry_scene": "SfxPool.tscn",
       "scene_path": "res://Features/sfx_pool/SfxPool.tscn",
       "root_type": "Node",
+      "usage": "实例化为场景节点（建议场景根子节点）；触发方调用 play(stream)，池管理自动完成",
       "signals": [
         "played"
       ],
@@ -1229,11 +1356,14 @@
         "played"
       ],
       "self_test": "test_sfx_pool.gd",
+      "self_test_path": "res://Features/sfx_pool/test_sfx_pool.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/sfx_pool/test_sfx_pool.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "state_machine",
+      "mode": "brick",
       "category": "logic",
       "summary": "通用有限状态机：子节点即状态，转发物理帧与输入给当前状态，finished 信号或显式调用驱动切换，支持 previous 历史回退。",
       "provides": [
@@ -1244,6 +1374,7 @@
       "entry_scene": "StateMachine.tscn",
       "scene_path": "res://Features/state_machine/StateMachine.tscn",
       "root_type": "Node",
+      "usage": "实例化 StateMachine.tscn 并添加 StateNode 派生子节点（节点名即状态名）；或纯代码 add_child + start()",
       "signals": [
         "state_changed"
       ],
@@ -1271,11 +1402,14 @@
         "state_changed"
       ],
       "self_test": "test_state_machine.gd",
+      "self_test_path": "res://Features/state_machine/test_state_machine.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/state_machine/test_state_machine.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "stun",
+      "mode": "brick",
       "category": "component",
       "summary": "眩晕/硬直组件：暂停宿主 CharacterBody2D 物理一段时长后自动恢复；受击触发与 API 触发可并存。",
       "provides": [
@@ -1289,6 +1423,7 @@
       "entry_scene": "Stun.tscn",
       "scene_path": "res://Features/stun/Stun.tscn",
       "root_type": "CharacterBody2D",
+      "usage": "实例化为 CharacterBody2D 实体的子节点；被动触发配置 stun_on_hit=true，主动触发调用 stun(duration)；与 Health / ContactDamage / ChaseMovement 同层组合（Siege Gate 模式）",
       "signals": [
         "stunned"
       ],
@@ -1313,11 +1448,14 @@
         "stunned"
       ],
       "self_test": "test_stun.gd",
+      "self_test_path": "res://Features/stun/test_stun.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/stun/test_stun.gd",
       "composable": true,
       "not_composable_reasons": []
     },
     {
       "id": "trigger_switch",
+      "mode": "brick",
       "category": "interactive",
       "summary": "触发开关：目标组实体进入触发范围后改变自身状态并广播 activated(bool)；Latching/Repeat/Toggle 三模式。",
       "provides": [
@@ -1329,6 +1467,7 @@
       "entry_scene": "trigger_switch.tscn",
       "scene_path": "res://Features/trigger_switch/trigger_switch.tscn",
       "root_type": "Area2D",
+      "usage": "实例化到场景中；同节点下添加 CollisionShape2D；activated 直连目标（如 OpenableDoor.set_open）；重开场景时调用 reset()",
       "signals": [
         "activated"
       ],
@@ -1352,9 +1491,23 @@
         "activated"
       ],
       "self_test": "test_trigger_switch.gd",
+      "self_test_path": "res://Features/trigger_switch/test_trigger_switch.gd",
+      "self_test_command": "godot --headless --path . -s res://Features/trigger_switch/test_trigger_switch.gd",
       "composable": true,
       "not_composable_reasons": []
     }
+  ],
+  "snippets": [
+    "anima_behaviour",
+    "attribute_editor",
+    "audio_player_pool",
+    "blackboard",
+    "clean_copy",
+    "editor_tooling_ply_vertices",
+    "flying_letter",
+    "pedestal_interaction",
+    "pickable_audio",
+    "save_load_versionprovider"
   ],
   "dangling_requires": {}
 }

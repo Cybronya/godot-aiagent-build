@@ -6,16 +6,24 @@
 用最小成功判定（加载 + 节点存在 + 方法/属性/信号/组计数）验收。
 
 命令：
-    python tools/godot_lego.py index    # 生成 Features/LEGO.md + .ai/context/lego_index.json
-    python tools/godot_lego.py build    # lego/*.yaml → Scenes/lego/*.tscn + lego_manifest.json
-    python tools/godot_lego.py test     # 跑 Tests/lego/lego_world.gd（所有世界同时）
-    python tools/godot_lego.py all      # index + build + test
+    python tools/godot_lego.py index     # 生成 Features/LEGO.md + lego_index.json
+                                         # 以及 Features/SNIPPETS.md + snippet_index.json
+    python tools/godot_lego.py build     # lego/*.yaml → Scenes/lego/*.tscn + lego_manifest.json
+    python tools/godot_lego.py test      # 跑 Tests/lego/lego_world.gd（所有世界同时）
+    python tools/godot_lego.py snippets  # 逐个跑知识点自测（PASS/FAIL，不测组合）
+    python tools/godot_lego.py all       # index + build + test（不含 snippets，保持快）
+
+三档形态（不硬把代码片段伪装成积木）：
+- brick   积木：有入口场景 + template.yaml，可被配方引用，参加联合测试。
+- snippet 知识点：只有脚本（静态类 / Resource / 需宿主挂载的 Node），
+          不进配方、不生成场景，只保留 usage 一行 + 自测命令，按需复制复用。
+          它不测「能不能插进乐高」，但必须测「自己还能不能跑」，否则半年后不可信。
+- 其余（编辑器工具、别人的业务耦合）不属于本工具管理，应当删除或归档。
 
 边界：
 - 本工具是「组合与验收」层，不重新定义 Feature 契约；Source of Truth 仍是
   Features/<id>/feature.yaml + 入口场景。
-- 配方只能引用有入口场景 + template.yaml 的 Feature；没有的砖块会明确报错，
-  提示先抽象成 Feature（自学习产物必须人工抽象后才能进入组合）。
+- 配方只能引用有入口场景 + template.yaml 的 Feature；知识点会被明确拒绝并提示原因。
 """
 
 import argparse
@@ -40,16 +48,33 @@ SCENE_DIR = os.path.join(ROOT, "Scenes", "lego")
 MANIFEST_PATH = os.path.join(SCENE_DIR, "lego_manifest.json")
 TOOL_INDEX = os.path.join(CONTEXT_DIR, "lego_index.json")
 HUMAN_INDEX = os.path.join(FEATURES_DIR, "LEGO.md")
+SNIPPET_INDEX = os.path.join(CONTEXT_DIR, "snippet_index.json")
+SNIPPET_DOC = os.path.join(FEATURES_DIR, "SNIPPETS.md")
 RUNNER = "res://Tests/lego/lego_world.gd"
+
+MODE_BRICK = "brick"
+MODE_SNIPPET = "snippet"
 
 ID_RE = re.compile(r"^[a-z][a-z0-9_]*$")
 NODE_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 PROP_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 
 
+def _now():
+    return datetime.now(timezone.utc).isoformat()
+
+
 def read_yaml(path):
     with open(path, "r", encoding="utf-8") as fh:
         return yaml.safe_load(fh) or {}
+
+
+def _read_json(path):
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return json.load(fh) or {}
+    except (OSError, ValueError):
+        return {}
 
 
 def _root_type_of_scene(path):
@@ -63,7 +88,7 @@ def _root_type_of_scene(path):
 
 
 def scan_bricks():
-    """从 feature.yaml + template.yaml 推导每块积木的插槽。"""
+    """从 feature.yaml + template.yaml 推导每块积木的插槽与形态。"""
     bricks = {}
     for feature_id in sorted(os.listdir(FEATURES_DIR)):
         feature_dir = os.path.join(FEATURES_DIR, feature_id)
@@ -83,7 +108,8 @@ def scan_bricks():
                 template = read_yaml(template_path)
             except Exception as exc:  # noqa: BLE001
                 print("WARN: 无法解析 %s: %s" % (template_path, exc))
-        entry = (meta.get("composition") or {}).get("entry_scene") or ""
+        composition = meta.get("composition") or {}
+        entry = composition.get("entry_scene") or ""
         entry_abs = os.path.join(feature_dir, entry) if entry else ""
         entry_exists = bool(entry) and os.path.exists(entry_abs)
         root_type = (
@@ -100,8 +126,18 @@ def scan_bricks():
             reasons.append("无入口场景")
         if not template:
             reasons.append("无 template.yaml")
+        # 形态：显式 mode 优先（可把完整积木降级为知识点），否则按可否组合推断。
+        explicit_mode = str(composition.get("mode") or "").strip().lower()
+        if explicit_mode == MODE_SNIPPET:
+            mode = MODE_SNIPPET
+        else:
+            mode = MODE_BRICK if composable else MODE_SNIPPET
+        if explicit_mode == MODE_BRICK and not composable:
+            print("WARN: %s 声明 mode=brick 但缺入口场景/template.yaml，按 snippet 处理" % bid)
+        self_test = validation.get("self_test", "") or ""
         bricks[bid] = {
             "id": bid,
+            "mode": mode,
             "category": meta.get("category", ""),
             "summary": meta.get("summary", ""),
             "provides": list(meta.get("provides") or []),
@@ -109,6 +145,7 @@ def scan_bricks():
             "entry_scene": entry,
             "scene_path": ("res://Features/%s/%s" % (bid, entry)) if entry_exists else "",
             "root_type": root_type,
+            "usage": composition.get("usage", "") or "",
             "signals": [s.get("name") if isinstance(s, dict) else s
                         for s in (interfaces.get("signals") or [])],
             "methods": [m.get("name") if isinstance(m, dict) else m
@@ -119,11 +156,102 @@ def scan_bricks():
             "conflicts": list(relations.get("conflicts") or []),
             "required_nodes": list(((template.get("validation") or {}).get("required_nodes")) or []),
             "template_signals": list(((template.get("interfaces") or {}).get("signals")) or []),
-            "self_test": validation.get("self_test", ""),
+            "self_test": self_test,
+            "self_test_path": ("res://Features/%s/%s" % (bid, self_test)) if self_test else "",
+            "self_test_command": validation.get("command", "") or "",
             "composable": composable,
             "not_composable_reasons": reasons,
         }
     return bricks
+
+
+def _brick_rows(bricks):
+    return sorted(bricks.values(), key=lambda b: b["id"])
+
+
+def _snippet_payload(bricks):
+    snippets = [b for b in _brick_rows(bricks) if b["mode"] == MODE_SNIPPET]
+    return {
+        "schema": "lego_snippets/v1",
+        "generated_at": _now(),
+        "note": "知识点不参与组合、不生成场景；只保证 usage 可直接复用、自测可跑通。",
+        "counts": {"snippets": len(snippets)},
+        "snippets": [{
+            "id": b["id"],
+            "category": b["category"],
+            "summary": b["summary"],
+            "provides": b["provides"],
+            "requires": b["requires"],
+            "usage": b["usage"],
+            "self_test": b["self_test"],
+            "self_test_command": b["self_test_command"],
+            "why_not_brick": b["not_composable_reasons"],
+        } for b in snippets],
+    }
+
+
+def _write_snippet_index(payload):
+    """写 snippet_index.json；保留上一次 snippets 自测结果，避免 index 抹掉记录。"""
+    if not isinstance(payload.get("snippet_check"), dict):
+        prev = _read_json(SNIPPET_INDEX)
+        if isinstance(prev.get("snippet_check"), dict):
+            payload["snippet_check"] = prev["snippet_check"]
+    os.makedirs(CONTEXT_DIR, exist_ok=True)
+    with open(SNIPPET_INDEX, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    _write_snippet_doc(payload)
+
+
+def _write_snippet_doc(payload):
+    check = payload.get("snippet_check") or {}
+    passed = set(check.get("passed") or [])
+    failed = set(check.get("failed") or [])
+    lines = [
+        "# LEGO 知识点目录（自动生成）",
+        "",
+        "由 `python tools/godot_lego.py index` 生成，Source of Truth 是各 "
+        "`Features/<id>/feature.yaml`。",
+        "",
+        "这些是**知识点（snippet）而不是积木**：没有入口场景 / `template.yaml`，"
+        "不能进 `lego/*.yaml` 配方，也不会生成场景。用法是：需要时按 `usage` 一行"
+        "把代码搬进当前 Feature，然后按本项目约定改造。",
+        "",
+        "它们不测「能否插进乐高」，但**测「自己还能不能跑」**："
+        "`python tools/godot_lego.py snippets`。",
+        "",
+        "| id | 类别 | 一句话用途 | 提供能力 | 依赖 | 自测 |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    for item in payload.get("snippets") or []:
+        if item["id"] in failed:
+            state = "❌ 失败"
+        elif item["id"] in passed:
+            state = "✅ 通过"
+        else:
+            state = "未测"
+        usage = (item.get("usage") or item.get("summary") or "-").replace("|", "\\|")
+        lines.append("| `%s` | %s | %s | %s | %s | %s |" % (
+            item["id"],
+            item.get("category") or "-",
+            usage,
+            ", ".join(item.get("provides") or []) or "-",
+            ", ".join(item.get("requires") or []) or "-",
+            state,
+        ))
+    lines += ["", "## 统计", ""]
+    lines.append("- 知识点：%d" % (payload.get("counts") or {}).get("snippets", 0))
+    if check.get("checked_at"):
+        lines.append("- 最近自测：%s（passed %d / failed %d）" % (
+            check["checked_at"], len(passed), len(failed)))
+    not_brick = [i for i in (payload.get("snippets") or []) if not i["id"] in passed]
+    if not_brick:
+        lines += ["", "## 待验证（先跑一次 snippets，再决定留或删）", ""]
+        for item in not_brick:
+            lines.append("- `%s`：%s" % (
+                item["id"], "、".join(item.get("why_not_brick") or []) or "-"))
+    with open(SNIPPET_DOC, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
 
 
 def cmd_index(_args):
@@ -138,19 +266,21 @@ def cmd_index(_args):
         if missing:
             dangling[brick["id"]] = missing
 
-    composable = [b for b in bricks.values() if b["composable"]]
-    blocked = [b for b in bricks.values() if not b["composable"]]
+    brick_list = [b for b in bricks.values() if b["mode"] == MODE_BRICK]
+    snippet_list = [b for b in bricks.values() if b["mode"] == MODE_SNIPPET]
     payload = {
         "schema": "lego_bricks/v1",
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": _now(),
         "counts": {
             "bricks": len(bricks),
-            "composable": len(composable),
-            "blocked": len(blocked),
+            "composable": len(brick_list),
+            "blocked": len(snippet_list),
+            "snippets": len(snippet_list),
             "recipes": len([f for f in os.listdir(RECIPE_DIR)
                             if f.endswith((".yaml", ".yml"))]) if os.path.isdir(RECIPE_DIR) else 0,
         },
-        "bricks": sorted(bricks.values(), key=lambda b: b["id"]),
+        "bricks": _brick_rows(bricks),
+        "snippets": [b["id"] for b in _brick_rows(bricks) if b["mode"] == MODE_SNIPPET],
         "dangling_requires": dangling,
     }
     os.makedirs(CONTEXT_DIR, exist_ok=True)
@@ -167,25 +297,26 @@ def cmd_index(_args):
         "组合方式：在 `lego/<recipe>.yaml` 里按 `id` 选择积木并覆写导出属性，"
         "然后 `python tools/godot_lego.py build && python tools/godot_lego.py test`。",
         "",
+        "没有入口场景 / `template.yaml` 的 Feature 是**知识点**，不在这张表里，"
+        "见 [SNIPPETS.md](SNIPPETS.md)。",
+        "",
         "| id | 类别 | 根类型 | 信号 | 依赖 | 可组合 |",
         "| --- | --- | --- | --- | --- | --- |",
     ]
-    for brick in sorted(bricks.values(), key=lambda b: (not b["composable"], b["id"])):
+    for brick in _brick_rows(bricks):
+        if brick["mode"] != MODE_BRICK:
+            continue
         lines.append("| `%s` | %s | %s | %s | %s | %s |" % (
             brick["id"],
             brick["category"] or "-",
             brick["root_type"] or "-",
             ", ".join(brick["template_signals"] or brick["signals"]) or "-",
             ", ".join(brick["requires"]) or "-",
-            "✅" if brick["composable"] else "❌ " + "、".join(brick["not_composable_reasons"]),
+            "✅",
         ))
     lines += ["", "## 统计", ""]
-    lines.append("- 积木：%d（可组合 %d / 待抽象 %d）" % (
-        payload["counts"]["bricks"], payload["counts"]["composable"], payload["counts"]["blocked"]))
-    if blocked:
-        lines += ["", "## 待抽象（不可进入组合配方）", ""]
-        for brick in blocked:
-            lines.append("- `%s`：%s" % (brick["id"], "、".join(brick["not_composable_reasons"])))
+    lines.append("- 积木：%d（可组合 %d）" % (len(bricks), len(brick_list)))
+    lines.append("- 知识点（snippet，不进配方）：%d —— 见 SNIPPETS.md" % len(snippet_list))
     if dangling:
         lines += ["", "## 依赖悬空（需补齐 provides 或删除引用）", ""]
         for bid, missing in sorted(dangling.items()):
@@ -193,11 +324,14 @@ def cmd_index(_args):
     with open(HUMAN_INDEX, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
-    print("LEGO INDEX: %d bricks (%d composable, %d blocked), recipes=%d" % (
-        payload["counts"]["bricks"], payload["counts"]["composable"],
-        payload["counts"]["blocked"], payload["counts"]["recipes"]))
-    if blocked:
-        print("  blocked: " + ", ".join(b["id"] for b in blocked))
+    _write_snippet_index(_snippet_payload(bricks))
+
+    print("LEGO INDEX: %d features (%d bricks, %d snippets), recipes=%d" % (
+        payload["counts"]["bricks"], len(brick_list), len(snippet_list),
+        payload["counts"]["recipes"]))
+    if snippet_list:
+        print("  snippets: " + ", ".join(b["id"] for b in _brick_rows(bricks)
+                                        if b["mode"] == MODE_SNIPPET))
     if dangling:
         print("  dangling requires: " + ", ".join(sorted(dangling)))
     return 0
@@ -248,9 +382,11 @@ def _validate_recipe(recipe, bricks):
             errors.append("%s: 未知积木 %s" % (rid, bid))
             continue
         brick = bricks[bid]
-        if not brick["composable"]:
-            errors.append("%s: 积木 %s 不可组合（%s），先抽象成 Feature" % (
-                rid, bid, "、".join(brick["not_composable_reasons"])))
+        if brick["mode"] != MODE_BRICK:
+            errors.append("%s: %s 是知识点(snippet)不是积木（%s），不能进配方；"
+                          "按 Features/SNIPPETS.md 的 usage 直接复用，"
+                          "或补齐入口场景 + template.yaml 升级为积木" % (
+                              rid, bid, "、".join(brick["not_composable_reasons"])))
         node = item.get("node") or bid
         if not NODE_RE.match(node):
             errors.append("%s: 非法节点名 %s" % (rid, node))
@@ -333,7 +469,7 @@ def build(only=None, quiet=False):
         return 1
     manifest = {
         "schema": "lego_worlds/v1",
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": _now(),
         "worlds": worlds,
     }
     with open(MANIFEST_PATH, "w", encoding="utf-8") as fh:
@@ -368,6 +504,66 @@ def cmd_test(args):
     return 0
 
 
+def cmd_snippets(args):
+    """逐个跑知识点自测：不验组合，只验「这段代码自己还能跑」。"""
+    bricks = scan_bricks()
+    only = set(getattr(args, "id", None) or [])
+    snippets = [b for b in _brick_rows(bricks)
+                if b["mode"] == MODE_SNIPPET and (not only or b["id"] in only)]
+    if not snippets:
+        print("FAIL: 没有匹配的知识点", file=sys.stderr)
+        return 1
+    godot = os.environ.get("GODOT_BIN", "godot")
+    timeout = int(getattr(args, "timeout", 180) or 180)
+    passed, failed, skipped = [], [], []
+    for brick in snippets:
+        bid = brick["id"]
+        if not brick["self_test_path"]:
+            print("SKIP snippet %s（feature.yaml 没有 validation.self_test）" % bid)
+            skipped.append(bid)
+            continue
+        command = [godot, "--headless", "--path", ROOT, "-s", brick["self_test_path"]]
+        try:
+            proc = subprocess.run(command, cwd=ROOT, capture_output=True,
+                                  text=True, timeout=timeout)
+            output = (proc.stdout or "") + (proc.stderr or "")
+            ok = proc.returncode == 0
+        except subprocess.TimeoutExpired:
+            proc, output, ok = None, "", False
+        except OSError as exc:
+            print("FAIL snippet %s: 无法执行 %s (%s)" % (bid, godot, exc), file=sys.stderr)
+            failed.append(bid)
+            continue
+        if ok:
+            print("PASS snippet %s" % bid)
+            passed.append(bid)
+        else:
+            code = "timeout" if proc is None else "exit=%d" % proc.returncode
+            print("FAIL snippet %s (%s)" % (bid, code))
+            tail = [ln for ln in output.splitlines() if ln.strip()][-8:]
+            for line in tail:
+                print("    " + line.rstrip())
+            failed.append(bid)
+
+    payload = _snippet_payload(bricks)
+    payload["snippet_check"] = {
+        "checked_at": _now(),
+        "godot": godot,
+        "passed": passed,
+        "failed": failed,
+        "skipped": skipped,
+    }
+    _write_snippet_index(payload)
+
+    total = len(passed) + len(failed)
+    print("SNIPPET SUMMARY: %d/%d passed" % (len(passed), total))
+    if failed:
+        print("STALE: " + ", ".join(failed), file=sys.stderr)
+        return 1
+    print("SNIPPET TEST PASS (exit 0)")
+    return 0
+
+
 def cmd_all(args):
     code = cmd_index(args)
     if code:
@@ -382,15 +578,21 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Godot Feature 乐高组合与联合验证")
     sub = parser.add_subparsers(dest="command", required=True)
     for name, handler, help_text in (
-        ("index", cmd_index, "生成积木目录"),
+        ("index", cmd_index, "生成积木目录 + 知识点目录"),
         ("build", cmd_build, "配方 → 场景 + 测试清单"),
         ("test", cmd_test, "单进程联合测试"),
-        ("all", cmd_all, "index + build + test"),
+        ("snippets", cmd_snippets, "知识点自测（只验自洽，不验组合）"),
+        ("all", cmd_all, "index + build + test（不含 snippets）"),
     ):
         p = sub.add_parser(name, help=help_text)
         p.add_argument("--recipe", action="append", default=[],
                        help="只处理指定配方 id（可重复）")
         p.set_defaults(func=handler)
+        if name == "snippets":
+            p.add_argument("--id", action="append", default=[],
+                           help="只测指定知识点 id（可重复）")
+            p.add_argument("--timeout", type=int, default=180,
+                           help="单个知识点自测超时秒数（默认 180）")
     args = parser.parse_args(argv)
     return args.func(args)
 

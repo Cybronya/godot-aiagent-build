@@ -254,11 +254,13 @@ export GODOT_BIN=$HOME/work/godot
 ~/py311/bin/python3 tools/godot_lego.py index   # 积木目录（可组合 / 待抽象 / 依赖悬空）
 ~/py311/bin/python3 tools/godot_lego.py build   # 配方 → 场景 + 测试清单
 ~/py311/bin/python3 tools/godot_lego.py test    # 单进程联合测试
-~/py311/bin/python3 tools/godot_lego.py all
+~/py311/bin/python3 tools/godot_lego.py snippets # 知识点自测（只验自洽，不验组合）
+~/py311/bin/python3 tools/godot_lego.py all     # index + build + test（不含 snippets）
 ```
 
-- `index` 输出 `Features/LEGO.md`（人读）与 `.ai/context/lego_index.json`（机器读）；
-  没有入口场景 / `template.yaml` 的 Feature 标记为 **blocked**，不能进配方。
+- `index` 输出 `Features/LEGO.md`（积木，人读）、`.ai/context/lego_index.json`（机器读），
+  以及 `Features/SNIPPETS.md` + `.ai/context/snippet_index.json`（知识点）。
+  没有入口场景 / `template.yaml` 的 Feature 是 **snippet（知识点）**，不能进配方。
 - `build` 只为可组合积木生成 `[node ... instance=ExtResource]`，不改写任何 Feature 源码。
 - `test` 在一个 headless 进程里同时加载全部世界（x 偏移 800×index 隔离），
   每世界按自己的 `frames` 冻结，再做最小成功判定：
@@ -288,6 +290,24 @@ checks:
   - {type: group, group: lego_spawned, count: 1}
 ```
 
+## 积木与知识点（两种形态，别硬造场景）
+
+不是所有学来的代码都该做成积木；强行给静态类/Resource 建场景只会污染积木目录的可信度。
+
+| 形态 | 条件 | 进配方 | 验证到哪一步 |
+| --- | --- | --- | --- |
+| `brick` 积木 | 有入口场景 + `template.yaml` | ✅ | 自测 + `lego` 联合最小判定 |
+| `snippet` 知识点 | 只有脚本（静态类 / Resource / 需宿主挂载的 Node） | ❌ | 只跑 `validation.self_test` |
+
+- 知识点的用途是**按需复制**：`Features/SNIPPETS.md` 每条给出 `usage` 一行，
+  需要时把思路搬进当前 Feature，再按本项目约定改造。
+- 它不测「能不能插进乐高」，但必须测「自己还能不能跑」，否则半年后不可信：
+  `godot_lego.py snippets` 逐个执行，失败者标 `STALE`。
+- 编辑器工具（如 `editor_tooling_ply_vertices`）、带他人业务耦合的片段，
+  不属于这两类，应当归档或删除，不要为了凑数造积木。
+- 形态可显式声明：`feature.yaml` 的 `composition.mode: brick | snippet`；
+  省略时按「有无入口场景」自动推断。
+
 ## 扩充流程（每块新积木）
 
 1. `index` 看缺口与 blocked 清单，优先补最常用的能力。
@@ -299,7 +319,8 @@ checks:
 ## 已知边界
 
 - 联合测试是**最小成功判定**：加载、节点、数值、信号、组计数；不替代各 Feature 的完整自测。
-- 配方只能组合有入口场景的积木；机械升级产物（空接口、无场景）必须先抽象。
+- 配方只能组合有入口场景的积木；机械升级产物（空接口、无场景）先当知识点收下
+  （`Features/SNIPPETS.md`），用够三次再抽象成积木。
 - 世界隔离靠坐标与 `process_mode` 冻结；需要真实物理互动的世界要留足帧预算。
 
 
