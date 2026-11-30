@@ -42,4 +42,5 @@ python .ai/skills/foundation/godot-official-docs/tools/update_docs.py --from-sou
 ## 更多说明
 
 - Art Asset 管理 skill 的使用说明：`.ai/tools/godot-art-assets/README.md`
+- 外网美术素材采集链（OpenGameArt 抓取 / 台账 / 盘点 / 整理）：`.ai/tools/art_collector/README.md`
 - 项目当前进度与实验记录：`.ai/context/WORK_STATE.md`、`.ai/memory/HISTORY.md`

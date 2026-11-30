@@ -68,6 +68,9 @@ skills:
   - id: godot-art-assets
     path: ../skills/engineering/godot-art-assets
 
+  - id: art-sourcing
+    path: ../skills/engineering/art-sourcing
+
   - id: runtime-playtest
     path: ../skills/quality/runtime-playtest
 
