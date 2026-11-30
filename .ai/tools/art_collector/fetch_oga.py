@@ -344,6 +344,22 @@ def parse(page: str) -> dict:
         ).replace("\xa0", " ")
         notice = re.sub(r"\s+", " ", notice).strip()
 
+    # Page taxonomy: art type + tags let every downloaded file be identified
+    # before any vision pass, and drive tag-based search later.
+    art_type = ""
+    m = re.search(
+        r'field-name-field-art-type.{0,400}?property="rdfs:label skos:prefLabel"[^>]*>(.*?)</a>',
+        page, re.S,
+    )
+    if m:
+        art_type = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+
+    tags = sorted({
+        html.unescape(re.sub(r"<[^>]+>", "", tag)).strip()
+        for tag in re.findall(r'field_art_tags_tid=[^"]*"[^>]*>(.*?)</a>', page, re.S)
+        if tag.strip()
+    })
+
     return {
         "title": html.unescape(title.group(1)) if title else "",
         "author": author,
@@ -352,6 +368,8 @@ def parse(page: str) -> dict:
         "copyright_notice": notice,
         "source_url": "https://opengameart.org/content/PLACEHOLDER",
         "files": files,
+        "art_type": art_type,
+        "tags": tags,
     }
 
 

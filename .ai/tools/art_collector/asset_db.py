@@ -73,6 +73,13 @@ CREATE TABLE IF NOT EXISTS assets(
     vision_model  TEXT,
     vision_at     TEXT,
     vision_source TEXT,
+    source_pack      TEXT,
+    source_art_type  TEXT,
+    source_tags      TEXT,
+    source_url       TEXT,
+    source_author    TEXT,
+    source_license   TEXT,
+    source_notice    TEXT,
     scan_at       TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_assets_dir    ON assets(dir);
@@ -269,11 +276,44 @@ COLUMNS = [
 ]
 
 
+SOURCE_COLUMNS = [("source_pack", "TEXT"), ("source_art_type", "TEXT"),
+                  ("source_tags", "TEXT"), ("source_url", "TEXT"),
+                  ("source_author", "TEXT"), ("source_license", "TEXT"),
+                  ("source_notice", "TEXT")]
+
+# Library path fragment -> OpenGameArt pack slug (its source.json holds the page metadata).
+PACK_PATTERNS = [
+    ("tileset/dungeon_crawl", "dungeon-crawl-32x32-tiles"),
+    ("tiles_dcss", "dungeon-crawl-32x32-tiles"),
+    ("icons/rpg", "700-rpg-icons"),
+    ("dawnlike", "dawnlike-16x16-universal-rogue-like-tileset-v181"),
+    ("tiny16", "tiny-16-basic"),
+    ("zelda", "zelda-like-tilesets-and-sprites"),
+    ("forest_knight", "a-platformer-in-the-forest"),
+]
+
+
+def pack_for(rel: str) -> str | None:
+    low = rel.lower()
+    for needle, slug in PACK_PATTERNS:
+        if needle in low:
+            return slug
+    return None
+
+
+def _migrate(con: sqlite3.Connection) -> None:
+    have = {row[1] for row in con.execute("PRAGMA table_info(assets)")}
+    for col, typ in SOURCE_COLUMNS:
+        if col not in have:
+            con.execute("ALTER TABLE assets ADD COLUMN {0} {1}".format(col, typ))
+
+
 def connect(db: Path) -> sqlite3.Connection:
     db.parent.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(db)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
+    _migrate(con)
     con.execute("INSERT OR REPLACE INTO meta(key, value) VALUES('schema_version', '1')")
     return con
 
@@ -369,6 +409,60 @@ def cmd_label(args) -> int:
     return 0
 
 
+def cmd_backfill_meta(args) -> int:
+    """Attach OpenGameArt page metadata (art type, tags, author, licence) to assets.
+
+    The page is parsed at download time; this spreads that metadata over every
+    file of the pack, so each record carries a default label before any vision
+    pass and licences become per-file queryable.
+    """
+    src = Path(args.source_root).expanduser()
+    con = connect(Path(args.db))
+    packs = {}
+    for pack_dir in sorted(p for p in src.iterdir() if p.is_dir()):
+        sj = pack_dir / "source.json"
+        if not sj.exists():
+            continue
+        meta = json.loads(sj.read_text(encoding="utf-8"))
+        if args.refetch:
+            try:
+                import fetch_oga
+                fresh = fetch_oga.parse(fetch_oga.get(meta["source_url"]))
+                for key in ("title", "author", "licenses", "copyright_notice", "art_type", "tags"):
+                    if fresh.get(key):
+                        meta[key] = fresh[key]
+                sj.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
+                print("refetched {0}: art_type={1}, tags={2}".format(
+                    pack_dir.name, meta.get("art_type") or "-", len(meta.get("tags") or [])))
+            except Exception as exc:  # noqa: BLE001 - keep stored metadata on failure
+                print("refetch failed for {0}: {1}".format(pack_dir.name, exc), file=sys.stderr)
+        packs[pack_dir.name] = meta
+
+    stats, unmatched = {}, 0
+    for rid, rel in con.execute("SELECT id, rel_path FROM assets").fetchall():
+        slug = pack_for(rel)
+        meta = packs.get(slug or "")
+        if not meta:
+            unmatched += 1
+            continue
+        con.execute(
+            "UPDATE assets SET source_pack=?, source_art_type=?, source_tags=?, "
+            "source_url=?, source_author=?, source_license=?, source_notice=? WHERE id=?",
+            (slug, meta.get("art_type") or "",
+             json.dumps(meta.get("tags") or [], ensure_ascii=False),
+             meta.get("source_url") or "", meta.get("author") or "",
+             ", ".join(meta.get("licenses") or []),
+             (meta.get("copyright_notice") or "")[:400], rid))
+        stats[slug] = stats.get(slug, 0) + 1
+    con.commit()
+    for slug, n in sorted(stats.items(), key=lambda kv: -kv[1]):
+        print("  {0:<52} {1}".format(slug, n))
+    total = con.execute("SELECT COUNT(*) FROM assets").fetchone()[0]
+    print("source metadata attached: {0}/{1} (unmapped {2})".format(
+        sum(stats.values()), total, unmatched))
+    return 0
+
+
 def cmd_reclassify(args) -> int:
     """Re-run the path rules without touching pixels (fast after rule edits)."""
     con = connect(Path(args.db))
@@ -450,8 +544,12 @@ def _fmt_row(r) -> str:
     else:
         lay = "单张"
     vision = r["vision_label"] or "-"
-    return "{0}\n    {1} {2} | {3} | {4} | 视觉: {5}\n    {6}".format(
-        r["rel_path"], size, r["format"], r["kind"], lay, vision,
+    src = ""
+    keys = r.keys()
+    if "source_pack" in keys and r["source_pack"]:
+        src = " | 来源: {0} ({1})".format(r["source_pack"], r["source_art_type"] or "?")
+    return "{0}\n    {1} {2} | {3} | {4} | 视觉: {5}{6}\n    {7}".format(
+        r["rel_path"], size, r["format"], r["kind"], lay, vision, src,
         r["vision_desc"] or r["auto_desc"])
 
 
@@ -462,8 +560,9 @@ def cmd_query(args) -> int:
     if args.text:
         like = "%{0}%".format(args.text)
         sql += (" AND (rel_path LIKE ? OR subject LIKE ? OR auto_desc LIKE ?"
-                " OR vision_label LIKE ? OR vision_desc LIKE ? OR vision_tags LIKE ?)")
-        params += [like] * 6
+                " OR vision_label LIKE ? OR vision_desc LIKE ? OR vision_tags LIKE ?"
+                " OR source_tags LIKE ? OR source_pack LIKE ? OR source_author LIKE ?)")
+        params += [like] * 9
     for col, val in (("kind", args.kind), ("layout", args.layout),
                      ("category", args.category), ("pack", args.pack)):
         if val:
@@ -536,6 +635,13 @@ def main() -> int:
     p.add_argument("--db", default=str(LIBRARY / "art_assets.db"))
     p.add_argument("--json", required=True)
     p.set_defaults(func=cmd_label)
+
+    p = sub.add_parser("backfill-meta", help="attach OGA page metadata")
+    p.add_argument("--db", default=str(LIBRARY / "art_assets.db"))
+    p.add_argument("--source-root", default=os.environ.get(
+        "ART_SOURCE_ROOT", str(LIBRARY.parent / "art-source")))
+    p.add_argument("--refetch", action="store_true")
+    p.set_defaults(func=cmd_backfill_meta)
 
     p = sub.add_parser("reclassify", help="re-run path rules only")
     p.add_argument("--db", default=str(LIBRARY / "art_assets.db"))

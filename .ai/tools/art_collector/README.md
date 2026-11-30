@@ -7,7 +7,7 @@
 流水线：
 
 ```text
-list_search / fetch_oga  →  art-source（暂存区 + 下载台账）
+list_search / fetch_oga  →  art-source（暂存区 + 下载台账 + 页面元数据）
                                   ↓
 analyze_assets            →  inventory.json / INVENTORY.md
                                   ↓
@@ -61,7 +61,7 @@ export GODOT_PROJECT_ROOT=~/work/game
 | `apply_plan.py` | 执行整理方案，默认干跑 | `--execute` 真正落盘，`--keep-staging` 保留暂存文件 |
 | `slice_sheet.py` | 自动检测图集网格并切帧 | `DETECT <sheet>` 检测；`SPRITEFRAMES` / `PACK` 等模式切分 |
 | `preview_sheet.py` | 生成带标注的图集预览图 | `--cell --cols --scale --out` |
-| `asset_db.py` | 素材库 SQLite 索引：尺寸/结构/用途 + 视觉标签，增量扫描与检索 | `init` / `scan` / `label` / `propagate` / `reclassify` / `query` / `report`，`--db` |
+| `asset_db.py` | 素材库 SQLite 索引：尺寸/结构/用途 + 视觉标签 + 来源元数据，增量扫描与检索 | `init` / `scan` / `label` / `propagate` / `reclassify` / `backfill-meta` / `query` / `report`，`--db` |
 
 ## 素材数据库（asset_db.py）
 
@@ -85,17 +85,20 @@ python .ai/tools/art_collector/asset_db.py report --db ~/work/art-library/art_as
 | 结构 | `layout` `cell_w` `cell_h` `cols` `rows` `tile_count` `frames` | 单张 / 图集网格 / 序列图 / 动图 |
 | 语义 | `category` `pack` `kind` `subject` `auto_desc` | 体裁、所属包、类型、自动生成的用途说明 |
 | 视觉 | `vision_label` `vision_desc` `vision_tags` `vision_source` | 视觉识别结论与来源 |
+| 来源 | `source_pack` `source_art_type` `source_tags` `source_url` `source_author` `source_license` `source_notice` | OpenGameArt 页面元数据，下载时抓取、按包回填 |
 
 - `layout`：`single` 单张图片、`grid` 图集网格、`rows` 多行序列图、`animation` 动图（GIF 帧数）。
 - `vision_source`：`image` 表示实际看过这张图；`family:dir` / `family:pack` / `family:kind` 表示按同目录 / 同包同类型 / 同类型继承，来源可追溯。
 - `scan` 按 mtime + 字节数增量：新增下载只分析新文件，已有视觉标签不会被覆盖。
 - `reclassify` 只重跑路径规则（改 `KIND_RULES` 后用），不重新读像素。
+- `backfill-meta --refetch` 会重新抓取各包的 OGA 页面（标题 / 作者 / 许可证 / 版权声明 / Art Type / 标签）写回 `source.json` 并回填到每个文件，老包无需重新下载素材。
 
 ### 实测（2026-11-30，集群）
 
 - 9,979 条资产全部入库，0 失败；数据库 8.6 MB。
 - 结构分布：单张 9,161、图集网格 764、序列图 49、动图 5；尺寸 32×32 占 9,017 条（DCSS 瓦片）。
 - 视觉标签覆盖 9,979/9,979：38 张直接认出（图集、角色/怪物序列、地砖、图标、UI、字体、特效、参考图），其余按同目录（2,047）/同包同类型（5,671）/同类型（2,223）继承。
+- 来源元数据：9,974/9,979（5 个文件无法可靠归属到具体包，保持为空）。例：`dungeon-crawl-32x32-tiles` 9070 条、`700-rpg-icons` 789 条、`dawnlike` 102 条；标签如 `32x32`、`dungeon`、`monster`、`orthogonal`、`black and white` 可直接用于检索与许可证核查。
 
 ## 安全约束
 
