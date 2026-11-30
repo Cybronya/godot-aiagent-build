@@ -1,0 +1,819 @@
+{
+  "schema": "godot_knowledge/v1",
+  "generated_at": "2026-11-30T12:57:04Z",
+  "db": ".ai/knowledge/godot_knowledge.db",
+  "db_bytes": 24305664,
+  "nodes_total": 8847,
+  "edges_total": 35320,
+  "kinds": {
+    "code": 8570,
+    "repo": 96,
+    "capability": 87,
+    "feature": 35,
+    "genre": 27,
+    "category": 21,
+    "context": 6,
+    "recipe": 3,
+    "form": 2
+  },
+  "rels": {
+    "has_context": 11102,
+    "in_category": 8570,
+    "part_of": 8570,
+    "in_genre": 5618,
+    "duplicate_of": 686,
+    "uses_capability": 450,
+    "provides": 89,
+    "composes_with": 82,
+    "parent": 47,
+    "form_of": 35,
+    "evidence_for": 22,
+    "covers": 20,
+    "requires": 10,
+    "wires_to": 10,
+    "uses": 7,
+    "shares_capability": 2
+  },
+  "genres": [
+    {
+      "slug": "action_platformer",
+      "label": "动作平台",
+      "group": "action",
+      "code": 1604,
+      "features": 19,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attack_trigger",
+        "boolean_source",
+        "camera_feedback",
+        "character_movement",
+        "chase_behavior"
+      ]
+    },
+    {
+      "slug": "rpg",
+      "label": "角色扮演",
+      "group": "rpg",
+      "code": 992,
+      "features": 16,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attribute_validation",
+        "boolean_source",
+        "boolean_target",
+        "contact_damage_dealing",
+        "cooldown"
+      ]
+    },
+    {
+      "slug": "topdown_action",
+      "label": "俯视角动作",
+      "group": "action",
+      "code": 767,
+      "features": 20,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attack_trigger",
+        "boolean_source",
+        "boolean_target",
+        "camera_feedback",
+        "character_movement"
+      ]
+    },
+    {
+      "slug": "metroidvania",
+      "label": "银河恶魔城",
+      "group": "action",
+      "code": 509,
+      "features": 17,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "boolean_source",
+        "boolean_target",
+        "camera_feedback",
+        "contact_damage_dealing",
+        "cooldown"
+      ]
+    },
+    {
+      "slug": "roguelike",
+      "label": "Roguelike",
+      "group": "rpg",
+      "code": 410,
+      "features": 15,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attack_trigger",
+        "attribute_validation",
+        "chase_behavior",
+        "contact_damage_dealing",
+        "cooldown"
+      ]
+    },
+    {
+      "slug": "shooter",
+      "label": "射击",
+      "group": "action",
+      "code": 260,
+      "features": 14,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attack_trigger",
+        "camera_feedback",
+        "contact_damage_dealing",
+        "cooldown",
+        "damage_grace_window"
+      ]
+    },
+    {
+      "slug": "rts",
+      "label": "即时战略",
+      "group": "strategy",
+      "code": 217,
+      "features": 2,
+      "recipes": 1,
+      "capabilities": [
+        "attack_trigger",
+        "emitter_composition",
+        "projectile",
+        "ranged_attack",
+        "raycast_damage_dealing"
+      ]
+    },
+    {
+      "slug": "stealth",
+      "label": "潜行",
+      "group": "action",
+      "code": 168,
+      "features": 3,
+      "recipes": 0,
+      "capabilities": [
+        "camera_feedback",
+        "chase_behavior",
+        "patrol_movement",
+        "screen_shake",
+        "target_following",
+        "waypoint_locomotion"
+      ]
+    },
+    {
+      "slug": "party_minigame",
+      "label": "派对 / 小游戏",
+      "group": "social",
+      "code": 92,
+      "features": 1,
+      "recipes": 0,
+      "capabilities": [
+        "damage_number",
+        "experience_popup",
+        "floating_text"
+      ]
+    },
+    {
+      "slug": "rhythm",
+      "label": "音游",
+      "group": "action",
+      "code": 90,
+      "features": 1,
+      "recipes": 0,
+      "capabilities": [
+        "camera_feedback",
+        "screen_shake"
+      ]
+    },
+    {
+      "slug": "tactical_rpg",
+      "label": "战棋",
+      "group": "rpg",
+      "code": 61,
+      "features": 11,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attribute_validation",
+        "contact_damage_dealing",
+        "cooldown",
+        "damage_grace_window",
+        "damage_receiver"
+      ]
+    },
+    {
+      "slug": "board_game",
+      "label": "桌面 / 棋",
+      "group": "strategy",
+      "code": 57,
+      "features": 0,
+      "recipes": 0,
+      "capabilities": []
+    },
+    {
+      "slug": "card_game",
+      "label": "卡牌",
+      "group": "strategy",
+      "code": 43,
+      "features": 1,
+      "recipes": 0,
+      "capabilities": [
+        "attribute_validation",
+        "gameplay_attributes",
+        "stat_management"
+      ]
+    },
+    {
+      "slug": "text_adventure",
+      "label": "文字冒险",
+      "group": "narrative",
+      "code": 23,
+      "features": 0,
+      "recipes": 0,
+      "capabilities": []
+    },
+    {
+      "slug": "simulation",
+      "label": "模拟经营",
+      "group": "sim",
+      "code": 12,
+      "features": 3,
+      "recipes": 0,
+      "capabilities": [
+        "heal_source",
+        "health_display",
+        "health_visualization",
+        "node_save_protocol",
+        "save_slots",
+        "world_snapshot"
+      ]
+    },
+    {
+      "slug": "sandbox",
+      "label": "沙盒 / 建造",
+      "group": "sim",
+      "code": 12,
+      "features": 1,
+      "recipes": 0,
+      "capabilities": [
+        "node_save_protocol",
+        "save_slots",
+        "world_snapshot"
+      ]
+    },
+    {
+      "slug": "idle_clicker",
+      "label": "放置 / 点击",
+      "group": "sim",
+      "code": 8,
+      "features": 0,
+      "recipes": 0,
+      "capabilities": []
+    },
+    {
+      "slug": "strategy",
+      "label": "策略 / 4X",
+      "group": "strategy",
+      "code": 5,
+      "features": 1,
+      "recipes": 0,
+      "capabilities": [
+        "attribute_validation",
+        "gameplay_attributes",
+        "stat_management"
+      ]
+    },
+    {
+      "slug": "fighting",
+      "label": "格斗",
+      "group": "action",
+      "code": 4,
+      "features": 11,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "camera_feedback",
+        "contact_damage_dealing",
+        "cooldown",
+        "damage_grace_window",
+        "damage_receiver"
+      ]
+    },
+    {
+      "slug": "racing",
+      "label": "竞速",
+      "group": "action",
+      "code": 4,
+      "features": 2,
+      "recipes": 0,
+      "capabilities": [
+        "camera_feedback",
+        "input_driven_movement",
+        "player_control",
+        "screen_shake",
+        "character_movement"
+      ]
+    },
+    {
+      "slug": "survival",
+      "label": "生存",
+      "group": "sim",
+      "code": 1,
+      "features": 13,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "chase_behavior",
+        "contact_damage_dealing",
+        "cooldown",
+        "damage_grace_window",
+        "damage_receiver"
+      ]
+    },
+    {
+      "slug": "puzzle",
+      "label": "解谜 / 益智",
+      "group": "puzzle",
+      "code": 1,
+      "features": 5,
+      "recipes": 0,
+      "capabilities": [
+        "boolean_source",
+        "boolean_target",
+        "damage_number",
+        "door_state",
+        "experience_popup",
+        "floating_text"
+      ]
+    },
+    {
+      "slug": "horror",
+      "label": "恐怖",
+      "group": "action",
+      "code": 1,
+      "features": 3,
+      "recipes": 0,
+      "capabilities": [
+        "boolean_target",
+        "camera_feedback",
+        "chase_behavior",
+        "door_state",
+        "passage_control",
+        "screen_shake"
+      ]
+    },
+    {
+      "slug": "tower_defense",
+      "label": "塔防",
+      "group": "strategy",
+      "code": 0,
+      "features": 13,
+      "recipes": 3,
+      "capabilities": [
+        "action_lock",
+        "attack_trigger",
+        "contact_damage_dealing",
+        "cooldown",
+        "damage_grace_window",
+        "damage_receiver"
+      ]
+    },
+    {
+      "slug": "generic",
+      "label": "通用",
+      "group": "common",
+      "code": 0,
+      "features": 9,
+      "recipes": 0,
+      "capabilities": [
+        "3d_spatial_audio",
+        "and_logic",
+        "animation_trigger",
+        "audio_feedback",
+        "audio_pool",
+        "auto_animation_playback"
+      ]
+    },
+    {
+      "slug": "visual_novel",
+      "label": "视觉小说",
+      "group": "narrative",
+      "code": 0,
+      "features": 2,
+      "recipes": 0,
+      "capabilities": [
+        "damage_number",
+        "experience_popup",
+        "floating_text",
+        "node_save_protocol",
+        "save_slots",
+        "world_snapshot"
+      ]
+    },
+    {
+      "slug": "sports",
+      "label": "体育",
+      "group": "action",
+      "code": 0,
+      "features": 1,
+      "recipes": 0,
+      "capabilities": [
+        "camera_feedback",
+        "screen_shake"
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "consumable_pickup",
+      "features": 2
+    },
+    {
+      "id": "character_movement",
+      "features": 2
+    },
+    {
+      "id": "world_snapshot",
+      "features": 1
+    },
+    {
+      "id": "waypoint_locomotion",
+      "features": 1
+    },
+    {
+      "id": "volume_fade",
+      "features": 1
+    },
+    {
+      "id": "versionprovider",
+      "features": 1
+    },
+    {
+      "id": "velocity_volume_attenuation",
+      "features": 1
+    },
+    {
+      "id": "trigger_event",
+      "features": 1
+    },
+    {
+      "id": "toggle_source",
+      "features": 1
+    },
+    {
+      "id": "target_following",
+      "features": 1
+    },
+    {
+      "id": "stun_state",
+      "features": 1
+    },
+    {
+      "id": "string_replacement_map",
+      "features": 1
+    },
+    {
+      "id": "state_switching",
+      "features": 1
+    },
+    {
+      "id": "state_history_backtrack",
+      "features": 1
+    },
+    {
+      "id": "stat_management",
+      "features": 1
+    },
+    {
+      "id": "shared_data_store",
+      "features": 1
+    },
+    {
+      "id": "sfx_pool",
+      "features": 1
+    },
+    {
+      "id": "sfx_playback",
+      "features": 1
+    },
+    {
+      "id": "screen_shake",
+      "features": 1
+    },
+    {
+      "id": "save_slots",
+      "features": 1
+    },
+    {
+      "id": "ride_carrying",
+      "features": 1
+    },
+    {
+      "id": "raycast_damage_dealing",
+      "features": 1
+    },
+    {
+      "id": "rate_limit",
+      "features": 1
+    },
+    {
+      "id": "ranged_attack",
+      "features": 1
+    },
+    {
+      "id": "puzzle_interaction",
+      "features": 1
+    },
+    {
+      "id": "puzzle_group_coordinator",
+      "features": 1
+    },
+    {
+      "id": "projectile",
+      "features": 1
+    },
+    {
+      "id": "project_settings_registry",
+      "features": 1
+    },
+    {
+      "id": "ply_vertices",
+      "features": 1
+    },
+    {
+      "id": "player_control",
+      "features": 1
+    },
+    {
+      "id": "platform_transport",
+      "features": 1
+    },
+    {
+      "id": "periodic_damage",
+      "features": 1
+    },
+    {
+      "id": "patrol_movement",
+      "features": 1
+    },
+    {
+      "id": "path_list_management",
+      "features": 1
+    },
+    {
+      "id": "passage_control",
+      "features": 1
+    },
+    {
+      "id": "node_save_protocol",
+      "features": 1
+    },
+    {
+      "id": "moving_ground",
+      "features": 1
+    },
+    {
+      "id": "motion_entry_exit",
+      "features": 1
+    },
+    {
+      "id": "loot_drop_socket",
+      "features": 1
+    },
+    {
+      "id": "learned_save_load",
+      "features": 1
+    },
+    {
+      "id": "learned_editor_tooling",
+      "features": 1
+    },
+    {
+      "id": "knockback",
+      "features": 1
+    },
+    {
+      "id": "item_placement",
+      "features": 1
+    },
+    {
+      "id": "invincibility_frames",
+      "features": 1
+    },
+    {
+      "id": "interaction_sound",
+      "features": 1
+    },
+    {
+      "id": "input_driven_movement",
+      "features": 1
+    },
+    {
+      "id": "hit_response",
+      "features": 1
+    },
+    {
+      "id": "hit_reaction",
+      "features": 1
+    },
+    {
+      "id": "hit_flash",
+      "features": 1
+    },
+    {
+      "id": "hit_feedback",
+      "features": 1
+    },
+    {
+      "id": "health_visualization",
+      "features": 1
+    },
+    {
+      "id": "health_state",
+      "features": 1
+    },
+    {
+      "id": "health_display",
+      "features": 1
+    },
+    {
+      "id": "heal_source",
+      "features": 1
+    },
+    {
+      "id": "heal_receiver",
+      "features": 1
+    },
+    {
+      "id": "hazard_zone",
+      "features": 1
+    },
+    {
+      "id": "gameplay_attributes",
+      "features": 1
+    },
+    {
+      "id": "floating_text",
+      "features": 1
+    },
+    {
+      "id": "experience_popup",
+      "features": 1
+    },
+    {
+      "id": "emitter_composition",
+      "features": 1
+    },
+    {
+      "id": "door_state",
+      "features": 1
+    },
+    {
+      "id": "death_spawn",
+      "features": 1
+    },
+    {
+      "id": "death_event",
+      "features": 1
+    },
+    {
+      "id": "damage_source",
+      "features": 1
+    },
+    {
+      "id": "damage_receiver",
+      "features": 1
+    },
+    {
+      "id": "damage_number",
+      "features": 1
+    },
+    {
+      "id": "damage_grace_window",
+      "features": 1
+    },
+    {
+      "id": "cooldown",
+      "features": 1
+    },
+    {
+      "id": "contact_damage_dealing",
+      "features": 1
+    },
+    {
+      "id": "condition_input",
+      "features": 1
+    },
+    {
+      "id": "condition_aggregation",
+      "features": 1
+    },
+    {
+      "id": "collect_event",
+      "features": 1
+    },
+    {
+      "id": "chase_behavior",
+      "features": 1
+    },
+    {
+      "id": "camera_feedback",
+      "features": 1
+    },
+    {
+      "id": "boolean_target",
+      "features": 1
+    },
+    {
+      "id": "boolean_source",
+      "features": 1
+    },
+    {
+      "id": "boolean_output",
+      "features": 1
+    },
+    {
+      "id": "behavior_tree_blackboard",
+      "features": 1
+    },
+    {
+      "id": "auto_animation_playback",
+      "features": 1
+    },
+    {
+      "id": "audio_pool",
+      "features": 1
+    },
+    {
+      "id": "audio_feedback",
+      "features": 1
+    },
+    {
+      "id": "attribute_validation",
+      "features": 1
+    },
+    {
+      "id": "attack_trigger",
+      "features": 1
+    },
+    {
+      "id": "animation_trigger",
+      "features": 1
+    },
+    {
+      "id": "and_logic",
+      "features": 1
+    },
+    {
+      "id": "action_lock",
+      "features": 1
+    },
+    {
+      "id": "3d_spatial_audio",
+      "features": 1
+    }
+  ],
+  "contexts": [
+    {
+      "slug": "engine_plugin",
+      "code": 4079
+    },
+    {
+      "slug": "general_code",
+      "code": 2036
+    },
+    {
+      "slug": "demo_project",
+      "code": 1916
+    },
+    {
+      "slug": "editor_tool",
+      "code": 286
+    },
+    {
+      "slug": "template",
+      "code": 170
+    },
+    {
+      "slug": "framework",
+      "code": 83
+    }
+  ],
+  "recipes": [
+    {
+      "name": "hazard_pod",
+      "summary": "毒雾容器：光环周期伤害范围内玩家，死亡掉落拾取物"
+    },
+    {
+      "name": "iframe_guard",
+      "summary": "无敌帧守门：同一窗口内第二次伤害被拒绝，窗口结束后恢复受击"
+    },
+    {
+      "name": "projectile_lane",
+      "summary": "抛射物走廊：弹体命中靶子并自释放"
+    }
+  ],
+  "note": "由 tools/godot_kb.py build 生成，勿手工维护。"
+}

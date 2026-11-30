@@ -324,6 +324,36 @@ checks:
 - 世界隔离靠坐标与 `process_mode` 冻结；需要真实物理互动的世界要留足帧预算。
 
 
+# 知识点知识库（按游戏种类查，SQLite）
+
+积木与知识点回答「这一块能不能用」；知识库回答「这个玩法的东西都在哪、它们怎么连」。
+
+- 落地：`.ai/knowledge/godot_knowledge.db`（SQLite，8847 节点 / 3.5 万边；
+  人读 `Features/KNOWLEDGE.md`，机器读 `.ai/context/knowledge_index.json`）。
+- 结构照 ComfyUI：节点 + 类型化端口 + 连线。
+  - `nodes.kind`：`code`（外部代码 8570）、`feature`（35）、`capability`（端口类型 87）、
+    `genre`（27 种，含「通用」）、`context`（插件 / 编辑器工具 / 框架 / 示例 / 模板）、`recipe`、`repo`、`category`。
+  - `ports`：Feature 的 `provides` 是 out 端口，`requires` 是 in 端口；两端 `type` 相同即可连线。
+  - `edges.rel`：`in_genre`、`uses_capability`、`wires_to`、`shares_capability`、
+    `provides`、`requires`、`evidence_for`、`uses`、`covers`、`part_of`、`in_category`、`duplicate_of`。
+- 种类多标签挂接：`in_genre.weight >= 1` 是仓库名/路径关键词命中；`0.4` 是
+  `genre_domain_hint`（领域兜底，如 `combat` → 俯视角动作/动作平台），不要把兜底当精确证据。
+
+```bash
+~/py311/bin/python3 tools/godot_kb.py build      # 全量重建 db + KNOWLEDGE.md + JSON
+~/py311/bin/python3 tools/godot_kb.py stats
+~/py311/bin/python3 tools/godot_kb.py genre shooter
+~/py311/bin/python3 tools/godot_kb.py search "dash"
+~/py311/bin/python3 tools/godot_kb.py node feature:health
+~/py311/bin/python3 tools/godot_kb.py path feature:projectile recipe:hazard_pod
+~/py311/bin/python3 tools/godot_kb.py compose health
+```
+
+- 数据库是生成物，不手工改；重建后与 `Features/KNOWLEDGE.md` 一起提交。
+- `compose` / `wires_to` 只是端口匹配建议，不等于通过联合测试；能不能用仍看 `godot_lego.py all`。
+
+
+
 # References
 
 - .ai/config/SKILL_TEMPLATE.md
