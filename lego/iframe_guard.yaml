@@ -1,0 +1,43 @@
+# LEGO 配方：无敌帧守门
+# 组合 health + i_frames（i_frames 自身按约定找兄弟 Health，内置 Cooldown 计时）。
+# 第 0 帧受伤开窗；第 6 帧（窗口内）被拒绝；第 30 帧（窗口结束后）再次生效。
+id: iframe_guard
+summary: 无敌帧守门：同一窗口内第二次伤害被拒绝，窗口结束后恢复受击
+root: Node2D
+frames: 40
+bricks:
+  - id: health
+    node: Health
+    params:
+      max_health: 5
+  - id: i_frames
+    node: IFrames
+    params:
+      duration: 0.2
+fixtures: []
+actions:
+  - frame: 0
+    type: damage
+    target: Health
+    amount: 1
+  - frame: 6
+    type: damage
+    target: Health
+    amount: 1
+  - frame: 30
+    type: damage
+    target: Health
+    amount: 1
+checks:
+  - type: method
+    target: Health
+    method: get_current_health
+    equals: 3
+  - type: method
+    target: IFrames
+    method: is_protected
+    equals: true
+  - type: signal
+    target: IFrames
+    signal: protected
+    count: 3

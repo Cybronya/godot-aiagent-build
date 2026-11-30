@@ -1,0 +1,19 @@
+# Feature Scene Template: death_spawner
+
+feature:
+  id: death_spawner
+
+scene:
+  source: DeathSpawner.tscn
+  root_type: Node
+
+attach:
+  parent: root
+
+validation:
+  required_nodes:
+    - DeathSpawner
+
+interfaces:
+  signals:
+    - spawned

@@ -1,6 +1,6 @@
 {
   "registry_version": 2,
-  "generated_at": "2026-11-29T17:27:23Z",
+  "generated_at": "2026-11-30T08:51:07Z",
   "features": [
     {
       "id": "anima_behaviour",
@@ -352,6 +352,98 @@
           "enemy",
           "player",
           "trap"
+        ],
+        "requires": []
+      }
+    },
+    {
+      "id": "damage_aura",
+      "version": "1",
+      "category": "interactive",
+      "provides": [
+        "periodic_damage",
+        "hazard_zone"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "interfaces": [
+        "tick",
+        "get_tick_count",
+        "damage",
+        "radius",
+        "interval_seconds",
+        "target_group",
+        "max_targets",
+        "ticked"
+      ],
+      "signals": [
+        "ticked"
+      ],
+      "validation": {
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/damage_aura/test_damage_aura.gd"
+      },
+      "relations": {
+        "works_with": [
+          "death_spawner",
+          "health"
+        ],
+        "commonly_used_with": [
+          "health",
+          "death_spawner"
+        ],
+        "conflicts": [],
+        "entity_roles": [
+          "trap",
+          "world",
+          "hazard"
+        ],
+        "requires": []
+      }
+    },
+    {
+      "id": "death_spawner",
+      "version": "1",
+      "category": "component",
+      "provides": [
+        "death_spawn",
+        "loot_drop_socket"
+      ],
+      "requires": [
+        "death_event"
+      ],
+      "interfaces": [
+        "get_spawn_count",
+        "spawn_scene_path",
+        "max_spawns",
+        "health_path",
+        "spawn_parent_path",
+        "inherit_position",
+        "inherit_rotation",
+        "spawned"
+      ],
+      "signals": [
+        "spawned"
+      ],
+      "validation": {
+        "test_path": "/public/home/acg5ft35xa/work/godot-aiagent-build/Features/death_spawner/test_death_spawner.gd"
+      },
+      "relations": {
+        "works_with": [
+          "health",
+          "damage_aura",
+          "collect_pickup"
+        ],
+        "commonly_used_with": [
+          "health",
+          "collect_pickup",
+          "heal_pickup"
+        ],
+        "conflicts": [],
+        "entity_roles": [
+          "enemy",
+          "destructible",
+          "world_item"
         ],
         "requires": []
       }

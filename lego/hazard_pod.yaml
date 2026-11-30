@@ -1,0 +1,56 @@
+# LEGO 配方：毒雾容器
+# 组合 health + damage_aura + death_spawner；测试夹具提供一名带 Health 的玩家。
+# 世界内事件：玩家在光环内持续掉血；容器被击杀 → DeathSpawner 掉落 CollectPickup。
+id: hazard_pod
+summary: 毒雾容器：光环周期伤害范围内玩家，死亡掉落拾取物
+root: Node2D
+frames: 20
+bricks:
+  - id: health
+    node: Health
+    params:
+      max_health: 6
+  - id: damage_aura
+    node: Aura
+    params:
+      damage: 2
+      radius: 64.0
+      interval_seconds: 0.1
+      target_group: "players"
+  - id: death_spawner
+    node: DeathSpawner
+    params:
+      spawn_scene_path: "res://Features/collect_pickup/CollectPickup.tscn"
+      max_spawns: 1
+fixtures:
+  - node: Player
+    type: entity
+    position: [40, 0]
+    group: players
+    health:
+      max_health: 10
+actions:
+  - frame: 0
+    type: damage
+    target: Health
+    amount: 6
+checks:
+  - type: method
+    target: Health
+    method: is_dead
+    equals: true
+  - type: prop
+    target: Aura
+    prop: tick_count
+    equals: 3
+  - type: method
+    target: Player/Health
+    method: get_current_health
+    equals: 4
+  - type: method
+    target: DeathSpawner
+    method: get_spawn_count
+    equals: 1
+  - type: group
+    group: lego_spawned
+    count: 1

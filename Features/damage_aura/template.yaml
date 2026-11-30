@@ -1,0 +1,19 @@
+# Feature Scene Template: damage_aura
+
+feature:
+  id: damage_aura
+
+scene:
+  source: DamageAura.tscn
+  root_type: Node2D
+
+attach:
+  parent: root
+
+validation:
+  required_nodes:
+    - DamageAura
+
+interfaces:
+  signals:
+    - ticked

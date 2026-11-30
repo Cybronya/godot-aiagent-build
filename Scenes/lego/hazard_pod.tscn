@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://Features/health/Health.tscn" id="1_Health"]
+[ext_resource type="PackedScene" path="res://Features/damage_aura/DamageAura.tscn" id="2_Aura"]
+[ext_resource type="PackedScene" path="res://Features/death_spawner/DeathSpawner.tscn" id="3_DeathSpawner"]
+
+[node name="HazardPod" type="Node2D"]
+
+[node name="Health" parent="." instance=ExtResource("1_Health")]
+max_health = 6
+
+[node name="Aura" parent="." instance=ExtResource("2_Aura")]
+damage = 2
+radius = 64.0
+interval_seconds = 0.1
+target_group = "players"
+
+[node name="DeathSpawner" parent="." instance=ExtResource("3_DeathSpawner")]
+spawn_scene_path = "res://Features/collect_pickup/CollectPickup.tscn"
+max_spawns = 1

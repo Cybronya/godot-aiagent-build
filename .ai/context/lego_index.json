@@ -1,0 +1,1360 @@
+{
+  "schema": "lego_bricks/v1",
+  "generated_at": "2026-11-30T08:50:58.593298+00:00",
+  "counts": {
+    "bricks": 35,
+    "composable": 25,
+    "blocked": 10,
+    "recipes": 3
+  },
+  "bricks": [
+    {
+      "id": "anima_behaviour",
+      "category": "animation",
+      "summary": "动画触发器——节点进入/退出场景树时自动播放子 AnimationPlayer 的入场/退场动画。",
+      "provides": [
+        "animation_trigger",
+        "motion_entry_exit",
+        "auto_animation_playback"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [
+        "play_motion_in() -> void",
+        "play_motion_out() -> void",
+        "get_players() -> Array[AnimationPlayer]"
+      ],
+      "exports": [
+        null,
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_anima_behaviour.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "attack_emitter",
+      "category": "component",
+      "summary": "攻击发射器组件：可嵌套的攻击发起单元，damage/攻击源/排除列表沿链传播；射线实现做瞬时命中判定并按 Health.take_damage 协议结算；视觉反馈由信号交组合层。",
+      "provides": [
+        "attack_trigger",
+        "raycast_damage_dealing",
+        "emitter_composition"
+      ],
+      "requires": [],
+      "entry_scene": "AttackEmitter.tscn",
+      "scene_path": "res://Features/attack_emitter/AttackEmitter.tscn",
+      "root_type": "Node2D",
+      "signals": [
+        "attacked",
+        "attack_performed",
+        "attack_hit"
+      ],
+      "methods": [
+        "set_bodies_to_exclude",
+        "do_attack"
+      ],
+      "exports": [
+        "damage",
+        "source_of_attack"
+      ],
+      "roles": [
+        "player",
+        "enemy",
+        "trap"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "AttackEmitter"
+      ],
+      "template_signals": [
+        "attacked",
+        "attack_performed",
+        "attack_hit"
+      ],
+      "self_test": "test_attack_emitter.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "attribute_editor",
+      "category": "combat",
+      "summary": "属性表——管理一组游戏属性（如生命值、体力），支持定义、查询、更新、范围验证。",
+      "provides": [
+        "gameplay_attributes",
+        "stat_management",
+        "attribute_validation"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [
+        "add_attribute(name: String, value: Variant = 0, min_value: float = 0.0, max_value: float = 100.0, attr_type: String = \"int\") -> void",
+        "get_attribute(name: String) -> Variant",
+        "remove_attribute(name: String) -> void",
+        "update_attribute(name: String, value: Variant) -> bool",
+        "get_attribute_value(name: String) -> Variant",
+        "is_value_valid(name: String) -> bool",
+        "get_attribute_names() -> Array[String]"
+      ],
+      "exports": [
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_attribute_editor.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "audio_player_pool",
+      "category": "audio",
+      "summary": "音频播放器池——管理 AudioStreamPlayer 轮转，prepare() 获取播放器、play() 快捷播放、fade_volume() 淡入淡出，池满自动扩容。",
+      "provides": [
+        "audio_pool",
+        "sfx_playback",
+        "volume_fade"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [
+        "player_prepared(player: AudioStreamPlayer)"
+      ],
+      "methods": [
+        "prepare(resource: AudioStream, override_bus: String = \"\") -> AudioStreamPlayer",
+        "play(resource: AudioStream, override_bus: String = \"\") -> AudioStreamPlayer",
+        "fade_volume(player: AudioStreamPlayer, from_db: float, to_db: float, duration: float) -> void",
+        "get_busy_count() -> int",
+        "get_available_count() -> int"
+      ],
+      "exports": [
+        null,
+        null,
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_audio_player_pool.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "blackboard",
+      "category": "ai",
+      "summary": "行为树黑板——存储多个命名数据表，行为树节点间共享数据，支持 set/get/has/erase。",
+      "provides": [
+        "behavior_tree_blackboard",
+        "shared_data_store"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [
+        "set_value(key: Variant, value: Variant, blackboard_name: String = \"default\") -> void",
+        "get_value(key: Variant, default_value: Variant = null, blackboard_name: String = \"default\") -> Variant",
+        "has_value(key: Variant, blackboard_name: String = \"default\") -> bool",
+        "erase_value(key: Variant, blackboard_name: String = \"default\") -> void",
+        "keys() -> Array[String]",
+        "get_blackboard_names() -> Array[String]",
+        "get_blackboard(name: String = \"default\") -> Dictionary"
+      ],
+      "exports": [
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_blackboard.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "chase_movement",
+      "category": "behavior",
+      "summary": "朝目标节点持续移动的 2D 追击组件（CharacterBody2D 根脚本），不读任何输入。",
+      "provides": [
+        "character_movement",
+        "chase_behavior",
+        "target_following"
+      ],
+      "requires": [],
+      "entry_scene": "ChaseMovement.tscn",
+      "scene_path": "res://Features/chase_movement/ChaseMovement.tscn",
+      "root_type": "CharacterBody2D",
+      "signals": [],
+      "methods": [],
+      "exports": [
+        "speed",
+        "target_path"
+      ],
+      "roles": [
+        "enemy"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "ChaseMovement"
+      ],
+      "template_signals": [],
+      "self_test": "test_chase_movement.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "clean_copy",
+      "category": "general",
+      "summary": "路径注册表——管理命名路径列表和替换字符串映射，持久化到 ProjectSettings。",
+      "provides": [
+        "project_settings_registry",
+        "path_list_management",
+        "string_replacement_map"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [
+        "get_paths(name: String) -> Array[String]",
+        "set_paths(name: String, paths: Array[String]) -> void",
+        "add_path(name: String, path: String) -> void",
+        "remove_path(name: String, path: String) -> void",
+        "has_path(name: String, path: String) -> bool",
+        "get_replace_strings() -> Dictionary",
+        "set_replace_string(find: String, replace: String) -> void",
+        "remove_replace_string(find: String) -> void"
+      ],
+      "exports": [],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_clean_copy.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "collect_pickup",
+      "category": "interactive",
+      "summary": "接触拾取组件：目标组实体接触后广播 collected 并从场景移除自身；不负值、不与 Health 交互。",
+      "provides": [
+        "collect_event",
+        "consumable_pickup",
+        "condition_input"
+      ],
+      "requires": [],
+      "entry_scene": "CollectPickup.tscn",
+      "scene_path": "res://Features/collect_pickup/CollectPickup.tscn",
+      "root_type": "Area2D",
+      "signals": [
+        "collected"
+      ],
+      "methods": [
+        "is_collected"
+      ],
+      "exports": [
+        "pickup_id",
+        "target_group"
+      ],
+      "roles": [
+        "world_item",
+        "key_item"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "CollectPickup"
+      ],
+      "template_signals": [
+        "collected"
+      ],
+      "self_test": "test_collect_pickup.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "condition_gate",
+      "category": "logic",
+      "summary": "条件聚合门（AND/AtLeast）：把 N 个布尔输入聚合为单一 fulfilled 输出；纯逻辑、无场景依赖。",
+      "provides": [
+        "condition_aggregation",
+        "and_logic",
+        "boolean_output"
+      ],
+      "requires": [],
+      "entry_scene": "ConditionGate.tscn",
+      "scene_path": "res://Features/condition_gate/ConditionGate.tscn",
+      "root_type": "Node",
+      "signals": [
+        "fulfilled"
+      ],
+      "methods": [
+        "set_condition",
+        "is_fulfilled",
+        "reset"
+      ],
+      "exports": [
+        "condition_count",
+        "aggregation"
+      ],
+      "roles": [
+        "logic"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "ConditionGate"
+      ],
+      "template_signals": [
+        "fulfilled"
+      ],
+      "self_test": "test_condition_gate.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "contact_damage",
+      "category": "interactive",
+      "summary": "接触伤害组件：对与宿主重叠、属于目标组的实体按节拍造成伤害；伤害规则复用 health。",
+      "provides": [
+        "damage_source",
+        "contact_damage_dealing"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "ContactDamage.tscn",
+      "scene_path": "res://Features/contact_damage/ContactDamage.tscn",
+      "root_type": "Area2D",
+      "signals": [],
+      "methods": [],
+      "exports": [
+        "damage",
+        "tick_interval",
+        "target_group"
+      ],
+      "roles": [
+        "enemy",
+        "trap"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "ContactDamage"
+      ],
+      "template_signals": [],
+      "self_test": "test_contact_damage.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "cooldown",
+      "category": "component",
+      "summary": "通用冷却组件：start() 开始/重启倒计时，期间 is_ready 为 false，到期广播 finished；用于攻击间隔、技能 CD 等节流场景。",
+      "provides": [
+        "cooldown",
+        "rate_limit"
+      ],
+      "requires": [],
+      "entry_scene": "Cooldown.tscn",
+      "scene_path": "res://Features/cooldown/Cooldown.tscn",
+      "root_type": "Node",
+      "signals": [
+        "cooldown_started",
+        "cooldown_finished"
+      ],
+      "methods": [
+        "start",
+        "is_ready",
+        "get_remaining",
+        "get_progress"
+      ],
+      "exports": [
+        "duration",
+        "auto_start"
+      ],
+      "roles": [
+        "enemy",
+        "player",
+        "trap"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "Cooldown"
+      ],
+      "template_signals": [
+        "cooldown_started",
+        "cooldown_finished"
+      ],
+      "self_test": "test_cooldown.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "damage_aura",
+      "category": "interactive",
+      "summary": "周期伤害光环：按固定 physics 帧间隔，对半径内目标组的实体调用 Health.take_damage；帧驱动、无物理依赖、可观测 tick。",
+      "provides": [
+        "periodic_damage",
+        "hazard_zone"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "DamageAura.tscn",
+      "scene_path": "res://Features/damage_aura/DamageAura.tscn",
+      "root_type": "Node2D",
+      "signals": [
+        "ticked"
+      ],
+      "methods": [
+        "tick",
+        "get_tick_count"
+      ],
+      "exports": [
+        "damage",
+        "radius",
+        "interval_seconds",
+        "target_group",
+        "max_targets"
+      ],
+      "roles": [
+        "trap",
+        "world",
+        "hazard"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "DamageAura"
+      ],
+      "template_signals": [
+        "ticked"
+      ],
+      "self_test": "test_damage_aura.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "death_spawner",
+      "category": "component",
+      "summary": "死亡生成器：宿主父节点的 \"Health\" 死亡时，按路径实例化一个场景到宿主位置（掉落、残骸、爆炸），带次数上限与幂等保护。",
+      "provides": [
+        "death_spawn",
+        "loot_drop_socket"
+      ],
+      "requires": [
+        "death_event"
+      ],
+      "entry_scene": "DeathSpawner.tscn",
+      "scene_path": "res://Features/death_spawner/DeathSpawner.tscn",
+      "root_type": "Node",
+      "signals": [
+        "spawned"
+      ],
+      "methods": [
+        "get_spawn_count"
+      ],
+      "exports": [
+        "spawn_scene_path",
+        "max_spawns",
+        "health_path",
+        "spawn_parent_path",
+        "inherit_position",
+        "inherit_rotation"
+      ],
+      "roles": [
+        "enemy",
+        "destructible",
+        "world_item"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "DeathSpawner"
+      ],
+      "template_signals": [
+        "spawned"
+      ],
+      "self_test": "test_death_spawner.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "editor_tooling_ply_vertices",
+      "category": "component",
+      "summary": "自动蒸馏片段 ply_vertices（能力域 editor_tooling），待人工抽象",
+      "provides": [
+        "learned_editor_tooling",
+        "ply_vertices"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [],
+      "exports": [],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_editor_tooling_ply_vertices.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "flying_letter",
+      "category": "animation",
+      "summary": "浮动文字效果——文字向上飘飞，带重力下落和旋转，常用于伤害数字/经验提示。",
+      "provides": [
+        "floating_text",
+        "damage_number",
+        "experience_popup"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [
+        "letter_finished"
+      ],
+      "methods": [
+        "setup(text: String, position: Vector2, font: Font = null) -> void",
+        "get_label() -> Label"
+      ],
+      "exports": [
+        "x_speed_min/max: float",
+        "y_speed_min/max: float",
+        "gravity_min/max: float",
+        "rotations_per_s_min/max: float",
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_flying_letter.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "heal_pickup",
+      "category": "interactive",
+      "summary": "治疗拾取物：目标组实体接触时恢复其 Health，随后从场景移除自身；满血或死亡目标不消费。",
+      "provides": [
+        "heal_source",
+        "consumable_pickup"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "HealPickup.tscn",
+      "scene_path": "res://Features/heal_pickup/HealPickup.tscn",
+      "root_type": "Area2D",
+      "signals": [],
+      "methods": [],
+      "exports": [
+        "heal_amount",
+        "target_group"
+      ],
+      "roles": [
+        "world_item"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "HealPickup"
+      ],
+      "template_signals": [],
+      "self_test": "test_heal_pickup.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "health",
+      "category": "component",
+      "summary": "通用生命值组件：当前生命值、伤害处理、恢复处理、死亡状态与死亡事件。",
+      "provides": [
+        "health_state",
+        "damage_receiver",
+        "heal_receiver",
+        "death_event"
+      ],
+      "requires": [],
+      "entry_scene": "Health.tscn",
+      "scene_path": "res://Features/health/Health.tscn",
+      "root_type": "Node",
+      "signals": [
+        "health_changed",
+        "died"
+      ],
+      "methods": [
+        "take_damage",
+        "heal",
+        "get_current_health",
+        "is_dead",
+        "set_invulnerable",
+        "is_invulnerable"
+      ],
+      "exports": [
+        "max_health"
+      ],
+      "roles": [
+        "player",
+        "enemy",
+        "destructible"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "Health"
+      ],
+      "template_signals": [
+        "health_changed",
+        "died"
+      ],
+      "self_test": "test_health.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "health_bar",
+      "category": "component",
+      "summary": "血条显示组件：绑定宿主 Health，按当前/最大生命值比例绘制双色血条；纯显示、只读。",
+      "provides": [
+        "health_display",
+        "health_visualization"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "HealthBar.tscn",
+      "scene_path": "res://Features/health_bar/HealthBar.tscn",
+      "root_type": "Node2D",
+      "signals": [],
+      "methods": [
+        "get_ratio"
+      ],
+      "exports": [
+        "health_path",
+        "bar_size",
+        "back_color",
+        "fill_color"
+      ],
+      "roles": [
+        "player",
+        "enemy"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "HealthBar"
+      ],
+      "template_signals": [],
+      "self_test": "test_health_bar.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "hit_flash",
+      "category": "component",
+      "summary": "受击闪白组件：宿主生命值下降时把目标 CanvasItem 的 modulate 抬到 flash_color 并线性衰减回基色；受击触发与 API 触发可并存。",
+      "provides": [
+        "hit_flash",
+        "hit_feedback"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "HitFlash.tscn",
+      "scene_path": "res://Features/hit_flash/HitFlash.tscn",
+      "root_type": "Node2D",
+      "signals": [
+        "flashing"
+      ],
+      "methods": [
+        "flash"
+      ],
+      "exports": [
+        "flash_on_hit",
+        "flash_color",
+        "flash_duration",
+        "health_path",
+        "flash_target_path"
+      ],
+      "roles": [
+        "enemy",
+        "player",
+        "trap"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "HitFlash"
+      ],
+      "template_signals": [
+        "flashing"
+      ],
+      "self_test": "test_hit_flash.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "i_frames",
+      "category": "component",
+      "summary": "受击无敌帧组件：宿主受伤后自动在 Health 上开启一段无敌窗口，窗口内免伤，到期自动恢复；计时复用 Cooldown，门控复用 Health 无敌门。",
+      "provides": [
+        "invincibility_frames",
+        "damage_grace_window"
+      ],
+      "requires": [
+        "health_state",
+        "cooldown"
+      ],
+      "entry_scene": "IFrames.tscn",
+      "scene_path": "res://Features/i_frames/IFrames.tscn",
+      "root_type": "Node",
+      "signals": [
+        "protected"
+      ],
+      "methods": [
+        "grant",
+        "is_protected"
+      ],
+      "exports": [
+        "iframes_on_hit",
+        "duration",
+        "health_path"
+      ],
+      "roles": [
+        "player",
+        "enemy"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "IFrames",
+        "Cooldown"
+      ],
+      "template_signals": [
+        "protected"
+      ],
+      "self_test": "test_i_frames.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "knockback",
+      "category": "component",
+      "summary": "击退组件：挂在 CharacterBody2D 实体下，施加一段线性衰减的位置位移脉冲，用于受击反馈。不碰宿主 velocity，与移动类根脚本天然无冲突。",
+      "provides": [
+        "knockback",
+        "hit_response"
+      ],
+      "requires": [],
+      "entry_scene": "Knockback.tscn",
+      "scene_path": "res://Features/knockback/Knockback.tscn",
+      "root_type": "CharacterBody2D",
+      "signals": [
+        "knockback_changed"
+      ],
+      "methods": [
+        "apply",
+        "is_active",
+        "current_velocity"
+      ],
+      "exports": [
+        "decay"
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [
+        "Knockback"
+      ],
+      "template_signals": [
+        "knockback_changed"
+      ],
+      "self_test": "test_knockback.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "moving_platform",
+      "category": "world",
+      "summary": "移动平台（AnimatableBody2D）：在起点与起点+travel 间三角波往返；进入 RideZone 的目标组实体被渡载。",
+      "provides": [
+        "platform_transport",
+        "ride_carrying",
+        "moving_ground"
+      ],
+      "requires": [],
+      "entry_scene": "MovingPlatform.tscn",
+      "scene_path": "res://Features/moving_platform/MovingPlatform.tscn",
+      "root_type": "AnimatableBody2D",
+      "signals": [],
+      "methods": [],
+      "exports": [
+        "travel",
+        "period",
+        "target_group"
+      ],
+      "roles": [
+        "level_geometry"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "MovingPlatform"
+      ],
+      "template_signals": [],
+      "self_test": "test_moving_platform.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "openable_door",
+      "category": "logic",
+      "summary": "状态门（StaticBody2D）：接收 set_open(bool) 切换阻挡/通行，视觉同步；纯被动、幂等。",
+      "provides": [
+        "door_state",
+        "passage_control",
+        "boolean_target"
+      ],
+      "requires": [],
+      "entry_scene": "OpenableDoor.tscn",
+      "scene_path": "res://Features/openable_door/OpenableDoor.tscn",
+      "root_type": "StaticBody2D",
+      "signals": [
+        "state_changed"
+      ],
+      "methods": [
+        "set_open",
+        "is_open"
+      ],
+      "exports": [
+        "start_open",
+        "open_visual_color",
+        "closed_visual_color"
+      ],
+      "roles": [
+        "logic",
+        "level_geometry"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "OpenableDoor"
+      ],
+      "template_signals": [
+        "state_changed"
+      ],
+      "self_test": "test_openable_door.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "patrol_movement",
+      "category": "movement",
+      "summary": "巡逻移动组件：沿预设路径点循环（或往返）行进，与 player_movement（读输入）和 chase_movement（追目标）互为镜像，职责单一。",
+      "provides": [
+        "patrol_movement",
+        "waypoint_locomotion"
+      ],
+      "requires": [],
+      "entry_scene": "PatrolMovement.tscn",
+      "scene_path": "res://Features/patrol_movement/PatrolMovement.tscn",
+      "root_type": "CharacterBody2D",
+      "signals": [
+        "waypoint_reached"
+      ],
+      "methods": [
+        "get_current_index"
+      ],
+      "exports": [
+        "points",
+        "speed",
+        "loop"
+      ],
+      "roles": [
+        "enemy"
+      ],
+      "conflicts": [
+        "player_movement",
+        "chase_movement"
+      ],
+      "required_nodes": [
+        "PatrolMovement"
+      ],
+      "template_signals": [
+        "waypoint_reached"
+      ],
+      "self_test": "test_patrol_movement.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "pedestal_interaction",
+      "category": "ui",
+      "summary": "交互底座——管理物品放置/移除，追踪正确性，支持多底座谜题组全对触发。",
+      "provides": [
+        "puzzle_interaction",
+        "item_placement",
+        "puzzle_group_coordinator"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [
+        "item_placed(item_id: int)",
+        "item_removed()",
+        "state_changed(is_correct: bool)",
+        "puzzle_solved()"
+      ],
+      "methods": [
+        "place_item(item_id: int) -> void",
+        "remove_item() -> void",
+        "is_correct() -> bool",
+        "join_puzzle_group(group_name: String) -> void",
+        "leave_puzzle_group(group_name: String) -> void"
+      ],
+      "exports": [
+        null,
+        null,
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_pedestal_interaction.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "pickable_audio",
+      "category": "audio",
+      "summary": "3D 交互音效——在交互事件（拿起/放下/碰撞）时播放不同音效，音量随速度衰减。",
+      "provides": [
+        "3d_spatial_audio",
+        "interaction_sound",
+        "velocity_volume_attenuation"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [
+        "on_picked_up() -> void",
+        "on_dropped() -> void",
+        "on_body_entered(body: Node) -> void",
+        "is_picked_up() -> bool"
+      ],
+      "exports": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_pickable_audio.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "player_movement",
+      "category": "behavior",
+      "summary": "方向键驱动的 2D 角色移动（CharacterBody2D），输入动作名与速度可配置。",
+      "provides": [
+        "character_movement",
+        "input_driven_movement",
+        "player_control"
+      ],
+      "requires": [],
+      "entry_scene": "Player.tscn",
+      "scene_path": "res://Features/player_movement/Player.tscn",
+      "root_type": "CharacterBody2D",
+      "signals": [],
+      "methods": [],
+      "exports": [
+        "speed",
+        "action_left",
+        "action_right",
+        "action_up",
+        "action_down"
+      ],
+      "roles": [
+        "player"
+      ],
+      "conflicts": [
+        "chase_movement"
+      ],
+      "required_nodes": [
+        "Player"
+      ],
+      "template_signals": [],
+      "self_test": "test_player_movement.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "projectile",
+      "category": "component",
+      "summary": "直线抛射物：恒速飞行，命中带 Health 的实体（\"Health\" 子节点约定）造成伤害；穿透数上限与生命期双重终止，到期自释放。",
+      "provides": [
+        "projectile",
+        "ranged_attack"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "Projectile.tscn",
+      "scene_path": "res://Features/projectile/Projectile.tscn",
+      "root_type": "Area2D",
+      "signals": [
+        "hit",
+        "finished"
+      ],
+      "methods": [
+        "launch"
+      ],
+      "exports": [
+        "speed",
+        "damage",
+        "lifetime",
+        "max_hits",
+        "launch_on_ready"
+      ],
+      "roles": [
+        "enemy",
+        "player"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "Projectile",
+        "Collision"
+      ],
+      "template_signals": [
+        "hit",
+        "finished"
+      ],
+      "self_test": "test_projectile.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "save_game",
+      "category": "logic",
+      "summary": "槽位存档组件：收集 player/serializable/instanced 三类节点快照到 JSON 槽位文件，恢复时清场重建；只管快照的收集/落盘/应用，场景切换由组合层编排。",
+      "provides": [
+        "save_slots",
+        "world_snapshot",
+        "node_save_protocol"
+      ],
+      "requires": [],
+      "entry_scene": "SaveGame.tscn",
+      "scene_path": "res://Features/save_game/SaveGame.tscn",
+      "root_type": "Node",
+      "signals": [
+        "game_saved",
+        "game_loaded"
+      ],
+      "methods": [
+        "save_to_slot",
+        "load_from_slot",
+        "autosave / quicksave",
+        "load_autosave / load_quicksave",
+        "get_slot_list",
+        "get_last_slot",
+        "add_deleted_node_path"
+      ],
+      "exports": [
+        "verbose"
+      ],
+      "roles": [
+        "logic"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "SaveGame"
+      ],
+      "template_signals": [
+        "game_saved",
+        "game_loaded"
+      ],
+      "self_test": "test_save_game.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "save_load_versionprovider",
+      "category": "component",
+      "summary": "自动蒸馏片段 versionprovider（能力域 save_load），待人工抽象",
+      "provides": [
+        "learned_save_load",
+        "versionprovider"
+      ],
+      "requires": [],
+      "entry_scene": "",
+      "scene_path": "",
+      "root_type": "",
+      "signals": [],
+      "methods": [
+        "get_version",
+        "get_git_branch_name",
+        "get_git_commit_hash",
+        "get_git_commit_count",
+        "get_git_commit_ahead_branch_count",
+        "get_export_preset_version",
+        "get_export_preset_android_version_name",
+        "get_export_preset_android_version_code",
+        "get_git_tag"
+      ],
+      "exports": [],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [],
+      "template_signals": [],
+      "self_test": "test_save_load_versionprovider.gd",
+      "composable": false,
+      "not_composable_reasons": [
+        "无入口场景",
+        "无 template.yaml"
+      ]
+    },
+    {
+      "id": "screen_shake",
+      "category": "component",
+      "summary": "屏幕震动组件：挂在 Camera2D 下，trauma 强度衰减 + 种子化噪声驱动相机 offset，产生可复现的衰减式抖动。",
+      "provides": [
+        "screen_shake",
+        "camera_feedback"
+      ],
+      "requires": [],
+      "entry_scene": "ScreenShake.tscn",
+      "scene_path": "res://Features/screen_shake/ScreenShake.tscn",
+      "root_type": "Camera2D",
+      "signals": [
+        "shaking"
+      ],
+      "methods": [
+        "add_trauma"
+      ],
+      "exports": [
+        "decay",
+        "max_offset",
+        "noise_speed",
+        "noise_seed"
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [
+        "ScreenShake"
+      ],
+      "template_signals": [
+        "shaking"
+      ],
+      "self_test": "test_screen_shake.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "sfx_pool",
+      "category": "component",
+      "summary": "音效池组件：运行时创建一组 AudioStreamPlayer 轮转播放一次性音效，音调随机去重复感；忙碌簿记自管，headless 下行为确定。",
+      "provides": [
+        "sfx_pool",
+        "audio_feedback"
+      ],
+      "requires": [],
+      "entry_scene": "SfxPool.tscn",
+      "scene_path": "res://Features/sfx_pool/SfxPool.tscn",
+      "root_type": "Node",
+      "signals": [
+        "played"
+      ],
+      "methods": [
+        "play",
+        "active_count"
+      ],
+      "exports": [
+        "pool_size",
+        "pitch_range",
+        "volume_db"
+      ],
+      "roles": [],
+      "conflicts": [],
+      "required_nodes": [
+        "SfxPool"
+      ],
+      "template_signals": [
+        "played"
+      ],
+      "self_test": "test_sfx_pool.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "state_machine",
+      "category": "logic",
+      "summary": "通用有限状态机：子节点即状态，转发物理帧与输入给当前状态，finished 信号或显式调用驱动切换，支持 previous 历史回退。",
+      "provides": [
+        "state_switching",
+        "state_history_backtrack"
+      ],
+      "requires": [],
+      "entry_scene": "StateMachine.tscn",
+      "scene_path": "res://Features/state_machine/StateMachine.tscn",
+      "root_type": "Node",
+      "signals": [
+        "state_changed"
+      ],
+      "methods": [
+        "start",
+        "set_active",
+        "transition_to",
+        "is_active",
+        "has_state"
+      ],
+      "exports": [
+        "start_state_name",
+        "autostart"
+      ],
+      "roles": [
+        "enemy",
+        "player",
+        "logic"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "StateMachine"
+      ],
+      "template_signals": [
+        "state_changed"
+      ],
+      "self_test": "test_state_machine.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "stun",
+      "category": "component",
+      "summary": "眩晕/硬直组件：暂停宿主 CharacterBody2D 物理一段时长后自动恢复；受击触发与 API 触发可并存。",
+      "provides": [
+        "stun_state",
+        "hit_reaction",
+        "action_lock"
+      ],
+      "requires": [
+        "health_state"
+      ],
+      "entry_scene": "Stun.tscn",
+      "scene_path": "res://Features/stun/Stun.tscn",
+      "root_type": "CharacterBody2D",
+      "signals": [
+        "stunned"
+      ],
+      "methods": [
+        "stun",
+        "is_stunned"
+      ],
+      "exports": [
+        "stun_on_hit",
+        "stun_duration",
+        "health_path"
+      ],
+      "roles": [
+        "enemy",
+        "player"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "Stun"
+      ],
+      "template_signals": [
+        "stunned"
+      ],
+      "self_test": "test_stun.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    },
+    {
+      "id": "trigger_switch",
+      "category": "interactive",
+      "summary": "触发开关：目标组实体进入触发范围后改变自身状态并广播 activated(bool)；Latching/Repeat/Toggle 三模式。",
+      "provides": [
+        "trigger_event",
+        "boolean_source",
+        "toggle_source"
+      ],
+      "requires": [],
+      "entry_scene": "trigger_switch.tscn",
+      "scene_path": "res://Features/trigger_switch/trigger_switch.tscn",
+      "root_type": "Area2D",
+      "signals": [
+        "activated"
+      ],
+      "methods": [
+        "is_triggered",
+        "reset"
+      ],
+      "exports": [
+        "trigger_mode",
+        "target_group"
+      ],
+      "roles": [
+        "logic",
+        "trap"
+      ],
+      "conflicts": [],
+      "required_nodes": [
+        "TriggerSwitch"
+      ],
+      "template_signals": [
+        "activated"
+      ],
+      "self_test": "test_trigger_switch.gd",
+      "composable": true,
+      "not_composable_reasons": []
+    }
+  ],
+  "dangling_requires": {}
+}

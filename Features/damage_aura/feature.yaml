@@ -1,0 +1,85 @@
+# Feature Metadata: damage_aura
+# 格式规范见 Features/FEATURE_SCHEMA.md。
+
+id: damage_aura
+version: 1
+category: interactive
+
+summary: 周期伤害光环：按固定 physics 帧间隔，对半径内目标组的实体调用 Health.take_damage；帧驱动、无物理依赖、可观测 tick。
+
+provides:
+  - periodic_damage
+  - hazard_zone
+
+requires:
+  - health_state   # 目标按 "Health" 子节点约定接收伤害
+
+capabilities:
+  required:
+    - Node         # 纯距离判定，不需要 Collision 能力
+
+interfaces:
+  methods:
+    - name: tick
+      signature: "tick() -> int"
+      description: 立即结算一次（不重置帧计数）；返回本次命中数
+    - name: get_tick_count
+      signature: "get_tick_count() -> int"
+      description: 已结算次数
+  signals:
+    - name: ticked
+      signature: "ticked(tick: int, victims: int)"
+      description: 每次结算广播，携带累计次数与实际命中目标数
+  exports:
+    - name: damage
+      type: int
+      default: 1
+      description: 每次结算对每个目标造成的伤害
+    - name: radius
+      type: float
+      default: 64.0
+      description: 作用半径（像素，按 global_position 距离）
+    - name: interval_seconds
+      type: float
+      default: 0.5
+      description: 结算间隔（秒）；_ready 时换算为整数 physics 帧
+    - name: target_group
+      type: String
+      default: "players"
+      description: 目标所在组名
+    - name: max_targets
+      type: int
+      default: 0
+      description: 单次最多命中数；0 = 范围内全部
+
+ownership:
+  state:
+    - 结算计数（tick_count、_frame）
+  rules:
+    - 只读目标位置并调用 Health.take_damage，不写目标任何属性
+    - 帧间隔在 _ready 固定，运行期不读 delta，headless 可精确断言
+    - 不加物理节点/形状；范围内目标由组 + 距离决定
+
+relations:
+  works_with:
+    - death_spawner   # 光环击杀 → 掉落
+    - health          # 伤害入口
+  commonly_used_with:
+    - health
+    - death_spawner
+  conflicts: []
+  entity_roles:
+    - trap
+    - world
+    - hazard
+
+composition:
+  entry_scene: DamageAura.tscn
+  usage: 实例化到任意 Node2D 节点下，设 radius / damage / interval_seconds / target_group；目标实体带 "Health" 子节点即可
+  related_features: [health, death_spawner]
+
+validation:
+  self_test: test_damage_aura.gd
+  command: godot --headless --path . -s res://Features/damage_aura/test_damage_aura.gd
+  expectations:
+    - 全部通过输出 PASS 并退出 0；任一失败输出 FAIL 并退出 1

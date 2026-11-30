@@ -234,6 +234,75 @@ nohup ~/py311/bin/python3 tools/godot_selflearn.py cycle --repos 2 --promote 1 >
 - 升级产物是**机械迁移**，只保证可加载/可实例化；进入运行时前仍需人工按项目约定抽象。
 
 
+# LEGO 组合与联合测试（扩充阶段）
+
+初衷不变：外部代码只提供**思路**，资产是我们自己抽象出来的可组合积木；
+片段与机械迁移产物都不直接进入运行时。
+
+## 三层结构
+
+| 层 | 位置 | 作用 |
+| --- | --- | --- |
+| 积木 | `Features/<id>/`（`feature.yaml` + `template.yaml` + 入口场景 + 自测） | 单块能力，自己拥有状态与接口 |
+| 配方 | `lego/<recipe>.yaml` | 选积木、覆写导出属性、声明测试夹具/动作/最小断言 |
+| 世界 | `Scenes/lego/*.tscn` + `lego_manifest.json` | 由配方生成，只组合不复制代码 |
+
+## 命令
+
+```bash
+export GODOT_BIN=$HOME/work/godot
+~/py311/bin/python3 tools/godot_lego.py index   # 积木目录（可组合 / 待抽象 / 依赖悬空）
+~/py311/bin/python3 tools/godot_lego.py build   # 配方 → 场景 + 测试清单
+~/py311/bin/python3 tools/godot_lego.py test    # 单进程联合测试
+~/py311/bin/python3 tools/godot_lego.py all
+```
+
+- `index` 输出 `Features/LEGO.md`（人读）与 `.ai/context/lego_index.json`（机器读）；
+  没有入口场景 / `template.yaml` 的 Feature 标记为 **blocked**，不能进配方。
+- `build` 只为可组合积木生成 `[node ... instance=ExtResource]`，不改写任何 Feature 源码。
+- `test` 在一个 headless 进程里同时加载全部世界（x 偏移 800×index 隔离），
+  每世界按自己的 `frames` 冻结，再做最小成功判定：
+  `method` / `prop` / `signal` / `exists` / `group`。
+- 夹具（`fixtures`）是测试环境的一部分：`entity`（带碰撞的实体）、`point`、`scene`，
+  可挂 `health`。动作只有 `damage` / `heal` / `call`，按 `frame` 执行。
+
+## 配方示例
+
+```yaml
+id: hazard_pod
+root: Node2D
+frames: 20
+bricks:
+  - {id: health, node: Health, params: {max_health: 6}}
+  - {id: damage_aura, node: Aura, params: {damage: 2, radius: 64.0, interval_seconds: 0.1}}
+  - {id: death_spawner, node: DeathSpawner,
+     params: {spawn_scene_path: "res://Features/collect_pickup/CollectPickup.tscn"}}
+fixtures:
+  - {node: Player, type: entity, position: [40, 0], group: players, health: {max_health: 10}}
+actions:
+  - {frame: 0, type: damage, target: Health, amount: 6}
+checks:
+  - {type: method, target: Health, method: is_dead, equals: true}
+  - {type: prop, target: Aura, prop: tick_count, equals: 3}
+  - {type: method, target: Player/Health, method: get_current_health, equals: 4}
+  - {type: group, group: lego_spawned, count: 1}
+```
+
+## 扩充流程（每块新积木）
+
+1. `index` 看缺口与 blocked 清单，优先补最常用的能力。
+2. 从 `code_library` 只取**思路**，剥掉原工程的场景耦合与命名，按本项目约定重写。
+3. 交付真实入口场景 + `template.yaml` + `feature.yaml` + 可执行自测（PASS/FAIL 退出码）。
+4. 写一条 `lego/*.yaml` 配方，让新积木与既有积木协作（真实交互，不是并存）。
+5. `godot_lego.py all` 全绿后，才刷新 `feature_index.json` 并提交。
+
+## 已知边界
+
+- 联合测试是**最小成功判定**：加载、节点、数值、信号、组计数；不替代各 Feature 的完整自测。
+- 配方只能组合有入口场景的积木；机械升级产物（空接口、无场景）必须先抽象。
+- 世界隔离靠坐标与 `process_mode` 冻结；需要真实物理互动的世界要留足帧预算。
+
+
 # References
 
 - .ai/config/SKILL_TEMPLATE.md

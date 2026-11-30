@@ -11,6 +11,8 @@
     "condition_gate",
     "contact_damage",
     "cooldown",
+    "damage_aura",
+    "death_spawner",
     "editor_tooling_ply_vertices",
     "flying_letter",
     "heal_pickup",
@@ -143,6 +145,56 @@
     {
       "from": "cooldown",
       "to": "screen_shake",
+      "type": "commonly_used_with"
+    },
+    {
+      "from": "damage_aura",
+      "to": "death_spawner",
+      "type": "works_with"
+    },
+    {
+      "from": "damage_aura",
+      "to": "health",
+      "type": "works_with"
+    },
+    {
+      "from": "damage_aura",
+      "to": "health",
+      "type": "commonly_used_with"
+    },
+    {
+      "from": "damage_aura",
+      "to": "death_spawner",
+      "type": "commonly_used_with"
+    },
+    {
+      "from": "death_spawner",
+      "to": "health",
+      "type": "works_with"
+    },
+    {
+      "from": "death_spawner",
+      "to": "damage_aura",
+      "type": "works_with"
+    },
+    {
+      "from": "death_spawner",
+      "to": "collect_pickup",
+      "type": "works_with"
+    },
+    {
+      "from": "death_spawner",
+      "to": "health",
+      "type": "commonly_used_with"
+    },
+    {
+      "from": "death_spawner",
+      "to": "collect_pickup",
+      "type": "commonly_used_with"
+    },
+    {
+      "from": "death_spawner",
+      "to": "heal_pickup",
       "type": "commonly_used_with"
     },
     {

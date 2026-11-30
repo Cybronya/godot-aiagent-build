@@ -1,0 +1,38 @@
+# LEGO 配方：抛射物走廊
+# 组合 health + projectile；夹具提供带 Health 的静止靶。验证跨 Feature 的真实
+# 物理接触 → Health.take_damage 链路在生成场景里依然成立（不是单 Feature 自测）。
+id: projectile_lane
+summary: 抛射物走廊：弹体命中靶子并自释放
+root: Node2D
+frames: 45
+bricks:
+  - id: health
+    node: Health
+    params:
+      max_health: 6
+  - id: projectile
+    node: Projectile
+    params:
+      launch_on_ready: true
+      speed: 300.0
+      lifetime: 1.0
+      damage: 1
+      max_hits: 1
+fixtures:
+  - node: Target
+    type: entity
+    position: [150, 0]
+    health:
+      max_health: 5
+checks:
+  - type: method
+    target: Target/Health
+    method: get_current_health
+    equals: 4
+  - type: exists
+    target: Projectile
+    equals: false
+  - type: signal
+    target: Projectile
+    signal: finished
+    count: 1

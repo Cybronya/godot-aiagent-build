@@ -1,0 +1,89 @@
+# Feature Metadata: death_spawner
+# 格式规范见 Features/FEATURE_SCHEMA.md。
+
+id: death_spawner
+version: 1
+category: component
+
+summary: 死亡生成器：宿主父节点的 "Health" 死亡时，按路径实例化一个场景到宿主位置（掉落、残骸、爆炸），带次数上限与幂等保护。
+
+provides:
+  - death_spawn
+  - loot_drop_socket
+
+requires:
+  - death_event   # 需要宿主 Health 的 died 信号
+
+capabilities:
+  required:
+    - Node
+
+interfaces:
+  methods:
+    - name: get_spawn_count
+      signature: "get_spawn_count() -> int"
+      description: 已生成次数
+  signals:
+    - name: spawned
+      signature: "spawned(node: Node)"
+      description: 每次成功生成后广播生成物
+  exports:
+    - name: spawn_scene_path
+      type: String
+      default: ""
+      description: 要实例化的场景资源路径；缺失/不可加载时只警告不生成
+    - name: max_spawns
+      type: int
+      default: 1
+      description: 最多生成次数（幂等上限）
+    - name: health_path
+      type: NodePath
+      default: ""
+      description: 宿主 Health 路径；为空时取父节点下的 "Health"
+    - name: spawn_parent_path
+      type: NodePath
+      default: ""
+      description: 生成物挂载点；为空时挂到宿主父节点
+    - name: inherit_position
+      type: bool
+      default: true
+      description: 继承宿主父节点位置
+    - name: inherit_rotation
+      type: bool
+      default: true
+      description: 继承宿主父节点旋转
+
+ownership:
+  state:
+    - 生成计数（spawn_count）
+  rules:
+    - 只订阅死亡事件并实例化场景；不删除、不修改宿主
+    - 生成物加入 "lego_spawned" 组，便于组合测试按世界统计
+    - 场景路径缺失/非法时警告并保持 spawn_count 不变
+    - 生成次数达到 max_spawns 后重复信号也不再生效
+
+relations:
+  works_with:
+    - health          # died 来源
+    - damage_aura     # 光环击杀 → 掉落
+    - collect_pickup  # 常见生成物
+  commonly_used_with:
+    - health
+    - collect_pickup
+    - heal_pickup
+  conflicts: []
+  entity_roles:
+    - enemy
+    - destructible
+    - world_item
+
+composition:
+  entry_scene: DeathSpawner.tscn
+  usage: 作为宿主实体的子节点，父节点下需有 "Health"；设置 spawn_scene_path 即完成死亡掉落接线
+  related_features: [health, collect_pickup, damage_aura]
+
+validation:
+  self_test: test_death_spawner.gd
+  command: godot --headless --path . -s res://Features/death_spawner/test_death_spawner.gd
+  expectations:
+    - 全部通过输出 PASS 并退出 0；任一失败输出 FAIL 并退出 1

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Features/health/Health.tscn" id="1_Health"]
+[ext_resource type="PackedScene" path="res://Features/projectile/Projectile.tscn" id="2_Projectile"]
+
+[node name="ProjectileLane" type="Node2D"]
+
+[node name="Health" parent="." instance=ExtResource("1_Health")]
+max_health = 6
+
+[node name="Projectile" parent="." instance=ExtResource("2_Projectile")]
+launch_on_ready = true
+speed = 300.0
+lifetime = 1.0
+damage = 1
+max_hits = 1

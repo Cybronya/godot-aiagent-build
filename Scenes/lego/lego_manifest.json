@@ -1,0 +1,214 @@
+{
+  "schema": "lego_worlds/v1",
+  "generated_at": "2026-11-30T08:50:59.581498+00:00",
+  "worlds": [
+    {
+      "id": "hazard_pod",
+      "summary": "毒雾容器：光环周期伤害范围内玩家，死亡掉落拾取物",
+      "scene": "res://Scenes/lego/hazard_pod.tscn",
+      "frames": 20,
+      "bricks": [
+        {
+          "id": "health",
+          "node": "Health",
+          "params": {
+            "max_health": 6
+          }
+        },
+        {
+          "id": "damage_aura",
+          "node": "Aura",
+          "params": {
+            "damage": 2,
+            "radius": 64.0,
+            "interval_seconds": 0.1,
+            "target_group": "players"
+          }
+        },
+        {
+          "id": "death_spawner",
+          "node": "DeathSpawner",
+          "params": {
+            "spawn_scene_path": "res://Features/collect_pickup/CollectPickup.tscn",
+            "max_spawns": 1
+          }
+        }
+      ],
+      "fixtures": [
+        {
+          "node": "Player",
+          "type": "entity",
+          "position": [
+            40,
+            0
+          ],
+          "group": "players",
+          "health": {
+            "max_health": 10
+          }
+        }
+      ],
+      "actions": [
+        {
+          "frame": 0,
+          "type": "damage",
+          "target": "Health",
+          "amount": 6
+        }
+      ],
+      "checks": [
+        {
+          "type": "method",
+          "target": "Health",
+          "method": "is_dead",
+          "equals": true
+        },
+        {
+          "type": "prop",
+          "target": "Aura",
+          "prop": "tick_count",
+          "equals": 3
+        },
+        {
+          "type": "method",
+          "target": "Player/Health",
+          "method": "get_current_health",
+          "equals": 4
+        },
+        {
+          "type": "method",
+          "target": "DeathSpawner",
+          "method": "get_spawn_count",
+          "equals": 1
+        },
+        {
+          "type": "group",
+          "group": "lego_spawned",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "iframe_guard",
+      "summary": "无敌帧守门：同一窗口内第二次伤害被拒绝，窗口结束后恢复受击",
+      "scene": "res://Scenes/lego/iframe_guard.tscn",
+      "frames": 40,
+      "bricks": [
+        {
+          "id": "health",
+          "node": "Health",
+          "params": {
+            "max_health": 5
+          }
+        },
+        {
+          "id": "i_frames",
+          "node": "IFrames",
+          "params": {
+            "duration": 0.2
+          }
+        }
+      ],
+      "fixtures": [],
+      "actions": [
+        {
+          "frame": 0,
+          "type": "damage",
+          "target": "Health",
+          "amount": 1
+        },
+        {
+          "frame": 6,
+          "type": "damage",
+          "target": "Health",
+          "amount": 1
+        },
+        {
+          "frame": 30,
+          "type": "damage",
+          "target": "Health",
+          "amount": 1
+        }
+      ],
+      "checks": [
+        {
+          "type": "method",
+          "target": "Health",
+          "method": "get_current_health",
+          "equals": 3
+        },
+        {
+          "type": "method",
+          "target": "IFrames",
+          "method": "is_protected",
+          "equals": true
+        },
+        {
+          "type": "signal",
+          "target": "IFrames",
+          "signal": "protected",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "projectile_lane",
+      "summary": "抛射物走廊：弹体命中靶子并自释放",
+      "scene": "res://Scenes/lego/projectile_lane.tscn",
+      "frames": 45,
+      "bricks": [
+        {
+          "id": "health",
+          "node": "Health",
+          "params": {
+            "max_health": 6
+          }
+        },
+        {
+          "id": "projectile",
+          "node": "Projectile",
+          "params": {
+            "launch_on_ready": true,
+            "speed": 300.0,
+            "lifetime": 1.0,
+            "damage": 1,
+            "max_hits": 1
+          }
+        }
+      ],
+      "fixtures": [
+        {
+          "node": "Target",
+          "type": "entity",
+          "position": [
+            150,
+            0
+          ],
+          "health": {
+            "max_health": 5
+          }
+        }
+      ],
+      "actions": [],
+      "checks": [
+        {
+          "type": "method",
+          "target": "Target/Health",
+          "method": "get_current_health",
+          "equals": 4
+        },
+        {
+          "type": "exists",
+          "target": "Projectile",
+          "equals": false
+        },
+        {
+          "type": "signal",
+          "target": "Projectile",
+          "signal": "finished",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
