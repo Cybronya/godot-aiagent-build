@@ -14,6 +14,7 @@ analyze_assets            →  inventory.json / INVENTORY.md
 organize_library          →  plan.json / PLAN.md（只出方案，不落盘）
                                   ↓
 apply_plan                →  art-library（成品库）
+asset_db                  →  art-library/art_assets.db（SQLite 素材库）
 ```
 
 ## 数据目录（不入 Git，不进 Godot 项目目录）
@@ -60,6 +61,41 @@ export GODOT_PROJECT_ROOT=~/work/game
 | `apply_plan.py` | 执行整理方案，默认干跑 | `--execute` 真正落盘，`--keep-staging` 保留暂存文件 |
 | `slice_sheet.py` | 自动检测图集网格并切帧 | `DETECT <sheet>` 检测；`SPRITEFRAMES` / `PACK` 等模式切分 |
 | `preview_sheet.py` | 生成带标注的图集预览图 | `--cell --cols --scale --out` |
+| `asset_db.py` | 素材库 SQLite 索引：尺寸/结构/用途 + 视觉标签，增量扫描与检索 | `init` / `scan` / `label` / `propagate` / `reclassify` / `query` / `report`，`--db` |
+
+## 素材数据库（asset_db.py）
+
+成品库用 SQLite 建索引，每个资源一行，可直接用 `sqlite3` 或 DB Browser 打开：
+
+```bash
+python .ai/tools/art_collector/asset_db.py init   --db ~/work/art-library/art_assets.db
+python .ai/tools/art_collector/asset_db.py scan   --db ~/work/art-library/art_assets.db --root ~/work/art-library
+python .ai/tools/art_collector/asset_db.py label  --db ~/work/art-library/art_assets.db --json labels.json
+python .ai/tools/art_collector/asset_db.py propagate --db ~/work/art-library/art_assets.db
+python .ai/tools/art_collector/asset_db.py query  --db ~/work/art-library/art_assets.db "floor" --kind 地板砖块
+python .ai/tools/art_collector/asset_db.py report --db ~/work/art-library/art_assets.db
+```
+
+表 `assets` 的字段分四组：
+
+| 组 | 字段 | 含义 |
+|---|---|---|
+| 文件 | `rel_path` `dir` `name` `ext` `bytes` `sha1` `mtime` | 相对路径是主键；`sha1` 用于去重 |
+| 图像 | `width` `height` `format` `mode` `has_alpha` | 像素尺寸、格式、是否带透明通道 |
+| 结构 | `layout` `cell_w` `cell_h` `cols` `rows` `tile_count` `frames` | 单张 / 图集网格 / 序列图 / 动图 |
+| 语义 | `category` `pack` `kind` `subject` `auto_desc` | 体裁、所属包、类型、自动生成的用途说明 |
+| 视觉 | `vision_label` `vision_desc` `vision_tags` `vision_source` | 视觉识别结论与来源 |
+
+- `layout`：`single` 单张图片、`grid` 图集网格、`rows` 多行序列图、`animation` 动图（GIF 帧数）。
+- `vision_source`：`image` 表示实际看过这张图；`family:dir` / `family:pack` / `family:kind` 表示按同目录 / 同包同类型 / 同类型继承，来源可追溯。
+- `scan` 按 mtime + 字节数增量：新增下载只分析新文件，已有视觉标签不会被覆盖。
+- `reclassify` 只重跑路径规则（改 `KIND_RULES` 后用），不重新读像素。
+
+### 实测（2026-11-30，集群）
+
+- 9,979 条资产全部入库，0 失败；数据库 8.6 MB。
+- 结构分布：单张 9,161、图集网格 764、序列图 49、动图 5；尺寸 32×32 占 9,017 条（DCSS 瓦片）。
+- 视觉标签覆盖 9,979/9,979：38 张直接认出（图集、角色/怪物序列、地砖、图标、UI、字体、特效、参考图），其余按同目录（2,047）/同包同类型（5,671）/同类型（2,223）继承。
 
 ## 安全约束
 
